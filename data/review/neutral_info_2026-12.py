@@ -108,5 +108,13 @@ info("georgia", "„välismõju läbipaistvuse seaduse“, mida kritiseeriti Ven
      "'foreign influence transparency law'. It requires NGOs and media that receive foreign funding to register, report and disclose it.")
 add("georgia", "Avalduse algatajate sõnul oli seadus ajendatud Venemaa välisagentide seadusest.",
     "The statement's authors said the law was modelled on Russia's foreign agents law.")
+# the "what agreeing means" line is also read before answering
+for qid, lang, text in (
+    ("reservist_guns", "et", "Kõik reservväelased hoiaksid relva ja laskemoona kodus."),
+    ("reservist_guns", "en", "All reservists would keep their weapon and ammunition at home."),
+    ("landmines", "et", "Eesti ei ole seotud jalaväemiinide keeluga ja võib neid kasutada."),
+    ("landmines", "en", "Estonia is not bound by the ban on anti-personnel mines and may use them."),
+):
+    Q[qid]["means"]["yes"][lang] = text
 p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 print("ok", len(Q))
