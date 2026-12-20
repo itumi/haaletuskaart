@@ -7,10 +7,11 @@
   --line: #e4e0d6;
   --accent: #1f5fbf;
   --accent-ink: #ffffff;
-  --agree: #2f7d4f;
+  --agree: #2a7347;
   --disagree: #b23b3b;
   --neutral: #8a8f99;
-  --star: #b07a00;
+  --star: #85600a;
+  --tint: 1;      /* strength of coloured cells; weaker in dark mode so the text stays readable */
   --radius: 14px;
   --radius-lg: 20px;
   --shadow: 0 1px 2px rgb(0 0 0 / .04), 0 8px 28px rgb(0 0 0 / .06);
@@ -32,6 +33,7 @@
     --disagree: #ef7d7d;
     --neutral: #7d828c;
     --star: #f2b94a;
+    --tint: .55;
     --shadow: none;
     color-scheme: dark;
   }
@@ -92,7 +94,7 @@ h2 { font: 600 22px/1.25 var(--serif); margin: 32px 0 12px; }
 .mode .mode-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; margin-bottom: 8px; background: hsl(var(--h) 75% 94%); color: hsl(var(--h) 65% 32%); }
 .mode b { font: 600 19px/1.2 var(--serif); }
 .mode .len { font-size: 13px; color: var(--muted); }
-.mode .tag { font-size: 11px; font-weight: 600; color: hsl(var(--h) 60% 38%); text-transform: uppercase; letter-spacing: .06em; margin-top: 6px; }
+.mode .tag { font-size: 11px; font-weight: 600; color: hsl(var(--h) 60% 28%); text-transform: uppercase; letter-spacing: .06em; margin-top: 6px; }
 .mode.rec { border-color: hsl(var(--h) 60% 55%); box-shadow: 0 0 0 1px hsl(var(--h) 60% 55%) inset, var(--shadow); }
 .resume { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 4px; }
 @media (max-width: 600px) { .modes { grid-template-columns: minmax(0, 1fr); } }
@@ -113,6 +115,7 @@ h2 { font: 600 22px/1.25 var(--serif); margin: 32px 0 12px; }
 /* the box keeps the height of the longest statement in the test, so the answers never jump;
    the statement and its "what does this mean" button sit together in the middle of it */
 .statement-box { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
+[tabindex="-1"]:focus { outline: none; }  /* headings focused by script, not by the user */
 .statement { font: 600 clamp(22px, 4.2vw, 29px)/1.25 var(--serif); margin: 0; }
 .explain { display: inline-flex; align-items: center; gap: 8px; background: hsl(var(--h) 75% 96%); color: hsl(var(--h) 60% 32%); border: 1px solid hsl(var(--h) 60% 85%); border-radius: 99px; padding: 5px 14px 5px 6px; font-size: 13px; font-weight: 600; transition: background .15s, border-color .15s; }
 .explain:hover { background: hsl(var(--h) 75% 92%); border-color: hsl(var(--h) 55% 70%); }
@@ -204,8 +207,8 @@ h2 { font: 600 22px/1.25 var(--serif); margin: 32px 0 12px; }
 .areas { display: grid; gap: 14px; }
 .area-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
 .cells { display: flex; flex-wrap: wrap; gap: 6px; }
-.cell { display: inline-flex; flex-direction: column; align-items: center; min-width: 62px; padding: 6px 8px; border-radius: 10px; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; background: color-mix(in srgb, var(--tone) var(--mix), var(--surface)); border: 1px solid color-mix(in srgb, var(--tone) calc(var(--mix) + 10%), var(--line)); }
-.cell b { font-size: 11px; font-weight: 600; color: var(--muted); }
+.cell { display: inline-flex; flex-direction: column; align-items: center; min-width: 62px; padding: 6px 8px; border-radius: 10px; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; background: color-mix(in srgb, var(--tone) calc(var(--mix) * var(--tint)), var(--surface)); border: 1px solid color-mix(in srgb, var(--tone) calc(var(--mix) + 10%), var(--line)); }
+.cell b { font-size: 11px; font-weight: 600; }
 .cell.best { outline: 2px solid var(--ink); outline-offset: 1px; }
 
 .mp-filters { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; font-size: 14px; }
@@ -237,7 +240,7 @@ h2 { font: 600 22px/1.25 var(--serif); margin: 32px 0 12px; }
 .pp b { font-weight: 600; }
 .pos-agree { color: var(--agree); }
 .pos-disagree { color: var(--disagree); }
-.pos-mixed, .pos-none { color: var(--neutral); }
+.pos-mixed, .pos-none { color: var(--muted); }
 
 .infopanel { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin-top: 10px; font-size: 14px; }
 .infopanel p { margin: 0 0 10px; }

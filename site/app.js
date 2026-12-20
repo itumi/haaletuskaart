@@ -530,6 +530,15 @@ function pickQuestions(n, exclude = new Set()) {
 function show(id) {
   for (const s of $$(".screen")) s.hidden = s.id !== id;
   window.scrollTo(0, 0);
+  setTimeout(() => focusHeading($("#" + id)));  // after the screen has been filled in
+}
+// Answering rebuilds the buttons, which would drop keyboard focus to the top of the page and leave screen
+// readers silent; move it to the new heading instead.
+function focusHeading(box) {
+  const h = box.querySelector("h1, h2");
+  if (!h || document.activeElement?.closest(".lang, dialog")) return;
+  h.tabIndex = -1;
+  h.focus({ preventScroll: true });
 }
 
 function render() {
@@ -550,6 +559,7 @@ function applyLang() {
   $("#source").textContent = t("source")(D.generated);
   $("#stamp").textContent = t("stamp")(D.questions.length, Object.keys(D.ballots).length);
   $("#modalClose").setAttribute("aria-label", lang === "en" ? "Close" : "Sulge");
+  $("#district").setAttribute("aria-label", lang === "en" ? "Electoral district" : "Valimisringkond");
   render();
 }
 
@@ -604,7 +614,7 @@ function renderQuestion() {
   const cur = S.answers[q.id];
   $("#answers").innerHTML = t("answers").map((label, i) => {
     const sel = cur === ANSWER_VALUES[i];
-    return `<button class="opt${sel ? " sel" : ""}" data-answer="${i}" role="radio" aria-checked="${sel}">
+    return `<button class="opt${sel ? " sel" : ""}" data-answer="${i}" aria-pressed="${sel}">
       <span class="letter">${LETTERS[i]}</span><span class="otext">${label}</span><span class="radio"></span></button>`;
   }).join("");
   $("#back").textContent = t("back");
@@ -615,6 +625,7 @@ function renderQuestion() {
 
 function enter(card) {
   card.classList.remove("out", "enter");
+  focusHeading(card);
   if (reduceMotion) return;
   void card.offsetWidth;  // restart the animation
   card.classList.add("enter");
@@ -708,7 +719,7 @@ function answer(v) {
   for (const b of $$("#answers .opt")) {
     const on = +b.dataset.answer === i;
     b.classList.toggle("sel", on);
-    b.setAttribute("aria-checked", on);
+    b.setAttribute("aria-pressed", on);
   }
   advance(next);
 }
@@ -755,7 +766,7 @@ function renderWeights() {
   const cur = S.prio[step];
   $("#prioOpts").innerHTML = options.map((o, i) => {
     const sel = cur === o.id;
-    return `<button class="opt${sel ? " sel" : ""}" data-prio="${o.id}" role="radio" aria-checked="${sel}">
+    return `<button class="opt${sel ? " sel" : ""}" data-prio="${o.id}" aria-pressed="${sel}">
       <span class="letter">${LETTERS[i]}</span><span class="otext">${o.icon ? `<span class="oicon">${icon(o.icon, 15)}</span>` : ""}${esc(o.label)}${o.sub ? `<small>${esc(o.sub)}</small>` : ""}</span><span class="radio"></span></button>`;
   }).join("");
   $("#prioBack").textContent = t("back");
@@ -769,7 +780,7 @@ function choosePrio(id) {
   for (const b of $$("#prioOpts .opt")) {
     const on = b.dataset.prio === id;
     b.classList.toggle("sel", on);
-    b.setAttribute("aria-checked", on);
+    b.setAttribute("aria-pressed", on);
   }
   persist();
   advance(() => {
@@ -831,9 +842,9 @@ function startTieBreak() {
 // ---------- results ----------
 
 function partyChip(code) {
-  if (!code || code === "IND") return `<span class="chip" style="background:var(--neutral)">${code === "IND" ? t("ind") : t("noParty")}</span>`;
+  if (!code || code === "IND") return `<span class="chip" style="background:#666b76">${code === "IND" ? t("ind") : t("noParty")}</span>`;
   const p = D.parties[code];
-  return `<span class="chip" style="background:${p.color};color:${code === "REF" ? "#1b1d22" : "#fff"}">${p.short}</span>`;
+  return `<span class="chip" style="background:${p.color};color:${code === "REF" || code === "ISA" ? "#1b1d22" : "#fff"}">${p.short}</span>`;
 }
 // today's party if known; otherwise the faction, or "no party" for non-affiliated MPs
 const mpParty = m => (m.party && D.parties[m.party] ? m.party : m.faction === "IND" ? null : m.faction);

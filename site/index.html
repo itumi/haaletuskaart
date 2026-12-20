@@ -48,7 +48,7 @@
         <h2 class="statement" id="statement"></h2>
         <button class="explain" id="infobtn"></button>
       </div>
-      <div class="options" id="answers" role="radiogroup"></div>
+      <div class="options" id="answers" role="group" aria-labelledby="statement"></div>
       <div class="qcard-foot">
         <button class="navbtn" id="back"></button>
         <span class="counter" id="counter"></span>
@@ -66,7 +66,7 @@
       </div>
       <h2 class="statement" id="prioQ"></h2>
       <div class="hint" id="prioHint"></div>
-      <div class="options" id="prioOpts" role="radiogroup"></div>
+      <div class="options" id="prioOpts" role="group" aria-labelledby="prioQ"></div>
       <div class="qcard-foot">
         <button class="navbtn" id="prioBack"></button>
         <span class="counter" id="prioCounter"></span>
@@ -79,7 +79,7 @@
     <div class="card edge hero result-hero" id="heroCard"></div>
 
     <div class="card">
-      <div class="sec-head"><span class="pill" id="partiesPill"></span></div>
+      <div class="sec-head"><span class="pill" role="heading" aria-level="2" id="partiesPill"></span></div>
       <div id="parties" class="parties"></div>
       <div class="others" id="otherParties"></div>
       <p class="close-note" id="closeNote" hidden></p>
@@ -89,25 +89,25 @@
     </div>
 
     <div class="card">
-      <div class="sec-head"><span class="pill" id="candPill"></span></div>
+      <div class="sec-head"><span class="pill" role="heading" aria-level="2" id="candPill"></span></div>
       <div class="mp-filters"><select id="district" aria-label="Valimisringkond"></select></div>
       <div id="cands" class="cands"></div>
       <p class="fine" id="candStamp"></p>
       <details class="fine more-about"><summary data-t="candHowTitle"></summary><p data-t="candHow"></p></details>
     </div>
 
-    <div class="sec-head out"><span class="pill" id="axesPill"></span></div>
+    <div class="sec-head out"><span class="pill" role="heading" aria-level="2" id="axesPill"></span></div>
     <p class="fine sec-lede" data-t="axesLede"></p>
     <div id="axes" class="axes"></div>
 
     <div class="card">
-      <div class="sec-head"><span class="pill" id="areasPill"></span></div>
+      <div class="sec-head"><span class="pill" role="heading" aria-level="2" id="areasPill"></span></div>
       <p class="fine sec-lede" data-t="areasLede"></p>
       <div id="areas" class="areas"></div>
     </div>
 
     <div class="card">
-      <div class="sec-head"><span class="pill" id="mpPill"></span></div>
+      <div class="sec-head"><span class="pill" role="heading" aria-level="2" id="mpPill"></span></div>
       <p class="fine sec-lede" data-t="mpLede"></p>
       <ol id="mps" class="mps"></ol>
       <div class="mp-filters after">
@@ -115,7 +115,7 @@
       </div>
     </div>
 
-    <div class="sec-head out"><span class="pill" id="breakdownPill"></span></div>
+    <div class="sec-head out"><span class="pill" role="heading" aria-level="2" id="breakdownPill"></span></div>
     <p class="fine sec-lede" data-t="breakdownNote"></p>
     <div id="breakdown" class="breakdown"></div>
 
@@ -127,7 +127,7 @@
   <section id="method" class="screen prose" hidden></section>
 </main>
 
-<dialog id="modal">
+<dialog id="modal" aria-labelledby="modalTitle">
   <div class="sheet edge" id="sheet">
     <div class="modal-head">
       <div id="modalTitle"></div>
