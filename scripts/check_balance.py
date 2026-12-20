@@ -91,6 +91,37 @@ P = [f for f in P if mps.get(f)]
 MAIN = P
 print("MPs per party:", {f: len(mps.get(f, ())) for f in P}, "| folded into factions:", sorted(SMALL))
 qs = D["questions"]
+TOPIC = {q["id"]: q["topic"] for q in qs}
+TOPIC_SIZE = {t: list(TOPIC.values()).count(t) for t in set(TOPIC.values())}
+SMALL_TOPIC = 5
+GAPS = {}
+for q in qs:
+    d = [direction(pos[q["id"]].get(f, 0)) for f in P]
+    GAPS[q["id"]] = [abs(a - b) for i, a in enumerate(d) for b in d[i + 1:]]
+
+
+def pick(keys, n, rng):
+    """n statement ids out of keys, chosen as in pickQuestions() in app.js"""
+    by = {}
+    for k in keys:
+        by.setdefault(TOPIC[k] if TOPIC_SIZE[TOPIC[k]] >= SMALL_TOPIC else "small", []).append(k)
+    topics = list(by)
+    rng.shuffle(topics)
+    out, apart = [], [0] * len(GAPS[qs[0]["id"]])
+    while len(out) < n and any(by.values()):
+        for t in topics:
+            if not by[t] or len(out) >= n:
+                continue
+            least = min(apart)
+            w = [(0.1 + sum(g / (1 + a - least) for g, a in zip(GAPS[k], apart))) ** 2 for k in by[t]]
+            k = rng.choices(by[t], w)[0]
+            by[t].remove(k)
+            out.append(k)
+            apart = [a + g for a, g in zip(apart, GAPS[k])]
+    return out
+
+
+ALL = [q["id"] for q in qs]
 flip = {q["id"]: [False] + [v["flip"] for v in q.get("variants", [])] for q in qs}
 
 print("\n1. Yes-sayer (strongly agrees with every wording shown), % per party")
@@ -102,8 +133,7 @@ print("   alternative wordings: ", fmt(alt), f"  (spread {max(alt.values()) - mi
 rng = random.Random(7)
 sums = {f: [] for f in P}
 for _ in range(2000):
-    pick = rng.sample(qs, 30)
-    canon = {q["id"]: (-1 if rng.choice(flip[q["id"]]) else 1) for q in pick}
+    canon = {q: (-1 if rng.choice(flip[q]) else 1) for q in pick(ALL, 30, rng)}
     for f in P:
         s = score(canon, pos, f)
         if s is not None:
@@ -124,8 +154,7 @@ for f in MAIN:
         rng = random.Random(1)
         first, gaps = 0, []
         for _ in range(300):
-            pick = [q["id"] for q in rng.sample(qs, 30)]
-            canon = {q: persona(pos[q].get(f), rng) for q in pick}
+            canon = {q: persona(pos[q].get(f), rng) for q in pick(ALL, 30, rng)}
             win, sc = winners(canon, pos, MAIN)
             first += (f in win) / len(win)
             gaps.append((max(sc.values()) - min(sc.values())) * 100)
@@ -220,7 +249,7 @@ for label, size, tb in [("all their statements", None, False), ("15-statement te
         f, loo = CURRENT[u], LOO[u]
         keys = sorted(q for q, a in answers[u].items() if a)
         for _ in range(1 if size is None else 20):
-            canon = {q: answers[u][q] for q in (keys if size is None else rng.sample(keys, min(size, len(keys))))}
+            canon = {q: answers[u][q] for q in (keys if size is None else pick(keys, size, rng))}
             if tb:
                 extra.append(tie_break(canon, loo, rng_tb, answers[u]))
             win, sc = winners(canon, loo, MAIN)

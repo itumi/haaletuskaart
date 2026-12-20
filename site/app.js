@@ -439,11 +439,12 @@ function computePositions() {
     D.partyShare[q.id] = Object.fromEntries(Object.entries(sAcc).map(([f, a]) => [f, wmean(a)]));
     D.mpPos[q.id] = Object.fromEntries(Object.entries(mAcc).map(([u, a]) => [u, wmean(a)]));
   }
-  // how strongly parties disagree on a statement; used to prefer informative statements in short tests
+  // how far apart each pair of parties is on a statement (0, 1 or 2); used to pick informative statements
+  const codes = parties();
   for (const q of D.questions) {
-    const vals = parties().map(f => D.partyPos[q.id][f]).filter(v => v != null);
-    const m = mean(vals);
-    q.spread = Math.sqrt(mean(vals.map(v => (v - m) ** 2)));
+    const dir = codes.map(f => direction(D.partyPos[q.id][f] ?? 0));
+    q.gaps = [];
+    for (let i = 0; i < dir.length; i++) for (let j = i + 1; j < dir.length; j++) q.gaps.push(Math.abs(dir[i] - dir[j]));
   }
 }
 // parties that get a result: those with enough voting MPs that run in 2027
@@ -495,21 +496,30 @@ const shown = (id, p) => (p == null ? p : p * sign(id));
 
 // ---------- question selection ----------
 
-// Round-robin over topics so short tests cover many fields; within a topic, prefer statements
-// where parties disagree (weighted random, so repeat takes get a different mix).
+// Round-robin over topics so short tests cover many fields; topics with under SMALL_TOPIC statements
+// share one turn, otherwise the same few would be in every test. Within a topic, prefer statements
+// that separate the party pairs the test tells apart least so far (weighted random, so repeat takes
+// get a different mix). pick() in scripts/check_balance.py mirrors this.
+const SMALL_TOPIC = 5;
 function pickQuestions(n, exclude = new Set()) {
-  const byTopic = {};
-  for (const q of D.questions) if (!exclude.has(q.id)) (byTopic[q.topic] ||= []).push(q);
+  const size = {}, byTopic = {};
+  for (const q of D.questions) size[q.topic] = (size[q.topic] || 0) + 1;
+  for (const q of D.questions) if (!exclude.has(q.id)) (byTopic[size[q.topic] < SMALL_TOPIC ? "small" : q.topic] ||= []).push(q);
+  const apart = D.questions[0].gaps.map(() => 0);
+  const count = q => q.gaps.forEach((g, i) => { apart[i] += g; });
+  for (const id of exclude) count(Qby(id));
   const topics = shuffle(Object.keys(byTopic));
   const picked = [];
   while (picked.length < n && topics.some(tp => byTopic[tp].length)) {
     for (const tp of topics) {
       const pool = byTopic[tp];
       if (!pool.length || picked.length >= n) continue;
-      const weights = pool.map(q => 0.15 + q.spread);
+      const least = Math.min(...apart);
+      const weights = pool.map(q => (0.1 + q.gaps.reduce((s, g, i) => s + g / (1 + apart[i] - least), 0)) ** 2);
       let r = Math.random() * weights.reduce((a, b) => a + b, 0), i = 0;
       while ((r -= weights[i]) > 0) i++;
-      picked.push(pool.splice(i, 1)[0].id);
+      const [q] = pool.splice(Math.min(i, pool.length - 1), 1);
+      picked.push(q.id); count(q);
     }
   }
   for (const id of picked) S.variant[id] = pickVariant(Qby(id));
