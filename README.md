@@ -19,6 +19,7 @@ Quiz for the 2027 Riigikogu election that matches your answers against how parti
 | `scripts/build.py` | Resolves question ballots, checks the rebuilt totals against the official ones, requires an official summary for every bill (or an explicit `titleOnly`), writes `site/data.json`. Only uses terms whose download is complete. |
 | `scripts/find_ballots.py [--term 14] word` | Search ballots by title and see each faction's for/against/abstain/not-voting. |
 | `scripts/review_ballots.py TERM MARK:TYPE:DATE ...` | Prints candidate ballots with their official summary, initiator, status and party split, for review before adding them. |
+| `scripts/check_counts.py` | Compares every vote count in the texts with the official votes, and the numbers in the Estonian and English texts with each other. |
 | `scripts/check_balance.py` | Re-runs the wording-balance and accuracy simulations on `site/data.json` (see below). |
 | `scripts/check_candidates.py` | Checks how people with few votes on record are scored (see below). |
 | `scripts/candidates.py otsus` / `seadus after:YYYY-MM-DD` | Lists contested votes (at least 10 MPs on each side) on bills no statement uses yet, with the official summary and party split, 100 bills at a time. Used for the full review of 2015–2026 (see below). |

@@ -1018,8 +1018,8 @@
     }
    ],
    "context": {
-    "et": "2026. aasta muudatusega maksavad ettevõtted, kelle elektritarbimine ületab 1 GWh aastas (umbes 80 ettevõtet), taastuvenergia tasu 75–85% väiksemas määras.",
-    "en": "A 2026 change lets companies using over 1 GWh of electricity a year (about 80 firms) pay a 75–85% lower renewable energy fee."
+    "et": "2026. aasta muudatusega maksavad suured tööstustarbijad (üle 1 GWh aastas) sektorites, kus on oht, et tootmine kolib välismaale (umbes 80 ettevõtet), teatud tingimustel taastuvenergia tasu 75–85% väiksemas määras.",
+    "en": "A 2026 change lets large industrial users (over 1 GWh a year) in sectors where production might move abroad (about 80 firms) pay, under certain conditions, a 75–85% lower renewable energy fee."
    },
    "variants": [
     {
@@ -1103,8 +1103,8 @@
    "et": "Lasterikaste perede toetusi ei oleks tohtinud kärpida.",
    "en": "Benefits for large families should not have been cut.",
    "info": {
-    "et": "Lasterikka pere toetust makstakse peredele, kus on vähemalt kolm last. 2023. aastal toetust vähendati (3–6 lapse puhul 450 € ja 7+ lapse puhul 650 € kuus) ja selle indekseerimisest loobuti.",
-    "en": "The large-family allowance is paid to families with at least three children. In 2023 it was cut (to €450 a month for 3–6 children and €650 for 7+) and its indexation was dropped."
+    "et": "Lasterikka pere toetust makstakse peredele, kus on vähemalt kolm last. 2024. aasta algusest toetust vähendati (3–6 lapse puhul 450 € ja 7+ lapse puhul 650 € kuus) ja selle indekseerimisest loobuti.",
+    "en": "The large-family allowance is paid to families with at least three children. From the start of 2024 it was cut (to €450 a month for 3–6 children and €650 for 7+) and its indexation was dropped."
    },
    "ballots": [
     {
@@ -3864,8 +3864,8 @@
    "et": "Trahvid peaksid olema senisest suuremad.",
    "en": "Fines should be higher than they are.",
    "info": {
-    "et": "Rahatrahvi suurus arvutatakse trahviühikutes. 2024. aastal tõsteti trahviühik 4 eurolt 8 eurole. Küsimus on üldiselt selles, kas trahvid peaksid olema suuremad.",
-    "en": "Fines are calculated in fine units. In 2024 the fine unit was raised from €4 to €8. The question is, in general, whether fines should be higher."
+    "et": "Rahatrahvi suurus arvutatakse trahviühikutes. 2025. aasta algusest on trahviühik 8 eurot (varem 4 eurot). Küsimus on üldiselt selles, kas trahvid peaksid olema suuremad.",
+    "en": "Fines are calculated in fine units. Since the start of 2025 the fine unit has been €8 (previously €4). The question is, in general, whether fines should be higher."
    },
    "ballots": [
     {
@@ -3898,8 +3898,8 @@
     }
    ],
    "context": {
-    "et": "2024. aastal kahekordistati trahviühik 4 eurolt 8 eurole, mis tõstis rahatrahve.",
-    "en": "In 2024 the fine unit was doubled from €4 to €8, raising fines."
+    "et": "2024. aasta seadusega kahekordistati trahviühik 4 eurolt 8 eurole alates 2025. aastast, mis tõstis rahatrahve.",
+    "en": "A 2024 law doubled the fine unit from €4 to €8 from 2025, raising fines."
    },
    "variants": [
     {

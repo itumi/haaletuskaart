@@ -199,5 +199,17 @@ add("revoke_citizenship", "info", "Praegu võib valitsus kodakondsuse ära võtt
     "At present the government may revoke the citizenship of, for example, a person convicted of treason; citizenship acquired by birth cannot be revoked.")
 add("taxfree_minwage", "info", "Alates 2026. aastast on maksuvaba tulu 700 eurot kuus.", "Since 2026 the tax-free allowance has been €700 a month.")
 
+# --- second pass: start dates and conditions of older background facts ---
+rep("higher_fines", "info", "et", "2024. aastal tõsteti trahviühik 4 eurolt 8 eurole.", "2025. aasta algusest on trahviühik 8 eurot (varem 4 eurot).")
+rep("higher_fines", "info", "en", "In 2024 the fine unit was raised from €4 to €8.", "Since the start of 2025 the fine unit has been €8 (previously €4).")
+rep("higher_fines", "context", "et", "2024. aastal kahekordistati trahviühik 4 eurolt 8 eurole, mis tõstis rahatrahve.", "2024. aasta seadusega kahekordistati trahviühik 4 eurolt 8 eurole alates 2025. aastast, mis tõstis rahatrahve.")
+rep("higher_fines", "context", "en", "In 2024 the fine unit was doubled from €4 to €8, raising fines.", "A 2024 law doubled the fine unit from €4 to €8 from 2025, raising fines.")
+rep("family_benefits", "info", "et", "2023. aastal toetust vähendati (", "2024. aasta algusest toetust vähendati (")
+rep("family_benefits", "info", "en", "In 2023 it was cut (to", "From the start of 2024 it was cut (to")
+rep("industry_energy", "context", "et", "maksavad ettevõtted, kelle elektritarbimine ületab 1 GWh aastas (umbes 80 ettevõtet), taastuvenergia tasu",
+    "maksavad suured tööstustarbijad (üle 1 GWh aastas) sektorites, kus on oht, et tootmine kolib välismaale (umbes 80 ettevõtet), teatud tingimustel taastuvenergia tasu")
+rep("industry_energy", "context", "en", "lets companies using over 1 GWh of electricity a year (about 80 firms) pay",
+    "lets large industrial users (over 1 GWh a year) in sectors where production might move abroad (about 80 firms) pay, under certain conditions,")
+
 p.write_text(json.dumps(R, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 print("ok", len(Q))
