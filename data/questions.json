@@ -1005,8 +1005,8 @@
    "et": "Suurtele energiamahukatele ettevõtetele tuleks taastuvenergia tasu vähendada.",
    "en": "Large energy-intensive companies should pay a reduced renewable energy fee.",
    "info": {
-    "et": "Taastuvenergia tasu maksavad kõik elektritarbijad oma elektriarvel. Küsimus on selles, kas suurtele energiamahukatele ettevõtetele (alates 1 GWh aastas) tuleks teha soodustust, et nende tooted jääksid konkurentsivõimeliseks.",
-    "en": "All electricity consumers pay the renewable energy fee on their bill. The question is whether large energy-intensive companies (over 1 GWh a year) should get a discount to keep their products competitive."
+    "et": "Taastuvenergia tasu maksavad kõik elektritarbijad oma elektriarvel. Küsimus on selles, kas suurtele energiamahukatele ettevõtetele (alates 1 GWh aastas) tuleks teha soodustust.",
+    "en": "All electricity consumers pay the renewable energy fee on their bill. The question is whether large energy-intensive companies (over 1 GWh a year) should get a discount."
    },
    "ballots": [
     {
@@ -2153,8 +2153,8 @@
    "et": "Venemaa piiri ületuspunktid peaksid jääma suletuks.",
    "en": "Border crossing points with Russia should stay closed.",
    "info": {
-    "et": "Valitsus sulges alates 1. detsembrist 2026 kõik viis maanteepiiripunkti Venemaaga: Narva-1, Narva-2, Koidula, Luhamaa ja Saatse. Põhjusena toodi julgeolekuolukord. Valitsus vaatab otsuse üle vähemalt iga kuue kuu tagant. Küsimus on selles, kas piiripunktid peaksid jääma suletuks.",
-    "en": "From 1 December 2026 the government closed all five road crossing points with Russia: Narva-1, Narva-2, Koidula, Luhamaa and Saatse. It cited the security situation. The government reviews the decision at least every six months. The question is whether the crossing points should stay closed."
+    "et": "Valitsus sulges alates 1. detsembrist 2026 kõik viis maanteepiiripunkti Venemaaga: Narva-1, Narva-2, Koidula, Luhamaa ja Saatse. Valitsus vaatab otsuse üle vähemalt iga kuue kuu tagant. Küsimus on selles, kas piiripunktid peaksid jääma suletuks.",
+    "en": "From 1 December 2026 the government closed all five road crossing points with Russia: Narva-1, Narva-2, Koidula, Luhamaa and Saatse. The government reviews the decision at least every six months. The question is whether the crossing points should stay closed."
    },
    "ballots": [
     {
@@ -2180,8 +2180,8 @@
     }
    ],
    "context": {
-    "et": "Isamaa tegi 2025. aastal kaks ettepanekut sulgeda Eesti ja Venemaa vaheline kontrolljoon; need ei läinud läbi. 2026. aasta novembris võttis Riigikogu samasuguse Isamaa ettepaneku vastu (37 poolt, 2 vastu); enamik Reformierakonna saadikuid ei hääletanud. Kaks päeva hiljem otsustas valitsus piiripunktid sulgeda.",
-    "en": "In 2025 Isamaa twice proposed closing the control line between Estonia and Russia; both proposals failed. In November 2026 the Riigikogu adopted a similar Isamaa proposal (37 to 2); most Reformierakond MPs did not vote. Two days later the government decided to close the crossing points."
+    "et": "Isamaa tegi 2025. aastal kaks ettepanekut sulgeda Eesti ja Venemaa vaheline kontrolljoon; need ei läinud läbi. 2026. aasta novembris võttis Riigikogu samasuguse Isamaa ettepaneku vastu (37 poolt, 2 vastu); enamik Reformierakonna saadikuid ei hääletanud. Kaks päeva hiljem otsustas valitsus piiripunktid sulgeda. Põhjusena tõi valitsus julgeolekuolukorra.",
+    "en": "In 2025 Isamaa twice proposed closing the control line between Estonia and Russia; both proposals failed. In November 2026 the Riigikogu adopted a similar Isamaa proposal (37 to 2); most Reformierakond MPs did not vote. Two days later the government decided to close the crossing points. The government cited the security situation."
    },
    "variants": [
     {
@@ -2370,8 +2370,8 @@
    "et": "Reservväelased peaksid hoidma relva ja laskemoona kodus.",
    "en": "Reservists should keep their weapon and ammunition at home.",
    "info": {
-    "et": "Reservväelased on ajateenistuse läbinud inimesed, keda saab kriisi korral kutsuda. Küsimus on selles, kas nad peaksid hoidma oma relva ja laskemoona alaliselt kodus, et olla kiiremini valmis.",
-    "en": "Reservists are people who completed conscription and can be called up in a crisis. The question is whether they should permanently keep their weapon and ammunition at home to be ready faster."
+    "et": "Reservväelased on ajateenistuse läbinud inimesed, keda saab kriisi korral kutsuda. Küsimus on selles, kas nad peaksid hoidma oma relva ja laskemoona alaliselt kodus.",
+    "en": "Reservists are people who completed conscription and can be called up in a crisis. The question is whether they should permanently keep their weapon and ammunition at home."
    },
    "ballots": [
     {
@@ -2413,8 +2413,8 @@
    "et": "Eesti peaks Gruusia valitsuse samme avalikult hukka mõistma.",
    "en": "Estonia should publicly condemn the Georgian government's steps.",
    "info": {
-    "et": "Gruusia parlament võttis 2024. aastal vastu „välismõju läbipaistvuse seaduse“, mida kritiseeriti Venemaa välisagentide seadusega sarnasuse pärast. Küsimus on selles, kas Eesti peaks Gruusia valitsuse samme avalikult hukka mõistma.",
-    "en": "In 2024 Georgia's parliament passed a 'foreign influence transparency law', criticised as similar to Russia's foreign agents law. The question is whether Estonia should publicly condemn the Georgian government's steps."
+    "et": "Gruusia parlament võttis 2024. aastal vastu „välismõju läbipaistvuse seaduse“. See kohustab välisrahastust saavaid vabaühendusi ja meediaväljaandeid end registreerima, aru andma ja rahastust avalikustama. Küsimus on selles, kas Eesti peaks Gruusia valitsuse samme avalikult hukka mõistma.",
+    "en": "In 2024 Georgia's parliament passed a 'foreign influence transparency law'. It requires NGOs and media that receive foreign funding to register, report and disclose it. The question is whether Estonia should publicly condemn the Georgian government's steps."
    },
    "ballots": [
     {
@@ -2426,8 +2426,8 @@
     }
    ],
    "context": {
-    "et": "Riigikogu võttis 2024. aastal vastu avalduse, mis mõistis hukka Gruusia „välisagentide“ seaduse ja toetas Gruusia euroatlantilist kurssi.",
-    "en": "In 2024 parliament adopted a statement condemning Georgia's 'foreign agents' law and backing its Euro-Atlantic course."
+    "et": "Riigikogu võttis 2024. aastal vastu avalduse, mis mõistis hukka Gruusia „välisagentide“ seaduse ja toetas Gruusia euroatlantilist kurssi. Avalduse algatajate sõnul oli seadus ajendatud Venemaa välisagentide seadusest.",
+    "en": "In 2024 parliament adopted a statement condemning Georgia's 'foreign agents' law and backing its Euro-Atlantic course. The statement's authors said the law was modelled on Russia's foreign agents law."
    },
    "variants": [
     {
@@ -2499,8 +2499,8 @@
    "et": "Eesti võiks rentida oma vanglakohti välja Rootsile, et Rootsi vangid kannaksid karistust Eestis.",
    "en": "Estonia may rent out prison places to Sweden, so that Swedish prisoners serve their sentences in Estonia.",
    "info": {
-    "et": "2026. aastal ratifitseeris Riigikogu Eesti ja Rootsi lepingu, mille alusel saab Rootsi kohtus süüdi mõistetud vange hoida Eesti vanglas (Tartu vanglas). Rootsi maksab selle eest. Valitsuse sõnul on eesmärk hoida vangla kasutuses, personal tööga ja saada riigile tulu. Küsimus on selles, kas see on õige.",
-    "en": "In 2026 parliament ratified an Estonia–Sweden agreement under which prisoners sentenced in Sweden can be held in an Estonian prison (Tartu prison). Sweden pays for this. The government says the aim is to keep the prison in use and its staff employed and to earn revenue. The question is whether this is right."
+    "et": "2026. aastal ratifitseeris Riigikogu Eesti ja Rootsi lepingu, mille alusel saab Rootsi kohtus süüdi mõistetud vange hoida Eesti vanglas (Tartu vanglas). Rootsi maksab selle eest. Küsimus on selles, kas see on õige.",
+    "en": "In 2026 parliament ratified an Estonia–Sweden agreement under which prisoners sentenced in Sweden can be held in an Estonian prison (Tartu prison). Sweden pays for this. The question is whether this is right."
    },
    "ballots": [
     {
@@ -3095,8 +3095,8 @@
    "et": "Riik peaks kiirendama tuuleparkide ja muu taastuvenergia rajamist.",
    "en": "The state should speed up building wind farms and other renewable energy.",
    "info": {
-    "et": "Taastuvenergia on näiteks tuule- ja päikeseenergia. Riik saab selle rajamist kiirendada, lihtsustades lubade menetlust ja planeeringuid. Tuuleparkide vastased toovad muu hulgas välja infraheli mõju.",
-    "en": "Renewable energy includes e.g. wind and solar. The state can speed it up by simplifying permits and planning. Opponents of wind farms point among other things to infrasound."
+    "et": "Taastuvenergia on näiteks tuule- ja päikeseenergia. Riik saab selle rajamist kiirendada, lihtsustades lubade menetlust ja planeeringuid.",
+    "en": "Renewable energy includes e.g. wind and solar. The state can speed it up by simplifying permits and planning."
    },
    "ballots": [
     {
@@ -3969,8 +3969,8 @@
    "et": "Kui politsei on kedagi salaja jälginud (nt pealt kuulanud), peaks inimesele sellest teatamata jätmise üle otsustama kohtunik, mitte prokurör.",
    "en": "If police have secretly watched someone (e.g. tapped their phone), a judge rather than a prosecutor should decide whether the person may be left uninformed.",
    "info": {
-    "et": "Jälitustoiming on salajane uurimistoiming, näiteks pealtkuulamine või varjatud jälgimine. Hiljem tuleb inimesele sellest teatada, kuid teatud juhtudel võib teatamata jätta. Praegu annab selleks loa prokurör; kui teatamata jätmine kestab üle aasta, otsustab kohtunik. Küsimus on selles, kas loa peaks algusest peale andma kohtunik (eeluurimiskohtunik), et inimese õigused oleksid paremini kaitstud.",
-    "en": "Surveillance is a covert investigative measure, such as wiretapping or secret observation. The person must be told afterwards, but in some cases this can be withheld. At present a prosecutor authorises that; if it lasts more than a year, a judge decides. The question is whether a judge (an investigating judge) should authorise it from the start, to better protect people's rights."
+    "et": "Jälitustoiming on salajane uurimistoiming, näiteks pealtkuulamine või varjatud jälgimine. Hiljem tuleb inimesele sellest teatada, kuid teatud juhtudel võib teatamata jätta. Praegu annab selleks loa prokurör; kui teatamata jätmine kestab üle aasta, otsustab kohtunik. Küsimus on selles, kas loa peaks algusest peale andma kohtunik (eeluurimiskohtunik).",
+    "en": "Surveillance is a covert investigative measure, such as wiretapping or secret observation. The person must be told afterwards, but in some cases this can be withheld. At present a prosecutor authorises that; if it lasts more than a year, a judge decides. The question is whether a judge (an investigating judge) should authorise it from the start."
    },
    "ballots": [
     {
@@ -3982,8 +3982,8 @@
     }
    ],
    "context": {
-    "et": "Isamaa eelnõu oleks andnud õiguse lubada jälitustoimingust teavitamata jätmist prokurörilt eeluurimiskohtunikule, et paremini kaitsta põhiõigusi. Eelnõu lükati tagasi.",
-    "en": "Isamaa's bill would have moved the power to keep surveillance secret from prosecutors to pre-trial judges, to better protect rights. It was rejected."
+    "et": "Isamaa eelnõu oleks andnud õiguse lubada jälitustoimingust teavitamata jätmist prokurörilt eeluurimiskohtunikule; algatajate sõnul kaitseks see põhiõigusi paremini. Eelnõu lükati tagasi.",
+    "en": "Isamaa's bill would have moved the power to keep surveillance secret from prosecutors to pre-trial judges; its authors said this would better protect fundamental rights. It was rejected."
    },
    "variants": [
     {
@@ -4330,12 +4330,12 @@
    "et": "Alkoholiaktsiisi tuleks langetada.",
    "en": "Alcohol excise duty should be cut.",
    "info": {
-    "et": "Aktsiis on alkoholi hinnas sisalduv maks. Kõrge aktsiis teeb alkoholi kallimaks; langetamise pooldajate sõnul suurendab see alkoholi ostmist Lätist (piirikaubandus).",
-    "en": "Excise duty is a tax included in the price of alcohol. High excise makes alcohol more expensive; supporters of a cut say it pushes people to buy alcohol in Latvia (cross-border shopping)."
+    "et": "Aktsiis on alkoholi hinnas sisalduv maks. Kõrge aktsiis teeb alkoholi kallimaks ja toob riigile maksutulu.",
+    "en": "Excise duty is a tax included in the price of alcohol. High excise makes alcohol more expensive and brings the state tax revenue."
    },
    "context": {
-    "et": "Reformierakond tegi 2017.–2018. aastal kolm ettepanekut alkoholiaktsiisi alandamiseks; need lükati tagasi. 2019. aastal langetati Keskerakonna, EKRE ja Isamaa eelnõuga õlle, siidri ja kange alkoholi aktsiisi 25%. 2023. aastal tõstis valitsus alkoholi- ja tubakaaktsiisi (57 poolt, 35 vastu). 2024. aastal tõsteti alkoholi-, tubaka- ja bensiiniaktsiisi veelgi (57 poolt, 27 vastu). Alates 1. jaanuarist 2027 on alkoholiaktsiis veel 5% kõrgem.",
-    "en": "Reformierakond proposed cutting alcohol excise three times in 2017–2018; all were rejected. In 2019 a Keskerakond, EKRE and Isamaa bill cut excise on beer, cider and spirits by 25%. In 2023 the government raised alcohol and tobacco excise (57 to 35). In 2024 alcohol, tobacco and petrol excise were raised further (57 to 27). From 1 January 2027 alcohol excise is a further 5% higher."
+    "et": "Reformierakond tegi 2017.–2018. aastal kolm ettepanekut alkoholiaktsiisi alandamiseks; need lükati tagasi. 2019. aastal langetati Keskerakonna, EKRE ja Isamaa eelnõuga õlle, siidri ja kange alkoholi aktsiisi 25%, et vähendada alkoholi ostmist Lätist. 2023. aastal tõstis valitsus alkoholi- ja tubakaaktsiisi (57 poolt, 35 vastu). 2024. aastal tõsteti alkoholi-, tubaka- ja bensiiniaktsiisi veelgi (57 poolt, 27 vastu). Alates 1. jaanuarist 2027 on alkoholiaktsiis veel 5% kõrgem.",
+    "en": "Reformierakond proposed cutting alcohol excise three times in 2017–2018; all were rejected. In 2019 a Keskerakond, EKRE and Isamaa bill cut excise on beer, cider and spirits by 25%, to reduce alcohol purchases in Latvia. In 2023 the government raised alcohol and tobacco excise (57 to 35). In 2024 alcohol, tobacco and petrol excise were raised further (57 to 27). From 1 January 2027 alcohol excise is a further 5% higher."
    },
    "ballots": [
     {
@@ -4740,12 +4740,12 @@
    "et": "Alkoholi müügile ja reklaamile peaksid kehtima rangemad piirangud.",
    "en": "Alcohol sales and advertising should face stricter restrictions.",
    "info": {
-    "et": "Alkoholi müüki ja reklaami piiratakse rahvatervise kaitseks, näiteks alaealistele müümise keelu ning reklaami sisu ja reklaamikohtade piirangutega. 2017. aasta seadusega neid piiranguid laiendati: lisati kohti, kus alkoholireklaam on keelatud, piirati soodsa hinnaga reklaamimist ja muudeti alkoholi müügi ja esitluse nõudeid.",
-    "en": "Alcohol sales and advertising are restricted to protect public health, e.g. by banning sales to minors and limiting ad content and locations. A 2017 law extended these limits: it added places where alcohol ads are banned, restricted price-based advertising and changed rules on how alcohol is sold and displayed."
+    "et": "Alkoholi müüki ja reklaami piiratakse, näiteks alaealistele müümise keelu ning reklaami sisu ja reklaamikohtade piirangutega. 2017. aasta seadusega neid piiranguid laiendati: lisati kohti, kus alkoholireklaam on keelatud, piirati soodsa hinnaga reklaamimist ja muudeti alkoholi müügi ja esitluse nõudeid.",
+    "en": "Alcohol sales and advertising are restricted, e.g. by banning sales to minors and limiting ad content and locations. A 2017 law extended these limits: it added places where alcohol ads are banned, restricted price-based advertising and changed rules on how alcohol is sold and displayed."
    },
    "context": {
-    "et": "Vabariigi Valitsuse algatatud alkoholiseaduse ja reklaamiseaduse muudatus võeti vastu 49 poolt- ja 40 vastuhäälega.",
-    "en": "The government's amendment to the Alcohol Act and Advertising Act passed 49 to 40."
+    "et": "Vabariigi Valitsuse algatatud alkoholiseaduse ja reklaamiseaduse muudatus võeti vastu 49 poolt- ja 40 vastuhäälega. Valitsuse sõnul oli eesmärk kaitsta rahvatervist.",
+    "en": "The government's amendment to the Alcohol Act and Advertising Act passed 49 to 40. The government's stated aim was to protect public health."
    },
    "ballots": [
     {
@@ -4880,12 +4880,12 @@
    "et": "Seadusega tuleks määrata omavalitsuste miinimumsuurus, et väikesed vallad liituksid suuremateks.",
    "en": "The law should set a minimum size for municipalities, so that small ones merge into larger ones.",
    "info": {
-    "et": "Haldusreform tähendab omavalitsuste (valdade ja linnade) liitmist suuremateks. 2016. aasta haldusreformi seadusega määrati omavalitsuse miinimumsuurus koos eranditega ning ühinemise kord; eesmärk oli, et omavalitsused suudaksid pakkuda paremaid teenuseid ja täita oma ülesandeid iseseisvalt.",
-    "en": "Administrative reform means merging municipalities (rural municipalities and towns) into larger ones. The 2016 Administrative Reform Act set a minimum municipality size, with exceptions, and the merger procedure; the aim was for municipalities to provide better services and carry out their duties on their own."
+    "et": "Haldusreform tähendab omavalitsuste (valdade ja linnade) liitmist suuremateks. 2016. aasta haldusreformi seadusega määrati omavalitsuse miinimumsuurus koos eranditega ning ühinemise kord.",
+    "en": "Administrative reform means merging municipalities (rural municipalities and towns) into larger ones. The 2016 Administrative Reform Act set a minimum municipality size, with exceptions, and the merger procedure."
    },
    "context": {
-    "et": "Vabariigi Valitsuse algatatud haldusreformi seadus võeti vastu 56 poolt- ja 38 vastuhäälega.",
-    "en": "The government's Administrative Reform Act passed 56 to 38."
+    "et": "Vabariigi Valitsuse algatatud haldusreformi seadus võeti vastu 56 poolt- ja 38 vastuhäälega. Valitsuse sõnul oli eesmärk, et omavalitsused suudaksid pakkuda paremaid teenuseid ja täita oma ülesandeid iseseisvalt.",
+    "en": "The government's Administrative Reform Act passed 56 to 38. The government's stated aim was for municipalities to provide better services and carry out their duties on their own."
    },
    "ballots": [
     {
@@ -4922,12 +4922,12 @@
    "et": "Eesti peaks loobuma rahvusvahelisest jalaväemiinide keelust (Ottawa konventsioonist).",
    "en": "Estonia should leave the international ban on anti-personnel mines (the Ottawa Convention).",
    "info": {
-    "et": "Ottawa konventsioon keelab jalaväemiinide kasutamise, varumise, tootmise ja üleandmise ning nõuab nende hävitamist. Eesti ratifitseeris selle 2004. aastal. 2025. aastal võttis Riigikogu vastu seaduse konventsioonist taganemiseks; põhjusena toodi halvenenud julgeolekuolukord. Taganemise algatasid samal ajal ka Läti, Leedu, Poola ja Soome.",
-    "en": "The Ottawa Convention bans the use, stockpiling, production and transfer of anti-personnel mines and requires their destruction. Estonia ratified it in 2004. In 2025 the Riigikogu passed a law to withdraw, citing the worsened security situation. Latvia, Lithuania, Poland and Finland started withdrawing at the same time."
+    "et": "Ottawa konventsioon keelab jalaväemiinide kasutamise, varumise, tootmise ja üleandmise ning nõuab nende hävitamist. Eesti ratifitseeris selle 2004. aastal. 2025. aastal võttis Riigikogu vastu seaduse konventsioonist taganemiseks. Taganemise algatasid samal ajal ka Läti, Leedu, Poola ja Soome.",
+    "en": "The Ottawa Convention bans the use, stockpiling, production and transfer of anti-personnel mines and requires their destruction. Estonia ratified it in 2004. In 2025 the Riigikogu passed a law to withdraw. Latvia, Lithuania, Poland and Finland started withdrawing at the same time."
    },
    "context": {
-    "et": "2023. aastal algatasid EKRE fraktsiooni liikmed koos Reformierakonna fraktsiooni liikme Ants Laaneotsaga eelnõu konventsiooni denonsseerimiseks; see lükati tagasi 30 poolt- ja 21 vastuhäälega. 2025. aastal algatas valitsus taganemise seaduse, mis võeti vastu 81 poolt- ja 1 vastuhäälega.",
-    "en": "In 2023 members of the EKRE faction together with Reform MP Ants Laaneots tabled a bill to denounce the convention; it was rejected 30 to 21. In 2025 the government tabled a withdrawal law, which passed 81 to 1."
+    "et": "2023. aastal algatasid EKRE fraktsiooni liikmed koos Reformierakonna fraktsiooni liikme Ants Laaneotsaga eelnõu konventsiooni denonsseerimiseks; see lükati tagasi 30 poolt- ja 21 vastuhäälega. 2025. aastal algatas valitsus taganemise seaduse, mis võeti vastu 81 poolt- ja 1 vastuhäälega. Põhjusena toodi halvenenud julgeolekuolukord.",
+    "en": "In 2023 members of the EKRE faction together with Reform MP Ants Laaneots tabled a bill to denounce the convention; it was rejected 30 to 21. In 2025 the government tabled a withdrawal law, which passed 81 to 1. The reason given was the worsened security situation."
    },
    "ballots": [
     {
@@ -5146,8 +5146,8 @@
    "et": "Valimiskampaaniate kuludele ja valimisreklaami mahule peaks kehtima ülempiir.",
    "en": "There should be a cap on election campaign spending and on the amount of election advertising.",
    "info": {
-    "et": "Erakonnad ja kandidaadid kulutavad valimistel raha reklaamile. 2021. aastal tehti Riigikogus ettepanek analüüsida, kuidas vähendada raha mõju ja raiskamist valimistel, sealhulgas seada ülempiir valimiskuludele ja valimisreklaami mahule – nii Riigikogu, kohalikel ja Euroopa Parlamendi valimistel kui ka rahvahääletustel.",
-    "en": "Parties and candidates spend money on advertising in elections. In 2021 a proposal was made in the Riigikogu to analyse how to reduce the influence of money and waste in elections, including capping election spending and the amount of election advertising – in parliamentary, local and European elections and in referendums."
+    "et": "Erakonnad ja kandidaadid kulutavad valimistel raha reklaamile. 2021. aastal tehti Riigikogus ettepanek analüüsida, kuidas vähendada raha mõju valimistel, sealhulgas seada ülempiir valimiskuludele ja valimisreklaami mahule – nii Riigikogu, kohalikel ja Euroopa Parlamendi valimistel kui ka rahvahääletustel.",
+    "en": "Parties and candidates spend money on advertising in elections. In 2021 a proposal was made in the Riigikogu to analyse how to reduce the influence of money in elections, including capping election spending and the amount of election advertising – in parliamentary, local and European elections and in referendums."
    },
    "means": {
     "yes": {
@@ -5188,8 +5188,8 @@
    "et": "Eesti tegi õigesti, et toetas ÜRO ülemaailmset ränderaamistikku (2018).",
    "en": "Estonia was right to support the UN Global Compact for Migration (2018).",
    "info": {
-    "et": "ÜRO ülemaailmne ränderaamistik (nn rändepakt) on ÜRO liikmesriikide 2018. aastal kokku lepitud deklaratsioon rändealase koostöö kohta, näiteks ebaseadusliku rände ennetamiseks ning inimkaubanduse ja -smugeldamise vastu võitlemiseks. Õiguskantsleri sõnul on see õiguslikult mittesiduv. Raamistik rõhutab, et igal riigil on suveräänne õigus kujundada oma rändepoliitikat. 2018. aastal võttis Riigikogu vastu avalduse, millega toetas raamistiku vastuvõtmist.",
-    "en": "The UN Global Compact for Migration is a declaration agreed by UN member states in 2018 on cooperation on migration, e.g. preventing illegal migration and fighting human trafficking and smuggling. According to the Chancellor of Justice it is not legally binding. The compact stresses that every state has the sovereign right to shape its own migration policy. In 2018 the Riigikogu adopted a statement supporting the compact."
+    "et": "ÜRO ülemaailmne ränderaamistik (nn rändepakt) on ÜRO liikmesriikide 2018. aastal kokku lepitud deklaratsioon rändealase koostöö kohta, näiteks ebaseadusliku rände ennetamiseks ning inimkaubanduse ja -smugeldamise vastu võitlemiseks. Õiguskantsleri sõnul on see õiguslikult mittesiduv. 2018. aastal võttis Riigikogu vastu avalduse, millega toetas raamistiku vastuvõtmist.",
+    "en": "The UN Global Compact for Migration is a declaration agreed by UN member states in 2018 on cooperation on migration, e.g. preventing illegal migration and fighting human trafficking and smuggling. According to the Chancellor of Justice it is not legally binding. In 2018 the Riigikogu adopted a statement supporting the compact."
    },
    "means": {
     "yes": {
@@ -5272,8 +5272,8 @@
    "et": "Riigikogu liikmed peaksid saama samal ajal olla ka valla- või linnavolikogu liikmed.",
    "en": "Members of parliament should be allowed to sit on a municipal council at the same time.",
    "info": {
-    "et": "Varem ei tohtinud Riigikogu liige kuuluda valla- või linnavolikokku. 2016. aastal vastu võetud seadusega see piirang kaotati, et Riigikogu liikmed saaksid kaasa rääkida oma elukohajärgse omavalitsuse elu korraldamisel. Küsimus on selles, kas see on õige.",
-    "en": "Members of parliament used to be barred from sitting on a municipal council. A law passed in 2016 removed this restriction so that MPs could have a say in running the municipality where they live. The question is whether this is right."
+    "et": "Varem ei tohtinud Riigikogu liige kuuluda valla- või linnavolikokku. 2016. aastal vastu võetud seadusega see piirang kaotati. Küsimus on selles, kas see on õige.",
+    "en": "Members of parliament used to be barred from sitting on a municipal council. A law passed in 2016 removed this restriction. The question is whether this is right."
    },
    "means": {
     "yes": {
@@ -5286,8 +5286,8 @@
     }
    },
    "context": {
-    "et": "Põhiseaduskomisjoni algatatud eelnõu võeti 2016. aastal vastu 58 poolt- ja 29 vastuhäälega; ettepanek see tagasi lükata (16 poolt, 46 vastu) ei läinud läbi. EKRE liikmete 2024. aasta eelnõu, mille järgi Riigikogu liige peaks volikokku valituks osutudes ühest mandaadist loobuma, lükati tagasi. 2026. aastal lükati tagasi ka Keskerakonna fraktsiooni liikme Andrei Korobeiniku eelnõu, mille järgi Riigikogu liikme volikogu liikme staatus peatuks.",
-    "en": "The bill, tabled by the Constitutional Committee, passed in 2016 by 58 to 29; a motion to reject it (16 for, 46 against) failed. A 2024 bill by EKRE MPs under which an MP elected to a council would have to give up one mandate was rejected. In 2026 a bill by Centre Party faction MP Andrei Korobeinik under which an MP's council membership would be suspended was also rejected."
+    "et": "Põhiseaduskomisjoni algatatud eelnõu võeti 2016. aastal vastu 58 poolt- ja 29 vastuhäälega; ettepanek see tagasi lükata (16 poolt, 46 vastu) ei läinud läbi. Komisjoni sõnul saaksid Riigikogu liikmed nii kaasa rääkida oma koduvalla või -linna asjades. EKRE liikmete 2024. aasta eelnõu, mille järgi Riigikogu liige peaks volikokku valituks osutudes ühest mandaadist loobuma, lükati tagasi. 2026. aastal lükati tagasi ka Keskerakonna fraktsiooni liikme Andrei Korobeiniku eelnõu, mille järgi Riigikogu liikme volikogu liikme staatus peatuks.",
+    "en": "The bill, tabled by the Constitutional Committee, passed in 2016 by 58 to 29; a motion to reject it (16 for, 46 against) failed. The committee said MPs could then have a say in the affairs of their home municipality. A 2024 bill by EKRE MPs under which an MP elected to a council would have to give up one mandate was rejected. In 2026 a bill by Centre Party faction MP Andrei Korobeinik under which an MP's council membership would be suspended was also rejected."
    },
    "variants": [
     {
@@ -5678,8 +5678,8 @@
    "et": "Maksuvaba tulu tuleks tõsta alampalga suuruseks.",
    "en": "The tax-free allowance should be raised to the level of the minimum wage.",
    "info": {
-    "et": "Maksuvaba tulu on sissetuleku osa, millelt tulumaksu ei maksta. 2021. ja 2022. aastal tehti ettepanek tõsta see alampalga tasemele (654 eurot kuus), et parandada madalapalgaliste toimetulekut ja suurendada motivatsiooni töötada. Alates 2026. aastast on maksuvaba tulu 700 eurot kuus.",
-    "en": "The tax-free allowance is the part of income on which no income tax is paid. In 2021 and 2022 it was proposed to raise it to the minimum wage (€654 a month) to help low earners and make work more worthwhile. Since 2026 the tax-free allowance has been €700 a month."
+    "et": "Maksuvaba tulu on sissetuleku osa, millelt tulumaksu ei maksta. 2021. ja 2022. aastal tehti ettepanek tõsta see alampalga tasemele (654 eurot kuus). Alates 2026. aastast on maksuvaba tulu 700 eurot kuus.",
+    "en": "The tax-free allowance is the part of income on which no income tax is paid. In 2021 and 2022 it was proposed to raise it to the minimum wage (€654 a month). Since 2026 the tax-free allowance has been €700 a month."
    },
    "means": {
     "yes": {
@@ -5692,8 +5692,8 @@
     }
    },
    "context": {
-    "et": "SDE fraktsiooni eelnõud aastatest 2021 ja 2022; mõlemad lükati tagasi.",
-    "en": "Bills by the SDE faction in 2021 and 2022; both were rejected."
+    "et": "SDE fraktsiooni kolm eelnõu aastatest 2021–2022; kõik lükati tagasi. Algatajate sõnul parandaks see madalapalgaliste toimetulekut ja suurendaks motivatsiooni töötada.",
+    "en": "Three bills by the SDE faction in 2021–2022; all were rejected. Their authors said this would help low earners and make work more worthwhile."
    },
    "variants": [
     {
@@ -5734,8 +5734,8 @@
    "et": "Haige töötaja peaks saama hüvitist juba esimestest haiguspäevadest.",
    "en": "Sick workers should receive sick pay from the first days of illness.",
    "info": {
-    "et": "Haigushüvitis on raha, mida haige töötaja saab palga asemel. Praegu ei saa esimese kolme haiguspäeva eest midagi, 4.–8. päeva eest maksab tööandja ja alates 9. päevast Tervisekassa 70% palgast. Vahepeal kehtinud ajutise korra järgi jäi hüvitiseta ainult esimene päev. Pooldajate sõnul aitaks varasem hüvitamine, et haigena tööle ei mindaks.",
-    "en": "Sick pay is money a sick worker receives instead of wages. At present nothing is paid for the first three days of illness, the employer pays for days 4–8 and the Health Insurance Fund pays 70% of wages from day 9. Under earlier temporary rules only the first day went unpaid. Supporters say paying sooner would stop people going to work sick."
+    "et": "Haigushüvitis on raha, mida haige töötaja saab palga asemel. Praegu ei saa esimese kolme haiguspäeva eest midagi, 4.–8. päeva eest maksab tööandja ja alates 9. päevast Tervisekassa 70% palgast. Vahepeal kehtinud ajutise korra järgi jäi hüvitiseta ainult esimene päev.",
+    "en": "Sick pay is money a sick worker receives instead of wages. At present nothing is paid for the first three days of illness, the employer pays for days 4–8 and the Health Insurance Fund pays 70% of wages from day 9. Under earlier temporary rules only the first day went unpaid."
    },
    "means": {
     "yes": {
@@ -5748,8 +5748,8 @@
     }
    },
    "context": {
-    "et": "SDE fraktsiooni eelnõud aastatest 2020 ja 2021; mõlemad lükati tagasi. Keskerakonna fraktsioon tegi 2023. aastal kaks ettepanekut jätta kehtima ajutine kord (töötaja omavastutus ainult esimene päev); mõlemad lükati tagasi.",
-    "en": "Bills by the SDE faction in 2020 and 2021; both were rejected. In 2023 the Centre Party faction made two proposals to keep the temporary rules (worker bears only the first day); both were rejected."
+    "et": "SDE fraktsiooni eelnõud aastatest 2020 ja 2021; mõlemad lükati tagasi. Keskerakonna fraktsioon tegi 2023. aastal kaks ettepanekut jätta kehtima ajutine kord (töötaja omavastutus ainult esimene päev); mõlemad lükati tagasi. Sarnane Keskerakonna eelnõu lükati tagasi ka 2025. aastal. SDE sõnul aitaks varasem hüvitamine, et haigena tööle ei mindaks.",
+    "en": "Bills by the SDE faction in 2020 and 2021; both were rejected. In 2023 the Centre Party faction made two proposals to keep the temporary rules (worker bears only the first day); both were rejected. A similar Centre Party bill was also rejected in 2025. SDE said paying sooner would keep people from going to work sick."
    },
    "variants": [
     {
@@ -5846,8 +5846,8 @@
    "et": "Erakondade liikmete nimed ei peaks olema avalikud.",
    "en": "The names of party members should not be public.",
    "info": {
-    "et": "Erakondade liikmete nimed on avalikud ja kõigile kättesaadavad äriregistris. 2021. aasta eelnõu oleks nende avalikustamise lõpetanud; algatajate sõnul võib erakondlik kuuluvus mõjutada inimese väljavaateid tööturul.",
-    "en": "The names of party members are public and available to everyone in the Business Register. A 2021 bill would have ended their publication; its authors argued that party membership can affect a person's job prospects."
+    "et": "Erakondade liikmete nimed on avalikud ja kõigile kättesaadavad äriregistris. 2021. aasta eelnõu oleks nende avalikustamise lõpetanud.",
+    "en": "The names of party members are public and available to everyone in the Business Register. A 2021 bill would have ended their publication."
    },
    "means": {
     "yes": {
@@ -5860,8 +5860,8 @@
     }
    },
    "context": {
-    "et": "EKRE fraktsiooni 2021. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 48 poolt- ja 16 vastuhäälega.",
-    "en": "A 2021 bill by the EKRE faction; a motion to reject it passed 48 to 16."
+    "et": "EKRE fraktsiooni 2021. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 48 poolt- ja 16 vastuhäälega. Algatajate sõnul võib erakondlik kuuluvus mõjutada inimese väljavaateid tööturul.",
+    "en": "A 2021 bill by the EKRE faction; a motion to reject it passed 48 to 16. Its authors argued that party membership can affect a person's job prospects."
    },
    "variants": [
     {
@@ -6035,8 +6035,8 @@
    "et": "Apteekide omamisele peaksid kehtima piirangud – näiteks ei tohiks apteeke omada ravimite hulgimüüjad.",
    "en": "There should be restrictions on who may own pharmacies – for example, drug wholesalers should not own them.",
    "info": {
-    "et": "Seadus piiras, kes tohib apteeke omada; näiteks ei tohtinud apteeki omada ravimite hulgimüüja. 2019. aasta eelnõu oleks need omandipiirangud kaotanud, nii et apteegi omanik võiks olla ükskõik milline isik, sh ravimite hulgimüüja. Algatajate sõnul oleks muidu suletud 64% apteekidest ja ravimite kättesaadavus halvenenud.",
-    "en": "The law restricted who may own pharmacies; for example, drug wholesalers could not. A 2019 bill would have removed these ownership restrictions, so that anyone, including a wholesaler, could own a pharmacy. Its authors said that otherwise 64% of pharmacies would close and access to medicines would suffer."
+    "et": "Seadus piiras, kes tohib apteeke omada; näiteks ei tohtinud apteeki omada ravimite hulgimüüja. 2019. aasta eelnõu oleks need omandipiirangud kaotanud, nii et apteegi omanik võiks olla ükskõik milline isik, sh ravimite hulgimüüja.",
+    "en": "The law restricted who may own pharmacies; for example, drug wholesalers could not. A 2019 bill would have removed these ownership restrictions, so that anyone, including a wholesaler, could own a pharmacy."
    },
    "means": {
     "yes": {
@@ -6049,8 +6049,8 @@
     }
    },
    "context": {
-    "et": "Keskerakonna, EKRE ja Isamaa fraktsiooni 2019. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 50 poolt- ja 46 vastuhäälega.",
-    "en": "A 2019 bill by the Centre Party, EKRE and Isamaa factions; a motion to reject it passed 50 to 46."
+    "et": "Keskerakonna, EKRE ja Isamaa fraktsiooni 2019. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 50 poolt- ja 46 vastuhäälega. Algatajate sõnul oleks muidu suletud 64% apteekidest ja ravimite kättesaadavus halvenenud.",
+    "en": "A 2019 bill by the Centre Party, EKRE and Isamaa factions; a motion to reject it passed 50 to 46. Its authors said that otherwise 64% of pharmacies would close and access to medicines would suffer."
    },
    "variants": [
     {
@@ -6077,8 +6077,8 @@
    "et": "Kohalikel valimistel peaksid kandidaatide nimekirju saama esitada ainult erakonnad, mitte valimisliidud.",
    "en": "In local elections, only political parties – not electoral alliances – should be able to field candidate lists.",
    "info": {
-    "et": "Kohalikel valimistel saavad nimekirju esitada nii erakonnad kui ka valimisliidud. Valimisliit on juriidiliselt seltsing, st inimeste kokkulepe koos kandideerida, mitte registreeritud erakond. 2023. aasta eelnõu oleks jätnud nimekirjade esitamise õiguse ainult erakondadele; algatajate sõnul tagaks see poliitilise vastutuse kohalikus võimus.",
-    "en": "In local elections both parties and electoral alliances can field lists. Legally, an electoral alliance is a partnership – an agreement between people to run together – not a registered party. A 2023 bill would have let only parties field lists; its authors said this would ensure political accountability in local government."
+    "et": "Kohalikel valimistel saavad nimekirju esitada nii erakonnad kui ka valimisliidud. Valimisliit on juriidiliselt seltsing, st inimeste kokkulepe koos kandideerida, mitte registreeritud erakond. 2023. aasta eelnõu oleks jätnud nimekirjade esitamise õiguse ainult erakondadele.",
+    "en": "In local elections both parties and electoral alliances can field lists. Legally, an electoral alliance is a partnership – an agreement between people to run together – not a registered party. A 2023 bill would have let only parties field lists."
    },
    "means": {
     "yes": {
@@ -6091,8 +6091,8 @@
     }
    },
    "context": {
-    "et": "EKRE fraktsiooni liikmete Ants Froschi ja Rain Epleri 2023. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 44 poolt- ja 15 vastuhäälega. EKRE fraktsiooni sarnane eelnõu lükati tagasi ka 2024. aastal.",
-    "en": "A 2023 bill by EKRE faction MPs Ants Frosch and Rain Epler; a motion to reject it passed 44 to 15. A similar EKRE faction bill was also rejected in 2024."
+    "et": "EKRE fraktsiooni liikmete Ants Froschi ja Rain Epleri 2023. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 44 poolt- ja 15 vastuhäälega. EKRE fraktsiooni sarnane eelnõu lükati tagasi ka 2024. aastal. Algatajate sõnul tagaks see poliitilise vastutuse kohalikus võimus.",
+    "en": "A 2023 bill by EKRE faction MPs Ants Frosch and Rain Epler; a motion to reject it passed 44 to 15. A similar EKRE faction bill was also rejected in 2024. The authors said this would ensure political accountability in local government."
    },
    "variants": [
     {
@@ -6322,8 +6322,8 @@
    "et": "Kohalikel valimistel kandideerijad peaksid oskama eesti keelt kõrgel (C1) tasemel.",
    "en": "Candidates in local elections should be required to speak Estonian at an advanced (C1) level.",
    "info": {
-    "et": "2022. aasta eelnõu oleks nõudnud kohalikel valimistel kandideerijatelt eesti keele oskust C1-tasemel, mida keeleseadus nõuab juhtimisega seotud töökohtadel; algatajate sõnul on see vajalik, et osaleda volikogu istungitel ja komisjonides.",
-    "en": "A 2022 bill would have required local election candidates to speak C1-level Estonian, the level the Language Act requires for management jobs; its authors said this is needed to take part in council sessions and committees."
+    "et": "2022. aasta eelnõu oleks nõudnud kohalikel valimistel kandideerijatelt eesti keele oskust C1-tasemel, mida keeleseadus nõuab juhtimisega seotud töökohtadel.",
+    "en": "A 2022 bill would have required local election candidates to speak C1-level Estonian, the level the Language Act requires for management jobs."
    },
    "means": {
     "yes": {
@@ -6336,8 +6336,8 @@
     }
    },
    "context": {
-    "et": "EKRE fraktsiooni 2022. aasta eelnõu; ettepanek see tagasi lükata (17 poolt, 25 vastu) ei läinud läbi, kuid seadusena eelnõu vastu ei võetud.",
-    "en": "A 2022 bill by the EKRE faction; a motion to reject it (17 for, 25 against) failed, but the bill was never adopted."
+    "et": "EKRE fraktsiooni 2022. aasta eelnõu; ettepanek see tagasi lükata (17 poolt, 25 vastu) ei läinud läbi, kuid seadusena eelnõu vastu ei võetud. Algatajate sõnul on see vajalik, et osaleda volikogu istungitel ja komisjonides.",
+    "en": "A 2022 bill by the EKRE faction; a motion to reject it (17 for, 25 against) failed, but the bill was never adopted. Its authors said this is needed to take part in council sessions and committees."
    },
    "variants": [
     {
@@ -6546,8 +6546,8 @@
    "et": "Eesti peaks kehtestama ajutise piirikontrolli Läti piiril ja Soome suunal.",
    "en": "Estonia should introduce temporary border checks on the Latvian border and towards Finland.",
    "info": {
-    "et": "Küsimus on selles, kas Eesti peaks ebaseadusliku rände tõkestamiseks ajutiselt kontrollima ka piiriületusi Läti maismaapiiril ja Soome merepiiril.",
-    "en": "The question is whether, to stop illegal migration, Estonia should temporarily check crossings on its land border with Latvia and its sea border with Finland as well."
+    "et": "Küsimus on selles, kas Eesti peaks ajutiselt kontrollima ka piiriületusi Läti maismaapiiril ja Soome merepiiril.",
+    "en": "The question is whether Estonia should temporarily check crossings on its land border with Latvia and its sea border with Finland as well."
    },
    "means": {
     "yes": {
@@ -6560,8 +6560,8 @@
     }
    },
    "context": {
-    "et": "EKRE fraktsiooni otsuse eelnõu oleks kohustanud valitsust viivitamatult kehtestama ajutise piirikontrolli Läti piiril ja Soome merepiiril. See sai detsembris 2026 14 poolt- ja 45 vastuhäält.",
-    "en": "A draft resolution by the EKRE group would have obliged the government to introduce temporary border control on the Latvian border and the Finnish sea border without delay. In December 2026 it got 14 votes for and 45 against."
+    "et": "EKRE fraktsiooni otsuse eelnõu oleks kohustanud valitsust viivitamatult kehtestama ajutise piirikontrolli Läti piiril ja Soome merepiiril. See sai detsembris 2026 14 poolt- ja 45 vastuhäält. Algatajate sõnul oli eesmärk tõkestada ebaseaduslikku rännet.",
+    "en": "A draft resolution by the EKRE group would have obliged the government to introduce temporary border control on the Latvian border and the Finnish sea border without delay. In December 2026 it got 14 votes for and 45 against. Its authors said the aim was to stop illegal migration."
    },
    "variants": [
     {
