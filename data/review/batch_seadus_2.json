@@ -1,0 +1,219 @@
+[
+ {
+  "id": "mp_perks", "topic": "democracy", "axis": null, "pole": 0,
+  "et": "Riigikogu liikmete kuluhüvitisi ja muid hüvesid (nt lahkumishüvitist) tuleks vähendada.",
+  "en": "MPs' expense allowances and other benefits (e.g. severance pay) should be reduced.",
+  "info": {
+   "et": "Riigikogu liikmed saavad lisaks ametipalgale hüvitist tööga seotud kulude katteks (kuluhüvitis) ning Riigikogust lahkudes teatud juhtudel lahkumishüvitist. Aastatel 2015–2021 tehti mitu ettepanekut neid hüvesid vähendada: kaotada kuluhüvitised, piirata need 10%-ga ametipalgast või hoida neilt raha kokku muudeks kuludeks, ning maksta tagasiastumisel hüvitist vaid ühe kuu palga ulatuses ja vaid siis, kui liige on olnud ametis vähemalt kaks aastat.",
+   "en": "Besides their salary, MPs receive an allowance to cover work-related costs (expense allowance) and, in some cases, severance pay when they leave parliament. In 2015–2021 several proposals were made to reduce these: abolish the expense allowance, cap it at 10% of the salary or save money on it for other needs, and pay resigning MPs only one month's salary and only if they served at least two years."
+  },
+  "means": {
+   "yes": {"et": "Riigikogu liikmete kuluhüvitised ja lahkumishüvitised on väiksemad.", "en": "MPs' expense allowances and severance pay are smaller."},
+   "no": {"et": "Need hüved jäävad praegusele tasemele.", "en": "These benefits stay at the current level."}
+  },
+  "context": {
+   "et": "Ettepanekuid tegid EKRE fraktsioon (2015), Vabaerakonna fraktsioon (2016, 2018) ja SDE fraktsioon (2021); kõik lükati tagasi.",
+   "en": "Proposals came from the EKRE faction (2015), the Free Party faction (2016, 2018) and the SDE faction (2021); all were rejected."
+  },
+  "variants": [{"et": "Riigikogu liikmete kuluhüvitised ja lahkumishüvitised võivad jääda praegusele tasemele.", "en": "MPs' expense allowances and severance pay can stay at the current level.", "flip": true}],
+  "ballots": [
+   {"mark": 90, "type": "REJ", "date": "2015-11-11", "agree": "against", "note": "Kuluhüvitiste kaotamise eelnõu tagasilükkamine"},
+   {"mark": 272, "type": "REJ", "date": "2016-10-27", "agree": "against", "note": "Lahkumishüvitise piiramise eelnõu tagasilükkamine (2016)"},
+   {"mark": 647, "type": "REJ", "date": "2018-10-24", "agree": "against", "note": "Kuluhüvitiste vähendamise eelnõu tagasilükkamine"},
+   {"mark": 669, "type": "REJ", "date": "2018-11-07", "agree": "against", "note": "Lahkumishüvitise vähendamise eelnõu tagasilükkamine (2018)"},
+   {"mark": 396, "type": "REJ", "date": "2021-09-15", "agree": "against", "note": "Kuluhüvitistest kokkuhoiu eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "flat_allowance", "topic": "taxes", "axis": "econ", "pole": 1,
+  "et": "Kõigile peaks kehtima ühesugune maksuvaba tulu, sõltumata sissetuleku suurusest.",
+  "en": "Everyone should have the same tax-free allowance, regardless of income.",
+  "info": {
+   "et": "Maksuvaba tulu on sissetuleku osa, millelt tulumaksu ei maksta. 2020. aastal sõltus maksuvaba tulu suurus inimese aastatulust. 2020. aasta eelnõu oleks taastanud lihtsa süsteemi, kus kõigile kehtib ühesugune maksuvaba tulu (500 eurot kuus) ja üks tulumaksumäär.",
+   "en": "The tax-free allowance is the part of income on which no income tax is paid. In 2020 its size depended on a person's annual income. A 2020 bill would have restored a simple system with the same tax-free allowance for everyone (€500 a month) and a single income tax rate."
+  },
+  "means": {
+   "yes": {"et": "Maksuvaba tulu on kõigile ühesugune.", "en": "The tax-free allowance is the same for everyone."},
+   "no": {"et": "Väiksema sissetulekuga inimestel on suurem maksuvaba tulu.", "en": "People with lower incomes get a larger tax-free allowance."}
+  },
+  "context": {
+   "et": "Reformierakonna fraktsiooni 2020. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 53 poolt- ja 31 vastuhäälega.",
+   "en": "A 2020 bill by the Reform faction; a motion to reject it passed 53 to 31."
+  },
+  "variants": [{"et": "Maksuvaba tulu peaks olema suurem väiksema sissetulekuga inimestel ja kahanema sissetuleku kasvades.", "en": "The tax-free allowance should be larger for people with lower incomes and shrink as income rises.", "flip": true}],
+  "ballots": [
+   {"mark": 151, "type": "REJ", "date": "2020-05-05", "agree": "against", "note": "Ühtse maksuvaba tulu taastamise eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "taxfree_minwage", "topic": "taxes", "axis": null, "pole": 0,
+  "et": "Maksuvaba tulu tuleks tõsta alampalga suuruseks.",
+  "en": "The tax-free allowance should be raised to the level of the minimum wage.",
+  "info": {
+   "et": "Maksuvaba tulu on sissetuleku osa, millelt tulumaksu ei maksta. 2021. ja 2022. aastal tehti ettepanek tõsta see alampalga tasemele (654 eurot kuus), et parandada madalapalgaliste toimetulekut ja suurendada motivatsiooni töötada.",
+   "en": "The tax-free allowance is the part of income on which no income tax is paid. In 2021 and 2022 it was proposed to raise it to the minimum wage (€654 a month) to help low earners and make work more worthwhile."
+  },
+  "means": {
+   "yes": {"et": "Alampalgalt tulumaksu ei maksta.", "en": "No income tax is paid on the minimum wage."},
+   "no": {"et": "Maksuvaba tulu jääb alampalgast väiksemaks.", "en": "The tax-free allowance stays below the minimum wage."}
+  },
+  "context": {
+   "et": "SDE fraktsiooni eelnõud aastatest 2021 ja 2022; mõlemad lükati tagasi.",
+   "en": "Bills by the SDE faction in 2021 and 2022; both were rejected."
+  },
+  "variants": [{"et": "Alampalka teeniv inimene ei peaks tulumaksu maksma.", "en": "Someone earning the minimum wage should not pay income tax.", "flip": false}],
+  "ballots": [
+   {"mark": 465, "type": "REJ", "date": "2021-12-15", "agree": "against", "note": "Maksuvaba tulu alampalgani tõstmise eelnõu tagasilükkamine (2021)"},
+   {"mark": 503, "type": "REJ", "date": "2022-03-15", "agree": "against", "note": "Maksuvaba tulu alampalgani tõstmise eelnõu tagasilükkamine (2022)"}
+  ]
+ },
+ {
+  "id": "sick_pay", "topic": "work", "axis": "econ", "pole": -1,
+  "et": "Haige töötaja peaks saama hüvitist juba esimestest haiguspäevadest.",
+  "en": "Sick workers should receive sick pay from the first days of illness.",
+  "info": {
+   "et": "Haigushüvitis on raha, mida haige töötaja saab palga asemel. Ettepanekute ajal maksis Haigekassa hüvitist alates üheksandast haiguspäevast. 2020. ja 2021. aastal tehti ettepanekud hüvitada ka esimesed päevad: ühe järgi oleksid esimesed kaheksa päeva hüvitanud Haigekassa ja tööandja kumbki 40% keskmisest töötasust, teise järgi oleks COVID-19 korral makstud 100% alates esimesest päevast. Pooldajate sõnul aitaks see, et haigena tööle ei mindaks.",
+   "en": "Sick pay is money a sick worker receives instead of wages. At the time of the proposals the Health Insurance Fund paid it from the ninth day of illness. In 2020 and 2021 proposals were made to cover the first days too: under one, the Fund and the employer would each pay 40% of average wages for the first eight days; under the other, COVID-19 cases would get 100% from day one. Supporters said this would stop people going to work sick."
+  },
+  "means": {
+   "yes": {"et": "Haigushüvitist makstakse juba esimestest päevadest.", "en": "Sick pay starts from the first days."},
+   "no": {"et": "Esimesed haiguspäevad jäävad suures osas hüvitamata.", "en": "The first days of illness stay largely unpaid."}
+  },
+  "context": {
+   "et": "SDE fraktsiooni eelnõud aastatest 2020 ja 2021; mõlemad lükati tagasi.",
+   "en": "Bills by the SDE faction in 2020 and 2021; both were rejected."
+  },
+  "variants": [{"et": "Haigushüvitist peaks makstama alates esimesest haiguspäevast.", "en": "Sick pay should be paid from the first day of illness.", "flip": false}],
+  "ballots": [
+   {"mark": 244, "type": "REJ", "date": "2020-11-18", "agree": "against", "note": "Esimeste haiguspäevade hüvitamise eelnõu tagasilükkamine"},
+   {"mark": 341, "type": "REJ", "date": "2021-04-14", "agree": "against", "note": "COVID-19 haigushüvitise eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "mortgage_deduction", "topic": "taxes", "axis": null, "pole": 0,
+  "et": "Kodulaenu intresse peaks saama maksustatavast tulust maha arvata.",
+  "en": "Mortgage interest should be deductible from taxable income.",
+  "info": {
+   "et": "Eluasemelaenu intresse sai maksustatavast tulust maha arvata, mis vähendas kodulaenu võtnud inimeste tulumaksu. Valitsuse 2021. aasta eelnõu oleks selle maksusoodustuse kaotanud alates 2022. aasta tulust. Eelnõu läbis esimese lugemise, kuid seadusena seda vastu ei võetud.",
+   "en": "Mortgage interest could be deducted from taxable income, lowering income tax for people with a home loan. A 2021 government bill would have abolished this tax break from 2022 income. It passed first reading but was never adopted."
+  },
+  "means": {
+   "yes": {"et": "Kodulaenu intressid vähendavad tulumaksu.", "en": "Mortgage interest reduces income tax."},
+   "no": {"et": "See maksusoodustus kaotatakse.", "en": "This tax break is abolished."}
+  },
+  "context": {
+   "et": "Vabariigi Valitsuse 2021. aasta eelnõu; ettepanek see tagasi lükata (20 poolt, 42 vastu) ei läinud läbi, kuid seadusena eelnõu vastu ei võetud.",
+   "en": "A 2021 government bill; a motion to reject it (20 for, 42 against) failed, but the bill was never adopted."
+  },
+  "variants": [{"et": "Kodulaenu intresside maksusoodustus tuleks kaotada.", "en": "The tax break on mortgage interest should be abolished.", "flip": true}],
+  "ballots": [
+   {"mark": 402, "type": "REJ", "date": "2021-06-17", "agree": "for", "note": "Eluasemelaenu intresside maksusoodustuse kaotamise eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "party_member_privacy", "topic": "democracy", "axis": null, "pole": 0,
+  "et": "Erakondade liikmete nimed ei peaks olema avalikud.",
+  "en": "The names of party members should not be public.",
+  "info": {
+   "et": "Erakondade liikmete nimed on avalikud ja kõigile kättesaadavad äriregistris. 2021. aasta eelnõu oleks nende avalikustamise lõpetanud; algatajate sõnul võib erakondlik kuuluvus mõjutada inimese väljavaateid tööturul.",
+   "en": "The names of party members are public and available to everyone in the Business Register. A 2021 bill would have ended their publication; its authors argued that party membership can affect a person's job prospects."
+  },
+  "means": {
+   "yes": {"et": "Erakondade liikmenimekirjad ei ole avalikud.", "en": "Party membership lists are not public."},
+   "no": {"et": "Liikmete nimed jäävad avalikuks, nagu praegu.", "en": "Members' names stay public, as now."}
+  },
+  "context": {
+   "et": "EKRE fraktsiooni 2021. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 48 poolt- ja 16 vastuhäälega.",
+   "en": "A 2021 bill by the EKRE faction; a motion to reject it passed 48 to 16."
+  },
+  "variants": [{"et": "Erakondade liikmete nimed peaksid olema avalikud, nagu praegu.", "en": "The names of party members should be public, as now.", "flip": true}],
+  "ballots": [
+   {"mark": 416, "type": "REJ", "date": "2021-11-09", "agree": "against", "note": "Erakonnaliikmete avalikustamise lõpetamise eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "party_finance", "topic": "democracy", "axis": null, "pole": 0,
+  "et": "Erakondade rahastamise järelevalvet tuleks tugevdada ja rikkumiste eest selgemalt karistada.",
+  "en": "Oversight of party financing should be strengthened, with clearer penalties for violations.",
+  "info": {
+   "et": "Erakondade rahastamist kontrollib erakondade rahastamise järelevalve komisjon (ERJK). 2021. aasta eelnõu oleks täpsustanud ERJK õigusi, muutnud rikkumiste eest rakendatavad sanktsioonid selgemaks ja suurendanud ERJK eelarvet. Eelnõu läbis esimese lugemise, kuid seadusena seda vastu ei võetud.",
+   "en": "Party financing is supervised by the Political Party Funding Supervision Committee (ERJK). A 2021 bill would have clarified its powers, made penalties for violations clearer and increased its budget. It passed first reading but was never adopted."
+  },
+  "means": {
+   "yes": {"et": "ERJK saab rohkem õigusi ja raha, karistused on selgemad.", "en": "The ERJK gets more powers and funding, and penalties are clearer."},
+   "no": {"et": "Järelevalve jääb praegusel kujul.", "en": "Oversight stays as it is."}
+  },
+  "context": {
+   "et": "SDE fraktsiooni 2021. aasta eelnõu; ettepanek see tagasi lükata (17 poolt, 66 vastu) ei läinud läbi, kuid seadusena eelnõu vastu ei võetud.",
+   "en": "A 2021 bill by the SDE faction; a motion to reject it (17 for, 66 against) failed, but it was never adopted."
+  },
+  "variants": [{"et": "Erakondade rahastamise järelevalve komisjonil (ERJK) peaks olema rohkem õigusi ja raha.", "en": "The party funding supervision committee (ERJK) should have more powers and funding.", "flip": false}],
+  "ballots": [
+   {"mark": 321, "type": "REJ", "date": "2021-04-21", "agree": "against", "note": "Erakondade rahastamise järelevalve tugevdamise eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "biometric_db", "topic": "justice", "axis": null, "pole": 0,
+  "et": "Riik peaks koondama inimeste biomeetrilised andmed ühte keskandmebaasi, et isikuid kindlamalt tuvastada ja kuritegusid lahendada.",
+  "en": "The state should gather people's biometric data into one central database to identify people more reliably and solve crimes.",
+  "info": {
+   "et": "Biomeetrilised andmed on inimese keha tunnustel põhinevad andmed, mida kasutatakse isiku tuvastamiseks. Varem olid need mitmes eri ministeeriumi andmebaasis. 2021. aasta seadusega loodi keskne andmekogu ABIS. Seaduse järgi pääsevad andmetele ligi ainult volitatud ametnikud oma tööülesannete täitmiseks ja inimesel on õigus teada, kes tema andmeid on vaadanud.",
+   "en": "Biometric data is data based on a person's physical features, used to identify them. It used to be held in several databases of different ministries. A 2021 law created a central database, ABIS. Under the law only authorised officials can access it for their duties, and people have the right to know who has viewed their data."
+  },
+  "means": {
+   "yes": {"et": "Biomeetrilised andmed on ühes keskandmebaasis, nagu nüüd seaduses.", "en": "Biometric data is held in one central database, as the law now provides."},
+   "no": {"et": "Selliseid andmeid ei peaks ühte kohta koondama.", "en": "Such data should not be gathered in one place."}
+  },
+  "context": {
+   "et": "Vabariigi Valitsuse eelnõu võeti 2021. aastal vastu 56 poolt- ja 38 vastuhäälega; ettepanek see tagasi lükata (18 poolt, 59 vastu) ei läinud läbi.",
+   "en": "The government bill passed in 2021 by 56 to 38; a motion to reject it (18 for, 59 against) failed."
+  },
+  "variants": [{"et": "Inimeste biomeetrilisi andmeid ei peaks koondama ühte keskandmebaasi.", "en": "People's biometric data should not be gathered into one central database.", "flip": true}],
+  "ballots": [
+   {"mark": 366, "type": "REJ", "date": "2021-04-21", "agree": "against", "note": "Biomeetrilise andmekogu (ABIS) eelnõu tagasilükkamine"},
+   {"mark": 366, "type": "FIN", "date": "2021-06-15", "agree": "for", "note": "Biomeetrilise andmekogu (ABIS) loomise seadus"}
+  ]
+ },
+ {
+  "id": "election_ads", "topic": "democracy", "axis": null, "pole": 0,
+  "et": "Poliitiline välireklaam ja valimisagitatsioon valimispäeval peaksid olema lubatud.",
+  "en": "Political outdoor advertising and campaigning on election day should be allowed.",
+  "info": {
+   "et": "Varem oli valimisseadustes valimispäeval valimisagitatsioon keelatud ning kehtis poliitilise välireklaami (nt tänavaplakatite) keeld. 2019. aasta seadusega need keelud kaotati.",
+   "en": "Election laws used to ban campaigning on election day and political outdoor advertising (e.g. street posters). A 2019 law removed these bans."
+  },
+  "means": {
+   "yes": {"et": "Välireklaam ja valimispäeval agiteerimine on lubatud, nagu praegu.", "en": "Outdoor ads and election-day campaigning are allowed, as now."},
+   "no": {"et": "Need peaksid olema keelatud.", "en": "They should be banned."}
+  },
+  "context": {
+   "et": "Vabariigi Valitsuse eelnõu võeti 2019. aastal vastu 62 poolt- ja 23 vastuhäälega.",
+   "en": "The government bill passed in 2019 by 62 to 23."
+  },
+  "variants": [{"et": "Valimispäeval peaks agiteerimine olema keelatud ning poliitiline välireklaam keelatud.", "en": "Campaigning on election day and political outdoor advertising should be banned.", "flip": true}],
+  "ballots": [
+   {"mark": 51, "type": "FIN", "date": "2019-12-11", "agree": "for", "note": "Valimispäeva agitatsiooni ja välireklaami keelu kaotamine"}
+  ]
+ },
+ {
+  "id": "pharmacy_reform", "topic": "health", "axis": null, "pole": 0,
+  "et": "Apteekide omamisele peaksid kehtima piirangud – näiteks ei tohiks apteeke omada ravimite hulgimüüjad.",
+  "en": "There should be restrictions on who may own pharmacies – for example, drug wholesalers should not own them.",
+  "info": {
+   "et": "Seadus piiras, kes tohib apteeke omada; näiteks ei tohtinud apteeki omada ravimite hulgimüüja. 2019. aasta eelnõu oleks need omandipiirangud kaotanud, nii et apteegi omanik võiks olla ükskõik milline isik, sh ravimite hulgimüüja. Algatajate sõnul oleks muidu suletud 64% apteekidest ja ravimite kättesaadavus halvenenud.",
+   "en": "The law restricted who may own pharmacies; for example, drug wholesalers could not. A 2019 bill would have removed these ownership restrictions, so that anyone, including a wholesaler, could own a pharmacy. Its authors said that otherwise 64% of pharmacies would close and access to medicines would suffer."
+  },
+  "means": {
+   "yes": {"et": "Apteekide omamisele kehtivad piirangud.", "en": "Pharmacy ownership is restricted."},
+   "no": {"et": "Apteeki võib omada igaüks, ka hulgimüüja.", "en": "Anyone, including a wholesaler, may own a pharmacy."}
+  },
+  "context": {
+   "et": "Keskerakonna, EKRE ja Isamaa fraktsiooni 2019. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 50 poolt- ja 46 vastuhäälega.",
+   "en": "A 2019 bill by the Centre Party, EKRE and Isamaa factions; a motion to reject it passed 50 to 46."
+  },
+  "variants": [{"et": "Apteeki peaks saama omada igaüks, ka ravimite hulgimüüja.", "en": "Anyone, including a drug wholesaler, should be able to own a pharmacy.", "flip": true}],
+  "ballots": [
+   {"mark": 118, "type": "REJ", "date": "2019-12-17", "agree": "for", "note": "Apteekide omandipiirangute kaotamise eelnõu tagasilükkamine"}
+  ]
+ }
+]

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<!-- test version: keep out of search engines until the official candidate lists are in -->
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hääletuskaart</title>
+<meta name="description" content="Vasta küsimustele ja vaata, millise erakonna ja millise Riigikogu liikme tegelikud hääletused on sinu vaadetele kõige lähemal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=11">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" data-go="intro"><span class="logo" aria-hidden="true"></span>Hääletuskaart<small class="beta" data-t="beta"></small></a>
+  <div class="lang" role="group" aria-label="Keel / Language">
+    <button data-lang="et" aria-pressed="true">ET</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main id="app">
+  <section id="intro" class="screen">
+    <div class="card edge hero" style="--h:210">
+      <span class="pill" id="introPill"></span>
+      <h1 data-t="title"></h1>
+      <p class="lede" data-t="lede"></p>
+      <ul class="facts" id="facts"></ul>
+    </div>
+    <h2 class="sec-title" data-t="chooseLength"></h2>
+    <div class="modes" id="modes"></div>
+    <div id="resume"></div>
+    <p class="fine center" id="stamp"></p>
+  </section>
+
+  <section id="quiz" class="screen" hidden>
+    <div class="segs" id="segs" aria-hidden="true"></div>
+    <article class="card edge qcard" id="qcard">
+      <div class="qcard-top">
+        <span class="pill" id="topicPill"></span>
+        <span class="qnum" id="qnum" aria-hidden="true"></span>
+      </div>
+      <p class="tb-hint" id="tbHint" hidden></p>
+      <div class="statement-box" id="statementBox">
+        <h2 class="statement" id="statement"></h2>
+        <button class="explain" id="infobtn"></button>
+      </div>
+      <div class="options" id="answers" role="radiogroup"></div>
+      <div class="qcard-foot">
+        <button class="navbtn" id="back"></button>
+        <span class="counter" id="counter"></span>
+        <button class="navbtn" id="skip"></button>
+      </div>
+    </article>
+  </section>
+
+  <section id="weights" class="screen" hidden>
+    <div class="segs" id="prioSegs" aria-hidden="true"></div>
+    <article class="card edge qcard prio" id="prioCard">
+      <div class="qcard-top">
+        <span class="pill" id="prioPill"></span>
+        <span class="qnum" id="prioNum" aria-hidden="true"></span>
+      </div>
+      <h2 class="statement" id="prioQ"></h2>
+      <div class="hint" id="prioHint"></div>
+      <div class="options" id="prioOpts" role="radiogroup"></div>
+      <div class="qcard-foot">
+        <button class="navbtn" id="prioBack"></button>
+        <span class="counter" id="prioCounter"></span>
+        <button class="navbtn" id="prioSkip"></button>
+      </div>
+    </article>
+  </section>
+
+  <section id="results" class="screen" hidden>
+    <div class="card edge hero result-hero" id="heroCard"></div>
+
+    <div class="card">
+      <div class="sec-head"><span class="pill" id="partiesPill"></span></div>
+      <div id="parties" class="parties"></div>
+      <div class="others" id="otherParties"></div>
+      <p class="close-note" id="closeNote" hidden></p>
+      <p class="fine" id="topicsLine"></p>
+      <details class="fine more-about"><summary data-t="partyNoteTitle"></summary><p data-t="partyNote"></p></details>
+    </div>
+
+    <div class="sec-head out"><span class="pill" id="axesPill"></span></div>
+    <p class="fine sec-lede" data-t="axesLede"></p>
+    <div id="axes" class="axes"></div>
+
+    <div class="card">
+      <div class="sec-head"><span class="pill" id="areasPill"></span></div>
+      <p class="fine sec-lede" data-t="areasLede"></p>
+      <div id="areas" class="areas"></div>
+    </div>
+
+    <div class="card">
+      <div class="sec-head"><span class="pill" id="mpPill"></span></div>
+      <div class="mp-filters">
+        <select id="district" aria-label="Valimisringkond"></select>
+        <label><input type="checkbox" id="activeOnly" checked> <span data-t="activeOnly"></span></label>
+      </div>
+      <ol id="mps" class="mps"></ol>
+    </div>
+
+    <div class="sec-head out"><span class="pill" id="breakdownPill"></span></div>
+    <p class="fine sec-lede" data-t="breakdownNote"></p>
+    <div id="breakdown" class="breakdown"></div>
+
+    <div class="actions">
+      <button class="ghost" id="restart" data-t="restart"></button>
+    </div>
+  </section>
+
+  <section id="method" class="screen prose" hidden></section>
+</main>
+
+<dialog id="modal">
+  <div class="sheet edge" id="sheet">
+    <div class="modal-head">
+      <div id="modalTitle"></div>
+      <button class="close" id="modalClose" aria-label="Sulge">✕</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+</dialog>
+
+<footer class="foot">
+  <a href="#" data-go="method" data-t="methodLink"></a>
+  <span id="source"></span>
+</footer>
+<script src="app.js?v=11"></script>
+</body>
+</html>

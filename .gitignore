@@ -1,0 +1,4 @@
+data/raw/
+data/api-docs.json
+.claude/
+__pycache__/

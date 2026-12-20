@@ -1,0 +1,714 @@
+2015-05-06 FIN  703 62-10  Eesti Vabariigi põhiseaduse muutmise seadus kohaliku omavalitsuse volikogu valimistel valimisea lang
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:  · EKRE:-1.0 VABA:+0.0
+2015-05-12 REJ    1 41-31  Põhikooli- ja gümnaasiumiseaduse ja kutseõppeasutuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-06-04 REJ   41 36-56  Sotsiaalmaksuseaduse, tulumaksuseaduse ja teiste seaduste muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2015-06-04 REJ   40 9-50  Tööturuteenuste ja -toetuste seaduse ning teiste seaduste muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:  · EKRE:+1.0 VABA:+1.0
+2015-06-09 REJ   43 13-48  Maapõueseaduse ja keskkonnatasude seaduse muutmise seadus
+     REF:-0.9 SDE:-1.0 ISA:-0.8 KESK:  · EKRE:+1.0 VABA:+1.0
+2015-06-10 REJ    4 53-32  Pühade ja tähtpäevade seaduse § 2 täiendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+0.8 KESK:-1.0 EKRE:-1.0 VABA:+0.0
+2015-06-10 FIN    8 56-1  Kindlustustegevuse seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:  · EKRE:  · VABA:+0.0
+2015-06-10 FIN   39 83-2  Euroopa Kosmoseagentuuri asutamise konventsiooniga ühinemise ning Eesti Vabariigi valitsuse ja Euroo
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.3 VABA:+1.0
+2015-06-11 FIN   36 57-40  Vabariigi Valitsuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+0.9 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-06-15 FIN   41 58-41  Sotsiaalmaksuseaduse, tulumaksuseaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-06-15 FIN   40 59-34  Tööturuteenuste ja -toetuste seaduse ning teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:+0.3 VABA:-1.0
+2015-06-15 FIN   15 92-2  Investeerimisfondide seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+0.0 VABA:+1.0
+2015-06-15 FIN   43 62-11  Maapõueseaduse ja keskkonnatasude seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2015-08-18 FIN   69 50-37  Riigikogu otsus „Euroopa Komisjoni ja Kreeka Vabariigi vahel sõlmitava vastastikuse mõistmise memora
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-09-15 REJ    6 43-34  Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-09-17 REJ    7 44-25  Kinnisasja omandamise kitsendamise seaduse täiendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:+0.7 VABA:-0.8
+2015-09-22 REJ   48 48-28  Politsei ja piirivalve seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+0.9 KESK:-1.0 EKRE:-1.0 VABA:  ·
+2015-09-23 REJ   18 53-33  Eesti Vabariigi põhiseaduse muutmise seadus Vabariigi Presidendi valimiskorra muutmiseks
+     REF:+1.0 SDE:+1.0 ISA:+0.8 KESK:-1.0 EKRE:-1.0 VABA:+0.0
+2015-09-23 REJ   53 49-17  Riigikogu otsus immigratsiooni kohta
+     REF:+1.0 SDE:+1.0 ISA:+0.8 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-09-23 FIN   52 62-5  Kollektiivse töötüli lahendamise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2015-09-29 REJ   42 29-42  Kohaliku omavalitsuse volikogu valimise seaduse ja sellega seonduvate seaduste muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+0.0
+2015-10-01 REJ   54 47-27  Korteriühistu vaidluste lahendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:+1.0 VABA:-0.8
+2015-10-15 FIN   83 59-7  Lennundusseaduse ning lennundusseaduse ja riigilõivuseaduse muutmise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+0.8 EKRE:-1.0 VABA:+0.8
+2015-10-21 FIN   68 50-3  Osamaksete ühtsesse kriisilahendusfondi ülekandmise ja ühiskasutusse võtmise lepingu ratifitseerimis
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+0.7 EKRE:+0.0 VABA:+1.0
+2015-10-21 REJ   97 21-26  Riigilõivuseaduse muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2015-10-22 REJ   14 49-20  Riigi õigusabi seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2015-10-27 FIN   50 36-2  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+     REF:-0.2 SDE:  · ISA:  · KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2015-10-27 FIN   86 38-4  Riigikogu otsus " Ettepaneku tegemine Vabariigi Valitsusele"
+     REF:-0.7 SDE:  · ISA:  · KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2015-10-27 REJ   49 47-15  Kohaliku omavalitsuse volikogu valimise seaduse § 34 täiendamise seadus
+     REF:+1.0 SDE:+0.9 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2015-10-28 FIN   67 77-2  Väärtpaberituru seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.4 VABA:+1.0
+2015-10-28 FIN   60 68-3  "Ühelt poolt Euroopa Liidu ja selle liikmesriikide ning teiselt poolt Islandi vahelise lepingu, mill
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.2 VABA:+1.0
+2015-10-28 REJ   98 8-30  Sotsiaalhoolekande seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2015-11-10 FIN   42 49-36  Kohaliku omavalitsuse volikogu valimise seaduse ja sellega seonduvate seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-0.5
+2015-11-10 REJ   59 43-36  Sotsiaalmaksuseaduse, tulumaksuseaduse ja teiste seaduste muutmise seaduse muutmise seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-11-11 REJ   78 51-35  Tulumaksuseaduse ja sotsiaalmaksuseaduse, tulumaksuseaduse ja teiste seaduste muutmise seaduse muutm
+     REF:+1.0 SDE:+0.9 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-11-11 REJ   90 53-15  Riigikogu liikme staatuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+0.0 EKRE:-1.0 VABA:-1.0
+2015-11-24 REJ  140 36-50  Põhikooli- ja gümnaasiumiseaduse ning erakooliseaduse muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-0.8 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2015-11-25 REJ   92 49-32  Tööturuteenuste ja -toetuste seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-11-25 REJ  114 41-42  Kooseluseaduse rakendamise seadus
+     REF:-1.0 SDE:-1.0 ISA:+0.8 KESK:+1.0 EKRE:+1.0 VABA:+0.8
+2015-11-25 FIN   84 61-16  Töövõimetoetuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+1.0
+2015-11-25 FIN   99 54-4  Sotsiaalmaksuseaduse, tulumaksuseaduse ja teiste seaduste muutmise seaduse ning tulumaksuseaduse ja 
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:  · EKRE:-1.0 VABA:-0.2
+2015-11-25 FIN  120 58-2  2015. aasta riigieelarve seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:  · EKRE:-1.0 VABA:+0.8
+2015-11-25 REJ  108 13-63  Eesti Vabariigi ja Venemaa Föderatsiooni vahelise Eesti-Vene riigipiiri lepingu ning Eesti Vabariigi
+     REF:-0.9 SDE:-1.0 ISA:-0.8 KESK:-1.0 EKRE:+1.0 VABA:+0.4
+2015-11-26 FIN   57 51-7  Euroopa Liidu kodaniku seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:  · EKRE:-1.0 VABA:-0.1
+2015-11-26 FIN   97 52-33  Riigilõivuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-12-08 FIN  102 30-6  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+     REF:-0.5 SDE:  · ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2015-12-09 REJ  142 38-56  Erakooliseaduse, noorsootöö seaduse ning põhikooli- ja gümnaasiumiseaduse muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2015-12-09 REJ  139 29-56  Kohaliku omavalitsuse volikogu valimise seaduse ja sellega seonduvate seaduste muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+0.5
+2015-12-09 REJ  111 55-26  Alkoholiseaduse täiendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-0.8 VABA:-0.1
+2015-12-09 FIN   70 81-5  Välisriigi kutsekvalifikatsiooni tunnustamise seaduse ja sellega seonduvalt teiste seaduste muutmise
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.7 VABA:+1.0
+2015-12-09 FIN   73 82-1  Tervishoiuteenuste korraldamise seaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.2 VABA:+1.0
+2015-12-09 FIN   98 54-33  Sotsiaalhoolekande seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-12-09 FIN   51 66-5  Elektroonilise side seaduse ning elektroonilise side seaduse ja riigilõivuseaduse muutmise seaduse m
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+0.8 EKRE:-1.0 VABA:+0.7
+2015-12-09 FIN  103 58-40  2016. aasta riigieelarve seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2015-12-10 FIN   65 64-5  Raamatupidamise seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.8
+2015-12-16 FIN   82 51-15  Veeseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-0.8 EKRE:+0.0 VABA:-1.0
+2015-12-16 FIN  119 72-0  Tagatisfondi seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+0.0 VABA:+1.0
+2015-12-17 FIN  124 86-5  Rahvastikuregistri seaduse, perekonnaseisutoimingute seaduse ja riigilõivuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2015-12-17 FIN  140 55-38  Põhikooli- ja gümnaasiumiseaduse ning erakooliseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+0.8 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-01-12 REJ   89 49-38  Riiklike peretoetuste seaduse muutmise seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-01-12 REJ  110 53-30  Lesepensioni seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+0.0
+2016-01-14 FIN  139 55-30  Kohaliku omavalitsuse volikogu valimise seaduse ja sellega seonduvate seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-0.2
+2016-01-14 REJ  116 50-36  Riigikogu kodu-ja töökorra seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-01-19 REJ  115 53-32  Elatisabi seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-01-19 REJ  144 59-23  Erakonnaseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:+1.0 VABA:+0.3
+2016-01-20 REJ  146 18-33  Karistusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus, millega suurendat
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2016-01-21 FIN  158 24-34  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+0.0
+2016-02-16 REJ  151 14-55  Paarkonna seadus
+     REF:-1.0 SDE:-1.0 ISA:-0.1 KESK:-0.4 EKRE:+1.0 VABA:-1.0
+2016-02-16 REJ  149 41-39  Kooseluseaduse kehtetuks tunnistamise seadus
+     REF:+1.0 SDE:+1.0 ISA:-0.8 KESK:-1.0 EKRE:-1.0 VABA:+0.6
+2016-02-17 FIN  118 50-8  Tubakaseaduse muutmise seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.5
+2016-02-23 FIN  126 43-6  Rahvusvahelise Tööorganisatsiooni kalandustöö konventsiooni (nr 188) ratifitseerimise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-02-23 FIN  127 43-4  Rahvusvahelise Tööorganisatsiooni meretöö konventsiooni ratifitseerimise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-02-25 FIN  164 69-1  Advokatuuriseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+0.3 VABA:-0.2
+2016-03-09 FIN  147 33-20  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+     REF:-0.8 SDE:-1.0 ISA:  · KESK:+1.0 EKRE:+0.0 VABA:+1.0
+2016-03-09 REJ  106 50-28  Võlaõigusseaduse § 403¹ täiendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+0.0
+2016-03-09 FIN  129 62-4  Raudteeseaduse ja ühistranspordiseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.9
+2016-03-15 REJ  167 38-14  Kohaliku omavalitsuse volikogu valimise seaduse muutmise seadus
+     REF:+1.0 SDE:+0.9 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-03-16 FIN  182 75-8  Riigikaitseseaduse § 34 muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.2
+2016-03-16 FIN  155 71-5  Looduskaitseseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.8
+2016-03-16 FIN  166 55-11  Riigikogu otsus "Põlevkivi kasutamise riikliku arengukava 2016–2030 kinnitamine"
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-0.9
+2016-03-17 FIN  159 67-13  Ühistranspordiseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2016-03-17 REJ  168 40-23  Vabariigi Presidendi ametihüve seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+0.0
+2016-03-22 FIN  128 70-6  Meresõiduohutuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-03-23 REJ  181 16-46  Riigikogu liikme staatuse seaduse ja kohaliku omavalitsuse korralduse seaduse muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+0.8 EKRE:+1.0 VABA:+1.0
+2016-03-23 REJ  177 43-17  Kohaliku omavalitsuse volikogu valimise seaduse ja teiste seaduste muutmise seadus, millega keelatak
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-03-23 REJ  173 39-18  Riigieelarve seaduse täiendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-04-05 REJ  178 46-26  Riigikogu kodu- ja töökorra seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-04-06 REJ  200 9-48  Haldusreformi seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+0.0
+2016-04-06 REJ  189 6-39  Euroopa Liidu kodaniku seaduse ja võrdse kohtlemise seaduse muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+0.0 EKRE:+1.0 VABA:-0.4
+2016-04-12 FIN  183 68-6  Riigikogu otsus "Eesti Panga reservkapitali suurendamine"
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-04-12 REJ  176 45-28  Kaugkütteseaduse ja korteriomandi- ja korteriühistuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-0.1
+2016-04-13 FIN  146 50-42  Karistusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus, millega suurendat
+     REF:+0.8 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-04-13 FIN  160 59-29  Riigikogu valimise seaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+0.7
+2016-04-13 FIN  175 61-27  Riigikogu kodu- ja töökorra seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+1.0
+2016-04-19 REJ  188 25-45  Ühistranspordiseaduse, liiklusseaduse ja riigilõivuseaduse muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-0.8 KESK:+1.0 EKRE:+1.0 VABA:-0.5
+2016-04-20 REJ  186 46-34  Tulumaksuseaduse § 5 muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-04-20 FIN  184 60-1  Tulumaksuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+0.8 EKRE:+0.0 VABA:+0.8
+2016-04-20 FIN  192 62-1  Käibemaksuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+0.8 EKRE:+0.0 VABA:+1.0
+2016-05-04 REJ  187 45-26  Korteriühistu vaidluse lahendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:  · VABA:+0.0
+2016-05-04 FIN  130 71-5  Elektroonilise side seaduse ja toote nõuetele vastavuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-05-10 REJ  196 10-54  Võrdse kohtlemise seaduse muutmise seadus
+     REF:-1.0 SDE:-0.8 ISA:-1.0 KESK:-0.4 EKRE:+1.0 VABA:-1.0
+2016-05-11 REJ  185 47-36  Kooseluseaduse kehtetuks tunnistamise seadus
+     REF:+1.0 SDE:+1.0 ISA:-0.6 KESK:-1.0 EKRE:-1.0 VABA:+0.5
+2016-05-11 REJ  193 51-34  Riikliku matusetoetuse seaduse muutmise seadus
+     REF:+1.0 SDE:+0.8 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-05-19 REJ  239 22-51  Arenguseire seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2016-05-19 REJ  201 46-29  Riigikogu kodu- ja töökorra seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-05-19 FIN  190 49-7  Sunniviisilise töö konventsiooni 2014. aasta protokolli ratifitseerimise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-05-19 REJ  207 38-38  Põhikooli- ja gümnaasiumiseaduse ja kutseõppeasutuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+0.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-06-01 REJ  210 42-26  Riigi õigusabi seaduse muutmise seadus
+     REF:+1.0 SDE:  · ISA:+1.0 KESK:-1.0 EKRE:+1.0 VABA:-0.3
+2016-06-01 REJ  218 45-27  Tulumaksuseaduse muutmise seadus
+     REF:+1.0 SDE:+0.8 ISA:+1.0 KESK:-1.0 EKRE:-0.7 VABA:-1.0
+2016-06-01 FIN  216 23-8  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele seoses riigi maksevahendite valdkonnaga"
+     REF:-1.0 SDE:  · ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2016-06-07 FIN  203 65-6  Kohtute seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:  · EKRE:-1.0 VABA:+1.0
+2016-06-07 FIN  181 58-29  Riigikogu liikme staatuse seaduse ja kohaliku omavalitsuse korralduse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-06-07 FIN  200 56-38  Haldusreformi seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-06-07 FIN  142 61-27  Erakooliseaduse, noorsootöö seaduse ning põhikooli- ja gümnaasiumiseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+0.8
+2016-06-08 FIN  169 82-7  Kiirgusseadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-06-08 FIN  206 64-13  Tubakaseaduse muutmise seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:+0.5 EKRE:-1.0 VABA:+0.2
+2016-06-09 FIN  238 52-27  Ehitusseadustiku ja planeerimisseaduse rakendamise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-0.9 EKRE:-1.0 VABA:+0.7
+2016-06-09 REJ  214 36-8  Sotsiaalmaksuseaduse täiendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:+0.0 VABA:-1.0
+2016-06-14 FIN  227 35-2  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele seoses sotsiaalmaksu miinimumi kaotamiseg
+     REF:  · SDE:  · ISA:-0.7 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2016-06-14 FIN  239 56-28  Arenguseire seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+1.0
+2016-06-15 FIN  165 79-6  Atmosfääriõhu kaitse seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-06-15 FIN  157 80-6  Säilituseksemplari seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+0.8 VABA:-1.0
+2016-06-15 REJ  230 17-33  Eesti lipu seaduse muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:  · KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2016-06-15 REJ  251 7-38  Välismaalaste seaduse ja teiste seaduste muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:  · EKRE:+1.0 VABA:+0.0
+2016-06-15 REJ  252 12-34  Välismaalaste seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+1.0 EKRE:+1.0 VABA:+0.8
+2016-06-16 REJ  221 49-21  Riigikogu kodu- ja töökorra seaduse muutmise seadus
+     REF:+1.0 SDE:+0.9 ISA:+1.0 KESK:-0.8 EKRE:-1.0 VABA:-1.0
+2016-09-20 REJ  224 44-33  Koolieelse lasteasutuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-09-21 REJ  234 46-23  Riigikogu otsus „Riigikogu VEB Fondi uurimiskomisjoni materjalide avalikustamisest“
+     REF:+1.0 SDE:+1.0 ISA:+0.6 KESK:-1.0 EKRE:-1.0 VABA:-0.9
+2016-09-22 REJ  235 48-37  Sotsiaalmaksuseaduse, tulumaksuseaduse ja teiste seaduste muutmise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-09-22 REJ  229 47-30  Riigikogu otsus "Rahvahääletuse korraldamine Eesti rahvusvahelise kaitse saajate piirarvu kehtestami
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:-0.3
+2016-09-27 REJ  261 51-14  Riigikogu otsus "Rahvahääletuse korraldamine Euroopa Liidu immigrantide ümberjaotamise kava osas“
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+0.0
+2016-09-27 FIN  248 30-7  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+     REF:-0.7 SDE:-1.0 ISA:  · KESK:+0.9 EKRE:+1.0 VABA:+0.5
+2016-09-28 REJ  228 55-24  Eesti Vabariigi põhiseaduse muutmise seadus rahvaalgatuse võimaldamiseks
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:-1.0 EKRE:+1.0 VABA:-0.5
+2016-10-11 REJ  253 48-22  Sotsiaalmaksuseaduse muutmise seadus
+     REF:+1.0 SDE:+0.9 ISA:+1.0 KESK:-1.0 EKRE:-1.0 VABA:+0.0
+2016-10-19 REJ  254 30-32  Püsiasustusega väikesaarte seaduse muutmise seadus
+     REF:+0.9 SDE:-1.0 ISA:+0.6 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-10-19 REJ  310 7-37  Pariisi kokkuleppe ratifitseerimise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:+0.5 EKRE:+1.0 VABA:-1.0
+2016-10-26 REJ  273 41-28  Haldusreformi seaduse § 9 täiendamise seadus
+     REF:+1.0 SDE:+0.8 ISA:+1.0 KESK:-1.0 EKRE:-0.3 VABA:-1.0
+2016-10-26 FIN  310 55-6  Pariisi kokkuleppe ratifitseerimise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-10-27 REJ  272 33-10  Riigikogu liikme staatuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+0.8 KESK:-1.0 EKRE:  · VABA:-1.0
+2016-11-09 FIN  326 63-28  Riigikogu otsus "Umbusalduse avaldamine peaminister Taavi Rõivasele"
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2016-11-09 FIN  296 64-0  2016. aasta riigieelarve seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:+0.0
+2016-11-15 FIN  285 42-0  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+     REF:+0.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2016-11-16 FIN  257 68-4  Jäätmeseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.8 VABA:+1.0
+2016-11-17 REJ  288 25-67  Sotsiaalmaksuseaduse, tulumaksuseaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2016-11-22 REJ  294 26-32  Vabariigi Presidendi valimise seaduse muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-0.7 EKRE:+1.0 VABA:-1.0
+2016-11-23 FIN  256 82-1  Eestisse lähetatud töötajate töötingimuste seaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.2 VABA:+1.0
+2016-12-06 REJ  291 44-24  Looduskaitseseaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+0.9 EKRE:-1.0 VABA:-1.0
+2016-12-13 FIN  316 87-7  Veeseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-12-14 FIN  251 87-7  Välismaalaste seaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-12-14 FIN  252 81-7  Välismaalaste seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-12-14 FIN  321 77-3  Võlaõigusseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2016-12-14 FIN  301 71-0  Ravikindlustuse seaduse ja sotsiaalmaksuseaduse muutmise seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:+0.0
+2016-12-15 FIN  299 53-36  Riigi õigusabi seaduse ja teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2016-12-19 FIN  302 55-37  Tulumaksuseaduse, sotsiaalmaksuseaduse ja teiste seaduste muutmise seadus
+     REF:-0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2016-12-19 FIN  303 55-40  2017. aasta riigieelarve seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-01-18 REJ  313 54-13  Riigikogu kodu- ja töökorra seaduse ja kriminaalmenetluse seadustiku muutmise seadus, millega tugevd
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-01-24 REJ  325 44-8  Erakonnaseaduse muutmise seadus
+     REF:+0.6 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+0.3 VABA:-1.0
+2017-02-07 REJ  351 38-15  Eesti Rahvusringhäälingu seaduse muutmise seadus
+     REF:+0.5 SDE:+0.9 ISA:+1.0 KESK:+0.8 EKRE:-1.0 VABA:-0.7
+2017-02-21 FIN  355 81-6  Ruumiandmete seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-02-21 REJ  312 54-7  Korrakaitseseaduse muutmise seadus
+     REF:+0.8 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.8
+2017-02-22 REJ  354 57-8  Vabariigi Valitsuse seaduse muutmise seadus
+     REF:+1.0 SDE:+0.8 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2017-03-08 REJ  364 50-8  Sotsiaalmaksuseaduse täiendamise seadus
+     REF:  · SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2017-03-14 REJ  376 52-10  Haldusreformi seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-03-15 FIN  281 79-6  Liiklusseaduse, riigilõivuseaduse ja toote nõuetele vastavuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-03-21 FIN  358 68-6  Pakendiseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-03-22 REJ  396 26-42  Metsaseaduse ja looduskaitseseaduse muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2017-03-22 REJ  381 24-43  Alkoholiseaduse ja reklaamiseaduse muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:  ·
+2017-04-05 FIN  347 77-6  Äriseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (juriidilise isiku ja t
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-04-05 FIN  362 63-6  Riigikogu otsus "Kliimapoliitika põhialused aastani 2050"
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.0
+2017-04-12 REJ  388 56-8  Kohaliku demokraatia toetamise seadus
+     REF:+0.8 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2017-04-12 FIN  361 74-7  Vedelkütuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-04-13 FIN  189 83-6  Euroopa Liidu kodaniku seaduse ja võrdse kohtlemise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-04-18 REJ  391 47-37  Maksukorralduse seaduse § 4¹ muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-04-19 REJ  393 46-15  Haldusreformi seaduse muutmise seadus
+     REF:  · SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-04-19 REJ  408 7-41  Inimõiguste ja põhivabaduste kaitse konventsiooni protokolli nr 16 ratifitseerimise seadus
+     REF:-1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:  ·
+2017-04-20 FIN  383 67-6  Julgeolekuasutuste seaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.9
+2017-05-03 FIN  204 49-4  Riigihangete seadus
+     REF:  · SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2017-05-03 FIN  398 68-6  Raudteeseaduse ja ühistranspordiseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-05-09 REJ  419 32-51  Liiklusseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2017-05-10 REJ  392 49-24  Loomakaitseseaduse ja looduskaitseseaduse muutmise seadus
+     REF:-0.1 SDE:-0.5 ISA:+1.0 KESK:+0.5 EKRE:+1.0 VABA:+1.0
+2017-05-10 REJ  412 48-33  Tulumaksuseaduse, sotsiaalmaksuseaduse ja teiste seaduste muutmise seaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-05-17 FIN  403 7-30  Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele peatamaks Eesti osalemine pagulaste ümber
+     REF:-1.0 SDE:-1.0 ISA:  · KESK:-0.9 EKRE:+1.0 VABA:  ·
+2017-05-17 REJ  460 37-49  Pakendiaktsiisi seaduse, pakendiseaduse ja keskkonnatasude seaduse muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2017-05-17 REJ  457 37-50  Magustatud joogi maksu seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2017-05-17 REJ  458 39-53  Tulumaksuseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2017-05-18 REJ  456 35-50  Riigieelarve seaduse muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2017-05-18 REJ  449 14-47  Eesti Vabariigi valitsuse, Leedu Vabariigi valitsuse ja Läti Vabariigi valitsuse vahelise Rail Balti
+     REF:  · SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2017-05-18 REJ  400 5-48  Euroopa Parlamendi valimise seaduse ja teiste seaduste muutmise seadus
+     REF:  · SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:  · VABA:+1.0
+2017-05-30 REJ  401 47-31  Euroopa Parlamendi valimise seaduse ja teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2017-05-30 REJ  421 43-30  Tulumaksuseaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-05-30 REJ  413 48-8  Kohaliku omavalitsuse volikogu valimise seaduse ja teiste seaduste muutmise seadus, millega keelatak
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-05-31 REJ  414 45-19  Riigikogu kodu- ja töökorra seaduse muutmise seadus
+     REF:+0.0 SDE:+1.0 ISA:+1.0 KESK:+0.7 EKRE:-1.0 VABA:-1.0
+2017-05-31 REJ  402 48-13  Riigikogu kodu- ja töökorra seaduse muutmise seadus, millega tugevdatakse parlamentaarset kontrolli
+     REF:+0.2 SDE:+0.8 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-05-31 FIN  380 64-4  Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning tubakaseaduse muutmise seadus
+     REF:+0.7 SDE:+1.0 ISA:+1.0 KESK:+0.9 EKRE:+1.0 VABA:-0.3
+2017-06-06 FIN  410 79-7  Riigikogu otsus "Maapõuepoliitika põhialused aastani 2050"
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-07 FIN  428 52-7  Eesti väärtpaberite keskregistri seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise sea
+     REF:  · SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.0
+2017-06-07 FIN  408 80-7  Inimõiguste ja põhivabaduste kaitse konventsiooni protokolli nr 16 ratifitseerimise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-07 FIN  418 82-7  Lõhkematerjaliseadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-07 FIN  425 9-9  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele „Eesti metsanduse arengukava aastani 2020
+     REF:+0.0 SDE:-0.7 ISA:-1.0 KESK:  · EKRE:  · VABA:+1.0
+2017-06-13 REJ  424 48-16  Euroopa Parlamendi valimise seaduse, kohaliku omavalitsuse volikogu valimise seaduse ja riigikogu va
+     REF:+0.9 SDE:-1.0 ISA:+0.8 KESK:+0.4 EKRE:+1.0 VABA:+1.0
+2017-06-14 FIN  450 66-24  Riigihangete seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+0.8 VABA:+1.0
+2017-06-14 FIN  328 58-24  Karistusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (suhtumise karmist
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2017-06-14 FIN  442 78-7  Kriminaalmenetluse seadustiku ja kriminaalmenetluse seadustiku rakendamise seaduse muutmise seadus (
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-14 FIN  396 52-24  Metsaseaduse ja looduskaitseseaduse muutmise seadus
+     REF:-0.6 SDE:+1.0 ISA:+1.0 KESK:+0.8 EKRE:+0.6 VABA:-1.0
+2017-06-14 FIN  419 52-34  Liiklusseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-06-14 FIN  409 74-6  Audiitortegevuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-19 FIN  427 74-0  Kogumispensionide seaduse ja investeerimisfondide seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:+0.0
+2017-06-19 FIN  457 52-37  Magustatud joogi maksu seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-06-19 FIN  458 53-36  Tulumaksuseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-06-19 FIN  456 53-38  Riigieelarve seaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-06-19 FIN  452 79-7  Kalapüügiseaduse ja keskkonnatasude seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-19 FIN  415 78-7  Keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.8
+2017-06-19 FIN  462 76-6  Atmosfääriõhu kaitse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-19 FIN  444 76-6  Looduskaitseseaduse muutmise seadus (Nagoya protokolli rakendamine)
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-19 FIN  463 73-6  Kiirgusseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-19 FIN  464 76-6  Atmosfääriõhu kaitse seaduse ja keskkonnaseadustiku üldosa seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-06-19 FIN  416 76-1  Politsei ja piirivalve seaduse ning päästeteenistuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.2 VABA:+1.0
+2017-06-19 FIN  449 63-20  Eesti Vabariigi valitsuse, Leedu Vabariigi valitsuse ja Läti Vabariigi valitsuse vahelise Rail Balti
+     REF:+0.8 SDE:+1.0 ISA:+0.7 KESK:+0.8 EKRE:-1.0 VABA:-1.0
+2017-09-14 REJ  439 49-32  Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning tulumaksuseaduse, sotsiaalmaksuseaduse j
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-09-20 REJ  470 77-7  Kohaliku omavalitsuse volikogu valimise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-09-26 REJ  478 69-5  Koolieelse lasteasutuse seaduse § 27 muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-09-27 REJ  494 15-39  Relvaseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2017-10-10 REJ  467 43-28  Töölepingu seaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-10-17 REJ  461 47-19  Kooseluseaduse kehtetuks tunnistamise seadus
+     REF:+0.9 SDE:+1.0 ISA:-0.8 KESK:+1.0 EKRE:-1.0 VABA:+0.0
+2017-10-17 FIN  476 9-63  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele peatamaks Eesti Vabariigi ja Venemaa Föde
+     REF:-1.0 SDE:-1.0 ISA:-0.4 KESK:-1.0 EKRE:+1.0 VABA:-1.0
+2017-10-18 REJ  521 36-52  2018. aasta riigieelarve seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2017-10-24 FIN  491 71-5  Kalapüügiseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-10-24 REJ  484 42-37  Tulumaksuseaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-10-25 FIN  487 77-7  Toiduseaduse ja söödaseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-10-26 FIN  429 67-6  Kindlustustegevuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-11-07 REJ  486 53-9  Kinnisasja omandamise kitsendamise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-11-21 REJ  509 36-26  Ühistranspordiseaduse ja kohaliku omavalitsuse korralduse seaduse muutmise seadus
+     REF:-1.0 SDE:+0.7 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-11-22 FIN  510 49-0  2017. aasta riigieelarve seaduse muutmise seadus
+     REF:+0.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+0.7 VABA:+0.0
+2017-12-06 FIN  513 55-28  Kõrgemate riigiteenijate ametipalkade seaduse ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-12-06 FIN  492 78-4  Turismiseaduse, võlaõigusseaduse ja tarbijakaitseseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.5 VABA:+1.0
+2017-12-06 FIN  512 52-34  Eesti Haigekassa seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+0.8 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-12-06 FIN  514 59-20  Ravikindlustuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2017-12-06 FIN  490 57-3  Sotsiaalhoolekande seaduse muutmise ja riikliku matusetoetuse seaduse kehtetuks tunnistamise ning ne
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:  ·
+2017-12-06 FIN  479 78-5  Tööturuteenuste ja -toetuste seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2017-12-12 FIN  528 75-4  Osoonikihti kahandavate ainete Montreali protokolli 2016. aasta muudatuse ratifitseerimise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.6 VABA:+1.0
+2017-12-13 FIN  511 81-4  Perekonnaseisutoimingute seaduse ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-12-13 FIN  280 81-4  Kohtutäituri seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-12-13 FIN  357 44-20  Tubakaseaduse muutmise seadus
+     REF:-0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-0.9
+2017-12-13 FIN  507 84-6  Väärtpaberituru seaduse ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-12-13 FIN  534 65-7  Spordiseaduse ja tulumaksuseaduse muutmise seadus
+     REF:-0.1 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:  ·
+2017-12-13 FIN  521 55-41  2018. aasta riigieelarve seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-12-19 FIN  535 73-5  Ülemaailmse Postiliidu 26. kongressi lõppaktide ratifitseerimise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2017-12-20 FIN  381 49-40  Alkoholiseaduse ja reklaamiseaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2017-12-21 FIN  533 78-7  Maakatastriseaduse, maapõueseaduse ja ruumiandmete seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-01-10 FIN  519 46-44  Põhikooli- ja gümnaasiumiseaduse muutmise ning sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+0.8 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-01-10 FIN  520 67-24  Erakooliseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2018-01-16 FIN  559 50-32  Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:  ·
+2018-01-16 FIN  560 71-16  Looduskaitseseaduse ja metsaseaduse muutmise seadus
+     REF:-0.3 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:+1.0
+2018-01-17 FIN  405 66-8  Asjaõigusseaduse rakendamise seaduse ja teiste seaduste muutmise seadus (tehnovõrgu talumise tasu mu
+     REF:+0.7 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2018-02-13 REJ  552 31-22  Riigikogu otsus „Eesti Vabadussõjalaste Liidu ja sellega seotud isikute ning organisatsioonide rehab
+     REF:-1.0 SDE:+0.8 ISA:+0.8 KESK:+0.3 EKRE:-1.0 VABA:  ·
+2018-02-14 FIN  532 70-6  Lennundusseaduse ja riigilõivuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.8
+2018-02-14 FIN  494 52-33  Relvaseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2018-02-20 REJ  555 63-9  Riigikogu valimise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2018-02-20 FIN  573 58-4  Riigikogu otsus ""Transpordi arengukava 2014–2020" muutmine"
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-03-13 REJ  577 51-8  Eesti Vabariigi hümni seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:+0.9 EKRE:-1.0 VABA:+1.0
+2018-03-14 FIN  536 73-6  Vedelkütuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2018-03-14 FIN  568 66-7  Piiriülese õhusaaste kauglevi 1979. aasta konventsiooni raskmetallide protokolli 2012. aasta muudatu
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-03-14 REJ  590 7-44  Välismaalaste seaduse muutmise seadus
+     REF:-0.8 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+0.0
+2018-03-20 REJ  578 42-33  Kohaliku omavalitsuse korralduse seaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-03-21 FIN  570 77-5  Riigivaraseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-04-03 FIN  589 10-14  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele seoses tulumaksu osalise suunamisega vaba
+     REF:-0.9 SDE:  · ISA:+0.0 KESK:-1.0 EKRE:  · VABA:+1.0
+2018-04-04 FIN  480 61-7  Liiklusseaduse § 34¹ täiendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:  ·
+2018-04-04 FIN  556 66-7  Käibemaksuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:  ·
+2018-04-04 FIN  585 65-7  Isikut tõendavate dokumentide seaduse ning väljasõidukohustuse ja sissesõidukeelu seaduse muutmise s
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:  ·
+2018-04-17 REJ  592 32-8  Kohaliku omavalitsuse üksuse finantsjuhtimise seaduse täiendamise seadus
+     REF:  · SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2018-04-18 FIN  575 77-5  Pankrotiseaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-04-19 REJ  587 42-27  Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning tulumaksuseaduse, sotsiaalmaksuseaduse j
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.3 VABA:-1.0
+2018-05-02 FIN  590 65-13  Välismaalaste seaduse muutmise seadus
+     REF:+0.7 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-05-09 FIN  583 52-7  Advokatuuriseaduse, kohtute seaduse, kohtutäituri seaduse ja teiste seaduste muutmise seadus
+     REF:+0.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2018-05-09 REJ  614 36-41  Erastamisest laekuva raha kasutamise seaduse muutmise seadus
+     REF:+1.0 SDE:-0.8 ISA:-0.9 KESK:-0.7 EKRE:+1.0 VABA:+1.0
+2018-05-09 REJ  617 6-33  Välismaalaste seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:  · SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:  ·
+2018-05-30 FIN  606 60-3  „Ühelt poolt Euroopa Ühenduse ja tema liikmesriikide ning teiselt poolt Lõuna-Aafrika Vabariigi vahe
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:+0.9 EKRE:-1.0 VABA:  ·
+2018-06-06 FIN  596 71-7  Töölepingu seaduse, perehüvitiste seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise se
+     REF:+1.0 SDE:+1.0 ISA:+0.8 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-06-06 FIN  595 71-7  Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning tubakaseaduse muutmise seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-06-06 FIN  598 71-8  Kinnisasja avalikes huvides omandamise seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2018-06-06 FIN  576 51-27  Elektrituruseaduse, energiamajanduse korralduse seaduse ja maagaasiseaduse muutmise seadus
+     REF:+0.2 SDE:+0.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-06-06 REJ  632 12-37  Hasartmängumaksu seaduse ja Eesti Kultuurkapitali seaduse muutmise seadus
+     REF:+1.0 SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2018-06-06 REJ  610 32-13  Riigikogu kodu- ja töökorra seaduse muutmise seadus
+     REF:-1.0 SDE:+0.8 ISA:+1.0 KESK:+0.8 EKRE:-1.0 VABA:  ·
+2018-06-13 FIN  607 72-7  Kaitseväeteenistuse seaduse ja teiste seaduste muutmise seadus
+     REF:+0.7 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-06-13 FIN  400 52-39  Euroopa Parlamendi valimise seaduse ja teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-06-13 FIN  628 77-8  Perioodi 2014‒2020 struktuuritoetuse seaduse ja teiste seaduste muutmise seadus (ühtse rakendusteenu
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-06-13 FIN  602 49-25  Eesti Haigekassa seaduse ja ravikindlustuse seaduse muutmise seadus
+     REF:-0.7 SDE:+0.9 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-06-13 FIN  621 64-9  Autoveoseaduse muutmise seadus
+     REF:+0.6 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-06-13 FIN  609 65-7  Õiguskantsleri seaduse täiendamise seadus
+     REF:+0.9 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-06-13 FIN  617 54-7  Välismaalaste seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+0.7 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-06-13 FIN  623 57-5  Kiirgusseaduse, keskkonnaseadustiku üldosa seaduse ning töötervishoiu ja tööohutuse seaduse muutmise
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-06-13 FIN  624 58-4  Atmosfääriõhu kaitse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-06-14 FIN  447 53-13  Kaitseväeteenistuse seaduse ja teiste seaduste muutmise seadus
+     REF:+0.2 SDE:+0.9 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.0
+2018-09-11 REJ  618 37-12  Pühade ja tähtpäevade seaduse muutmise seadus
+     REF:+0.2 SDE:+0.4 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-09-19 REJ  650 10-45  Isikuandmete kaitse seaduse rakendamise seadus
+     REF:  · SDE:-1.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2018-09-25 REJ  634 50-35  Kodakondsuse seaduse muutmise seadus
+     REF:-1.0 SDE:+0.8 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2018-09-26 REJ  683 14-43  Soolise võrdõiguslikkuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+0.0 SDE:-1.0 ISA:-0.4 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2018-10-16 FIN  685 79-3  Sotsiaalmaksuseaduse ja tulumaksuseaduse muutmise seaduse, jäätmeseaduse ja sotsiaalhoolekande seadu
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-0.2 VABA:+1.0
+2018-10-16 REJ  664 38-37  Ühistranspordiseaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:-1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2018-10-17 FIN  632 53-25  Hasartmängumaksu seaduse ja Eesti Kultuurkapitali seaduse muutmise seadus
+     REF:-0.5 SDE:+0.8 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.8
+2018-10-17 FIN  644 70-3  Bioloogilise mitmekesisuse konventsiooni geneetilistele ressurssidele juurdepääsu ja nende kasutamis
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-10-18 FIN  653 6-19  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele algatada käibemaksuseaduse muutmine"
+     REF:-1.0 SDE:+0.0 ISA:-1.0 KESK:-1.0 EKRE:+1.0 VABA:-1.0
+2018-10-24 REJ  647 44-15  Riigikogu liikme staatuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-10-24 FIN  671 68-8  Avaliku teabe seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-10-24 FIN  661 72-8  Tarbijakaitseseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-10-24 FIN  659 73-8  Riigi Teataja seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-10-25 REJ  666 32-16  Keeleseaduse muutmise seadus
+     REF:  · SDE:+1.0 ISA:-0.5 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-11-07 REJ  702 53-12  Vabariigi Valitsuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+0.9 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-11-07 REJ  669 50-12  Riigikogu liikme staatuse seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-11-14 FIN  670 67-5  Raudteeseaduse, atmosfääriõhu kaitse seaduse ja riigilõivuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-11-14 FIN  674 63-5  Käibemaksuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-11-14 FIN  695 49-0  2018. aasta riigieelarve seaduse muutmise seadus
+     REF:+0.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:+0.3
+2018-11-21 FIN  662 51-40  Vabariigi Valitsuse seaduse ja teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-0.7
+2018-11-21 FIN  675 77-8  Maksukorralduse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-0.3
+2018-11-21 FIN  678 74-13  Ebaausa konkurentsi takistamise ja ärisaladuse kaitse seadus
+     REF:+0.8 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-11-21 FIN  627 82-6  Tsiviilseadustiku üldosa seaduse ning võlaõigusseaduse, tsiviilseadustiku üldosa seaduse ja rahvusva
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.2
+2018-11-21 FIN  699 63-10  Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning teiste seaduste muutmise seadus
+     REF:+0.3 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.6
+2018-11-26 FIN  758 41-27  Riigikogu avaldus "ÜRO globaalse ränderaamistiku kohta"
+     REF:  · SDE:+1.0 ISA:-1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-12-04 FIN  682 50-2  Riigikogu otsus "Ettepanek Vabariigi Valitsusele Eesti alus- ja koolihariduse ühtseks ja eestikeelse
+     REF:+1.0 SDE:+0.3 ISA:+1.0 KESK:-1.0 EKRE:+1.0 VABA:+1.0
+2018-12-05 REJ  701 57-6  Riigikogu valimise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-1.0
+2018-12-05 REJ  697 45-32  Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning tulumaksuseaduse, sotsiaalmaksuseaduse j
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2018-12-12 FIN  679 78-13  Isikuandmete kaitse seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-0.8
+2018-12-12 FIN  706 71-6  Ravimiseaduse muutmise seadus
+     REF:+1.0 SDE:+0.9 ISA:+1.0 KESK:+0.9 EKRE:-1.0 VABA:+1.0
+2018-12-12 FIN  613 52-34  Riikliku pensionikindlustuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:  · VABA:-0.7
+2018-12-12 FIN  715 75-5  Põllumajandusloomade aretuse seadus
+     REF:+1.0 SDE:+1.0 ISA:+0.8 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-12-12 FIN  705 80-6  Tulumaksuseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-12-12 FIN  700 52-46  2019. aasta riigieelarve seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2018-12-12 REJ  749 4-8  Tsiviilkohtumenetluse seadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (Ees
+     REF:  · SDE:  · ISA:-1.0 KESK:-1.0 EKRE:  · VABA:+1.0
+2018-12-13 REJ  709 40-38  Kodakondsuse seaduse muutmise seadus
+     REF:-1.0 SDE:+0.8 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-1.0
+2018-12-13 REJ  731 3-50  Koolieelse lasteasutuse seaduse muutmise seadus
+     REF:-1.0 SDE:-1.0 ISA:+0.6 KESK:-1.0 EKRE:-1.0 VABA:-1.0
+2018-12-19 FIN  750 51-30  Krediidiasutuste seaduse ja teiste seaduste muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-12-19 FIN  642 74-5  Karistusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (terrorismivastase
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-12-19 FIN  734 71-4  Loomakaitseseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-12-19 FIN  641 71-5  Tööturuteenuste ja -toetuste seaduse ning teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2018-12-20 FIN  710 49-16  Vabariigi Valitsuse seaduse ja teiste seaduste muutmise seadus (Keskkonnaameti ja Keskkonnainspektsi
+     REF:+0.1 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2019-01-15 FIN  761 12-2  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele eurotoetuste tõhusamaks ja regionaalselt 
+     REF:  · SDE:+1.0 ISA:+0.5 KESK:  · EKRE:-1.0 VABA:+1.0
+2019-01-16 FIN  673 75-7  Politsei ja piirivalve seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-01-16 FIN  723 74-6  Perekonnaseisutoimingute seaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-01-22 FIN  767 14-51  Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele peatamaks Eesti Vabariigi ja Venemaa Föde
+     REF:-1.0 SDE:-0.8 ISA:+1.0 KESK:-1.0 EKRE:+1.0 VABA:-0.5
+2019-01-22 REJ  755 28-25  Loomakaitseseaduse ja looduskaitseseaduse muutmise seadus
+     REF:-0.5 SDE:-1.0 ISA:+0.7 KESK:+0.5 EKRE:+1.0 VABA:+1.0
+2019-01-23 FIN  293 70-2  Tervishoiuteenuste korraldamise seaduse § 14 täiendamise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:+1.0 VABA:-0.3
+2019-02-13 REJ  763 45-12  Käibemaksuseaduse täiendamise seadus
+     REF:+0.7 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2019-02-14 REJ  764 14-14  Riigikogu otsus "Rahvahääletuse korraldamine ÜRO globaalses rändepaktis osalemise küsimuses"
+     REF:  · SDE:+1.0 ISA:-1.0 KESK:+0.7 EKRE:-1.0 VABA:+0.0
+2019-02-20 FIN  778 61-10  Isikuandmete kaitse seaduse rakendamise seadus
+     REF:+1.0 SDE:+0.9 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2019-02-20 FIN  737 67-2  Täitemenetluse seadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (elatise võ
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-02-20 FIN  759 65-5  Tsiviilkohtumenetluse seadustiku ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-02-20 FIN  789 39-16  Vabariigi Valitsuse seaduse ja teiste seaduste muutmise seadus (Keskkonnaameti ja Keskkonnainspektsi
+     REF:+0.6 SDE:+0.6 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2019-02-20 FIN  765 65-5  Kaubamärgiseaduse, tööstusdisaini kaitse seaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+0.8
+2019-02-20 FIN  795 60-6  Raamatupidamise seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-02-20 FIN  793 56-6  Kaubamärgiseaduse, tööstusomandi õiguskorralduse aluste seaduse ja teiste seaduste muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-02-20 FIN  780 34-25  Sadamaseaduse ja vedelkütuse seaduse muutmise seadus
+     REF:-1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:-1.0
+2019-02-20 FIN  736 57-4  Tööstusheite seaduse ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-02-20 FIN  768 45-4  Politsei ja piirivalve seaduse, päästeteenistuse seaduse ning kaitseväeteenistuse seaduse ja teiste 
+     REF:+1.0 SDE:+1.0 ISA:  · KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-02-20 FIN  681 45-6  Geneetiliselt muundatud organismide keskkonda viimise seaduse ja taimekaitseseaduse muutmise seadus
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-02-20 FIN  684 43-17  Muinsuskaitseseadus
+     REF:+0.3 SDE:+1.0 ISA:-1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-02-20 FIN  791 39-3  Hongkongi laevade ohutu ja keskkonnahoidliku ringlussevõtu rahvusvahelise konventsiooniga ühinemise 
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0
+2019-02-21 FIN  749 67-6  Tsiviilkohtumenetluse seadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (Ees
+     REF:+1.0 SDE:+1.0 ISA:+1.0 KESK:+1.0 EKRE:-1.0 VABA:+1.0

@@ -1,0 +1,131 @@
+[
+ {
+  "id": "double_mandate", "topic": "democracy", "axis": null, "pole": 0,
+  "et": "Riigikogu liikmed peaksid saama samal ajal olla ka valla- või linnavolikogu liikmed.",
+  "en": "Members of parliament should be allowed to sit on a municipal council at the same time.",
+  "info": {
+   "et": "Varem ei tohtinud Riigikogu liige kuuluda valla- või linnavolikokku. 2016. aastal vastu võetud seadusega see piirang kaotati, et Riigikogu liikmed saaksid kaasa rääkida oma elukohajärgse omavalitsuse elu korraldamisel. Küsimus on selles, kas see on õige.",
+   "en": "Members of parliament used to be barred from sitting on a municipal council. A law passed in 2016 removed this restriction so that MPs could have a say in running the municipality where they live. The question is whether this is right."
+  },
+  "means": {
+   "yes": {"et": "Riigikogu liige võib olla ka volikogu liige, nagu praegu.", "en": "An MP may also sit on a municipal council, as now."},
+   "no": {"et": "Riigikogu liige ei peaks samal ajal volikogus olema.", "en": "An MP should not sit on a council at the same time."}
+  },
+  "context": {
+   "et": "Põhiseaduskomisjoni algatatud eelnõu võeti 2016. aastal vastu 58 poolt- ja 29 vastuhäälega; ettepanek see tagasi lükata (16 poolt, 46 vastu) ei läinud läbi.",
+   "en": "The bill, tabled by the Constitutional Committee, passed in 2016 by 58 to 29; a motion to reject it (16 for, 46 against) failed."
+  },
+  "variants": [{"et": "Riigikogu liige ei peaks samal ajal olema valla- või linnavolikogu liige.", "en": "An MP should not be a member of a municipal council at the same time.", "flip": true}],
+  "ballots": [
+   {"mark": 181, "type": "REJ", "date": "2016-03-23", "agree": "against", "note": "Riigikogu liikmete volikogusse lubamise eelnõu tagasilükkamine"},
+   {"mark": 181, "type": "FIN", "date": "2016-06-07", "agree": "for", "note": "Riigikogu liikmete volikogusse lubamise seadus"}
+  ]
+ },
+ {
+  "id": "rideshare", "topic": "work", "axis": "econ", "pole": 1,
+  "et": "Äpi kaudu tellitav sõidujagamine peaks olema lubatud ja taksoturg avatud konkurentsile lihtsamate nõuetega.",
+  "en": "App-based ride-sharing should be allowed and the taxi market opened to competition with simpler requirements.",
+  "info": {
+   "et": "Kokkuleppevedu on sõit, mis lepitakse kokku elektroonilise süsteemi (nt äpi) kaudu. 2016. aasta seadusega kokkuleppeveod seadustati: neile kehtestati minimaalsed nõuded, lihtsustati taksojuhtidele seatud nõudeid, anti rohkem vastutust taksoveo korraldajale ning avati taksoturg konkurentsile.",
+   "en": "A pre-arranged ride is a trip agreed through an electronic system (e.g. an app). A 2016 law legalised such rides: it set minimum requirements for them, simplified the requirements for taxi drivers, gave more responsibility to the operator and opened the taxi market to competition."
+  },
+  "means": {
+   "yes": {"et": "Äpipõhine sõidujagamine on lubatud ja taksonõuded lihtsamad.", "en": "App-based ride-sharing is allowed and taxi rules are simpler."},
+   "no": {"et": "Taksoturg peaks olema rangemalt reguleeritud.", "en": "The taxi market should be regulated more strictly."}
+  },
+  "context": {
+   "et": "Eelnõu algatasid peamiselt Reformierakonna, aga ka Isamaa ja SDE fraktsiooni liikmed. Ettepanek see tagasi lükata (25 poolt, 45 vastu) ei läinud läbi ja seadus võeti vastu.",
+   "en": "The bill was tabled mainly by Reform MPs, together with some Isamaa and SDE MPs. A motion to reject it (25 for, 45 against) failed and the law was passed."
+  },
+  "variants": [{"et": "Taksoturg peaks olema avatud ka äpipõhistele sõidujagamisteenustele, mille nõuded on lihtsamad.", "en": "The taxi market should be open to app-based ride-sharing services with simpler requirements.", "flip": false}],
+  "ballots": [
+   {"mark": 188, "type": "REJ", "date": "2016-04-19", "agree": "against", "note": "Kokkuleppevedude (sõidujagamise) seadustamise eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "equal_treatment", "topic": "values", "axis": "values", "pole": -1,
+  "et": "Seadus peaks kaitsma inimesi diskrimineerimise eest ühtmoodi, olgu põhjuseks rahvus, usk, vanus, puue või seksuaalne sättumus.",
+  "en": "The law should protect people from discrimination equally, whether the ground is nationality, religion, age, disability or sexual orientation.",
+  "info": {
+   "et": "Võrdse kohtlemise seadus keelab diskrimineerimist, kuid kaitse ei ole kõigi rühmade jaoks ühesugune. 2016. aasta eelnõu eesmärk oli kõrvaldada erinevate sotsiaalsete gruppide ebavõrdne kohtlemine ning tagada kõigile ühtlane kaitse diskrimineerimise eest olenemata rahvusest, rassist, nahavärvusest, usutunnistusest või veendumusest, vanusest, puudest või seksuaalsest sättumusest. Eelnõu läbis esimese lugemise, kuid seadusena seda vastu ei võetud.",
+   "en": "The Equal Treatment Act bans discrimination, but protection is not the same for all groups. A 2016 bill aimed to remove unequal treatment of social groups and give everyone the same protection from discrimination regardless of nationality, race, colour, religion or belief, age, disability or sexual orientation. It passed first reading but was never adopted."
+  },
+  "means": {
+   "yes": {"et": "Kaitse diskrimineerimise eest on kõigile rühmadele ühesugune.", "en": "Protection from discrimination is the same for all groups."},
+   "no": {"et": "Kaitset ei peaks nii laiendama.", "en": "Protection should not be extended like this."}
+  },
+  "context": {
+   "et": "Eelnõu algatasid viie eri fraktsiooni liikmed. Ettepanek see tagasi lükata (10 poolt, 54 vastu) ei läinud läbi; eelnõu läbis esimese lugemise, kuid seadusena vastu ei võetud.",
+   "en": "The bill was tabled by MPs from five different factions. A motion to reject it (10 for, 54 against) failed; it passed first reading but was never adopted."
+  },
+  "variants": [{"et": "Kaitse diskrimineerimise eest peaks olema kõigile inimrühmadele ühesugune.", "en": "Protection from discrimination should be the same for every group of people.", "flip": false}],
+  "ballots": [
+   {"mark": 196, "type": "REJ", "date": "2016-05-10", "agree": "against", "note": "Võrdse kohtlemise seaduse muutmise eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "list_quota", "topic": "democracy", "axis": "values", "pole": -1,
+  "et": "Erakondade valimisnimekirjades peaksid naised ja mehed olema vaheldumisi, et mõlemad sood oleksid võrdselt esindatud.",
+  "en": "On party election lists, women and men should alternate so that both genders are equally represented.",
+  "info": {
+   "et": "Erakonnad otsustavad ise, kes ja mis järjekorras nende valimisnimekirjas on. 2017. aasta eelnõu oleks nõudnud, et Riigikogu, kohalike ja Euroopa Parlamendi valimiste nimekirjad oleksid sooliselt tasakaalus: kummastki soost kandidaatide arv tohiks erineda ülimalt ühe võrra ning eri soost kandidaadid peaksid nimekirjas paiknema vaheldumisi.",
+   "en": "Parties decide themselves who is on their election list and in what order. A 2017 bill would have required gender-balanced lists in parliamentary, local and European elections: the numbers of candidates of each gender could differ by at most one, and men and women would have to alternate on the list."
+  },
+  "means": {
+   "yes": {"et": "Valimisnimekirjades on naised ja mehed kohustuslikult vaheldumisi.", "en": "Women and men must alternate on election lists."},
+   "no": {"et": "Erakonnad otsustavad nimekirja järjekorra ise, nagu praegu.", "en": "Parties decide the list order themselves, as now."}
+  },
+  "context": {
+   "et": "Eelnõu algatasid SDE ja Keskerakonna fraktsiooni liikmed. Ettepanek see tagasi lükata võeti vastu 48 poolt- ja 16 vastuhäälega.",
+   "en": "The bill was tabled by members of the SDE and Centre Party factions. A motion to reject it passed 48 to 16."
+  },
+  "variants": [{"et": "Erakonnad peaksid ise otsustama, kuidas naised ja mehed nende valimisnimekirjas paiknevad.", "en": "Parties should decide themselves how women and men are placed on their election lists.", "flip": true}],
+  "ballots": [
+   {"mark": 424, "type": "REJ", "date": "2017-06-13", "agree": "against", "note": "Sooliselt tasakaalus valimisnimekirjade eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "joint_tax", "topic": "family", "axis": null, "pole": 0,
+  "et": "Abikaasadel peaks olema võimalik esitada ühine tuludeklaratsioon.",
+  "en": "Married couples should be able to file a joint income tax return.",
+  "info": {
+   "et": "Ühine tuludeklaratsioon tähendab, et mõlema abikaasa tulud ja tuludest tehtavad mahaarvamised liidetakse. Varem oli see võimalus olemas, kuid see kaotati. 2017. aastal tehti kaks ettepanekut see võimalus taastada.",
+   "en": "A joint tax return means that both spouses' incomes and deductions are added together. This option used to exist but was abolished. In 2017 two proposals were made to restore it."
+  },
+  "means": {
+   "yes": {"et": "Abikaasad võivad deklareerida tulu koos.", "en": "Spouses may declare their income together."},
+   "no": {"et": "Abikaasad deklareerivad tulu eraldi, nagu praegu.", "en": "Spouses declare income separately, as now."}
+  },
+  "context": {
+   "et": "Reformierakonna fraktsioon esitas 2017. aastal kaks eelnõud ühise tuludeklaratsiooni taastamiseks; mõlemad lükati tagasi.",
+   "en": "In 2017 the Reform faction tabled two bills to restore the joint tax return; both were rejected."
+  },
+  "variants": [{"et": "Abikaasad peaksid deklareerima oma tulu eraldi, ilma ühise tuludeklaratsiooni võimaluseta.", "en": "Spouses should declare their income separately, without the option of a joint return.", "flip": true}],
+  "ballots": [
+   {"mark": 421, "type": "REJ", "date": "2017-05-30", "agree": "against", "note": "Ühise tuludeklaratsiooni taastamise eelnõu tagasilükkamine (mai 2017)"},
+   {"mark": 484, "type": "REJ", "date": "2017-10-24", "agree": "against", "note": "Ühise tuludeklaratsiooni taastamise eelnõu tagasilükkamine (oktoober 2017)"}
+  ]
+ },
+ {
+  "id": "legal_aid_language", "topic": "language", "axis": "migration", "pole": -1,
+  "et": "Riigi õigusabi taotluse peaks saama esitada ka muus keeles kui eesti keeles (nt vene keeles).",
+  "en": "It should be possible to apply for state legal aid in a language other than Estonian (e.g. Russian).",
+  "info": {
+   "et": "Riigi õigusabi on õigusabi, mille eest maksab riik, kui inimene ei suuda ise advokaati palgata. Keelenõuetele mittevastava taotluse võis kohus tagastada. 2015. ja 2016. aastal tehti ettepanekud, et taotluse võiks esitada ka vene või muus keeles ning vajadusel korraldataks tõlge.",
+   "en": "State legal aid is legal help paid for by the state when a person cannot afford a lawyer. A court could return an application that did not meet the language requirements. In 2015 and 2016 proposals were made to allow applications in Russian or another language, with translation arranged if needed."
+  },
+  "means": {
+   "yes": {"et": "Riigi õigusabi taotluse võib esitada ka muus keeles.", "en": "Legal aid applications may be filed in another language too."},
+   "no": {"et": "Taotlus peab vastama keelenõuetele.", "en": "Applications must meet the language requirements."}
+  },
+  "context": {
+   "et": "Keskerakonna fraktsiooni eelnõud aastatest 2015 ja 2016; mõlemad lükati tagasi.",
+   "en": "Bills by the Centre Party faction in 2015 and 2016; both were rejected."
+  },
+  "variants": [{"et": "Riigi õigusabi taotlus peaks olema esitatud riigikeeles.", "en": "Applications for state legal aid should be filed in the state language.", "flip": true}],
+  "ballots": [
+   {"mark": 14, "type": "REJ", "date": "2015-10-22", "agree": "against", "note": "Vene keeles õigusabitaotluse lubamise eelnõu tagasilükkamine"},
+   {"mark": 210, "type": "REJ", "date": "2016-06-01", "agree": "against", "note": "Muus keeles õigusabitaotluse lubamise eelnõu tagasilükkamine"}
+  ]
+ }
+]

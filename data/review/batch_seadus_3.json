@@ -1,0 +1,153 @@
+[
+ {
+  "id": "local_lists", "topic": "democracy", "axis": null, "pole": 0,
+  "et": "Kohalikel valimistel peaksid kandidaatide nimekirju saama esitada ainult erakonnad, mitte valimisliidud.",
+  "en": "In local elections, only political parties – not electoral alliances – should be able to field candidate lists.",
+  "info": {
+   "et": "Kohalikel valimistel saavad nimekirju esitada nii erakonnad kui ka valimisliidud. Valimisliit on juriidiliselt seltsing, st inimeste kokkulepe koos kandideerida, mitte registreeritud erakond. 2023. aasta eelnõu oleks jätnud nimekirjade esitamise õiguse ainult erakondadele; algatajate sõnul tagaks see poliitilise vastutuse kohalikus võimus.",
+   "en": "In local elections both parties and electoral alliances can field lists. Legally, an electoral alliance is a partnership – an agreement between people to run together – not a registered party. A 2023 bill would have let only parties field lists; its authors said this would ensure political accountability in local government."
+  },
+  "means": {
+   "yes": {"et": "Kohalikel valimistel kandideerivad ainult erakondade nimekirjad.", "en": "Only party lists run in local elections."},
+   "no": {"et": "Ka valimisliidud saavad kandideerida, nagu praegu.", "en": "Electoral alliances can run too, as now."}
+  },
+  "context": {
+   "et": "Riigikogu liikmete Ants Froschi ja Rain Epleri 2023. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 44 poolt- ja 15 vastuhäälega.",
+   "en": "A 2023 bill by MPs Ants Frosch and Rain Epler; a motion to reject it passed 44 to 15."
+  },
+  "variants": [{"et": "Kohalikel valimistel peaksid saama kandideerida ka valimisliidud, nagu praegu.", "en": "Electoral alliances should be able to run in local elections, as now.", "flip": true}],
+  "ballots": [
+   {"mark": 74, "type": "REJ", "date": "2023-09-20", "agree": "against", "note": "Valimisliitude kaotamise eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "local_referendum", "topic": "democracy", "axis": null, "pole": 0,
+  "et": "Valla või linna elanikud peaksid saama ise algatada kohaliku rahvahääletuse, mille tulemus on siduv.",
+  "en": "Residents of a municipality should be able to initiate a local referendum themselves, with a binding result.",
+  "info": {
+   "et": "2023. aasta eelnõu järgi oleks kohaliku rahvahääletuse saanud algatada volikogu või vähemalt 10% valla või linna valijatest ning tulemus oleks olnud siduv, kui hääletusel osaleb vähemalt 30% hääleõiguslikest elanikest. Rahvahääletusele ei oleks saanud panna riigielu küsimusi ega seadusega vastuolus olevaid küsimusi.",
+   "en": "Under a 2023 bill, a local referendum could have been initiated by the council or by at least 10% of the municipality's voters, and the result would have been binding if at least 30% of eligible residents took part. National matters or questions conflicting with the law could not have been put to a vote."
+  },
+  "means": {
+   "yes": {"et": "Elanikud saavad algatada siduva kohaliku rahvahääletuse.", "en": "Residents can initiate a binding local referendum."},
+   "no": {"et": "Sellist õigust elanikel ei ole.", "en": "Residents have no such right."}
+  },
+  "context": {
+   "et": "Riigikogu liikmete Jaak Valge, Varro Vooglaiu, Leo Kunnase, Henn Põlluaasa ja Helle-Moonika Helme 2023. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 40 poolt- ja 17 vastuhäälega.",
+   "en": "A 2023 bill by MPs Jaak Valge, Varro Vooglaid, Leo Kunnas, Henn Põlluaas and Helle-Moonika Helme; a motion to reject it passed 40 to 17."
+  },
+  "variants": [{"et": "Kohalikul rahvahääletusel tehtud otsus peaks olema volikogule siduv, kui piisavalt palju elanikke osaleb.", "en": "A decision made in a local referendum should bind the council if enough residents take part.", "flip": false}],
+  "ballots": [
+   {"mark": 77, "type": "REJ", "date": "2023-09-20", "agree": "against", "note": "Siduva kohaliku rahvahääletuse eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "training_grounds", "topic": "security", "axis": "security", "pole": 1,
+  "et": "Riigikaitse huvides peaks valitsus saama Kaitseväe harjutusvälju kiirkorras laiendada ka ilma tavapärase planeerimismenetluseta.",
+  "en": "For national defence, the government should be able to expand military training grounds quickly, even without the usual planning procedure.",
+  "info": {
+   "et": "Harjutusväljade rajamiseks ja laiendamiseks tuleb tavaliselt läbida planeerimismenetlus. 2023. aasta seadusega lubati valitsusel kaitseministri ettepanekul ja ohuhinnangu alusel harjutusvälja rajada või laiendada planeerimismenetlust läbi viimata, kui ainus eesmärk on riigikaitse ja viivitus suurendaks ohtu. Endiselt peab toimuma avatud menetlus, kus saab esitada ettepanekuid ja vastuväiteid. Seadus võimaldas laiendada ka Nursipalu harjutusvälja.",
+   "en": "Building or expanding a training ground normally requires a planning procedure. A 2023 law allowed the government, on the defence minister's proposal and based on a threat assessment, to establish or expand a training ground without that procedure if its only purpose is national defence and delay would increase the threat. An open procedure, where proposals and objections can be made, is still required. The law also allowed the Nursipalu training ground to be expanded."
+  },
+  "means": {
+   "yes": {"et": "Harjutusvälju saab riigikaitse huvides laiendada kiirkorras.", "en": "Training grounds can be expanded quickly for national defence."},
+   "no": {"et": "Ka harjutusväljade puhul peab läbima tavapärase planeerimise.", "en": "Training grounds should also go through normal planning."}
+  },
+  "context": {
+   "et": "Vabariigi Valitsuse eelnõu võeti 2023. aastal vastu 59 poolt- ja 26 vastuhäälega; ettepanek see tagasi lükata (13 poolt, 53 vastu) ei läinud läbi.",
+   "en": "The government bill passed in 2023 by 59 to 26; a motion to reject it (13 for, 53 against) failed."
+  },
+  "variants": [{"et": "Ka Kaitseväe harjutusväljade laiendamisel peaks läbima tavapärase planeerimismenetluse.", "en": "Expanding military training grounds should also go through the usual planning procedure.", "flip": true}],
+  "ballots": [
+   {"mark": 144, "type": "REJ", "date": "2023-05-24", "agree": "against", "note": "Harjutusväljade kiirendatud laiendamise eelnõu tagasilükkamine"},
+   {"mark": 144, "type": "FIN", "date": "2023-06-15", "agree": "for", "note": "Harjutusväljade kiirendatud laiendamise seadus (Nursipalu)"}
+  ]
+ },
+ {
+  "id": "special_pensions", "topic": "social", "axis": null, "pole": 0,
+  "et": "Teatud ametite soodustingimustel (tavalisest varasemad) pensionid tuleks järk-järgult kaotada.",
+  "en": "Special early pensions for certain occupations should be phased out.",
+  "info": {
+   "et": "Soodustingimustel vanaduspension ja väljateenitud aastate pension võimaldavad teatud ametite töötajatel minna pensionile tavalisest varem. 2023. aasta seadusega neid järk-järgult kaotatakse: uut soodusstaaži saab omandada üleminekuaja jooksul (kuni 2030 või 2036, põlevkivi kaevandamises ja töötlemises kuni 2049). Kellel on soodusstaaž juba olemas, saab pensioni senistel tingimustel.",
+   "en": "Special old-age pensions and long-service pensions let workers in certain occupations retire earlier than usual. A 2023 law phases them out: qualifying service can still be earned during a transition period (until 2030 or 2036, and until 2049 in oil shale mining and processing). People who already have the required service keep their pension rights."
+  },
+  "means": {
+   "yes": {"et": "Varasemad pensionid teatud ametitele kaovad järk-järgult, nagu nüüd seaduses.", "en": "Early pensions for certain occupations are phased out, as the law now provides."},
+   "no": {"et": "Need pensionid peaksid alles jääma.", "en": "These pensions should remain."}
+  },
+  "context": {
+   "et": "Vabariigi Valitsuse eelnõu võeti 2023. aastal vastu 41 poolt- ja 28 vastuhäälega; ettepanek see tagasi lükata (25 poolt, 39 vastu) ei läinud läbi.",
+   "en": "The government bill passed in 2023 by 41 to 28; a motion to reject it (25 for, 39 against) failed."
+  },
+  "variants": [{"et": "Soodustingimustel pensionid teatud ametitele peaksid alles jääma.", "en": "Special early pensions for certain occupations should remain.", "flip": true}],
+  "ballots": [
+   {"mark": 710, "type": "REJ", "date": "2022-11-16", "agree": "against", "note": "Sooduspensionide reformi eelnõu tagasilükkamine"},
+   {"mark": 710, "type": "FIN", "date": "2023-02-08", "agree": "for", "note": "Sooduspensionide järkjärgulise kaotamise seadus"}
+  ]
+ },
+ {
+  "id": "pension_increase", "topic": "social", "axis": "econ", "pole": -1,
+  "et": "Pensione tuleks lisaks tavapärasele indekseerimisele erakorraliselt tõsta.",
+  "en": "Pensions should get extraordinary increases on top of regular indexation.",
+  "info": {
+   "et": "Pensione tõstetakse igal aastal indekseerimisega. 2023. aastal tehti ettepanekud tõsta pensione lisaks sellele neljal aastal järjest erakorraliselt 50 euro võrra.",
+   "en": "Pensions rise every year through indexation. In 2023 it was proposed to add an extraordinary €50 increase on top of that, four years in a row."
+  },
+  "means": {
+   "yes": {"et": "Pensionid tõusevad kiiremini kui indekseerimine ette näeb.", "en": "Pensions rise faster than indexation provides."},
+   "no": {"et": "Pensionid tõusevad indekseerimise järgi.", "en": "Pensions rise by indexation."}
+  },
+  "context": {
+   "et": "Keskerakonna fraktsiooni kaks 2023. aasta eelnõud; mõlemad lükati tagasi.",
+   "en": "Two 2023 bills by the Centre Party faction; both were rejected."
+  },
+  "variants": [{"et": "Pensionid peaksid kasvama kiiremini, kui tavapärane indekseerimine ette näeb.", "en": "Pensions should grow faster than regular indexation provides.", "flip": false}],
+  "ballots": [
+   {"mark": 5, "type": "REJ", "date": "2023-09-13", "agree": "against", "note": "Pensionide erakorralise tõstmise eelnõu tagasilükkamine (september 2023)"},
+   {"mark": 142, "type": "REJ", "date": "2023-09-27", "agree": "against", "note": "Pensionide erakorralise tõstmise eelnõu tagasilükkamine (september 2023, II)"}
+  ]
+ },
+ {
+  "id": "candidate_language", "topic": "language", "axis": "migration", "pole": 1,
+  "et": "Kohalikel valimistel kandideerijad peaksid oskama eesti keelt kõrgel (C1) tasemel.",
+  "en": "Candidates in local elections should be required to speak Estonian at an advanced (C1) level.",
+  "info": {
+   "et": "2022. aasta eelnõu oleks nõudnud kohalikel valimistel kandideerijatelt eesti keele oskust C1-tasemel, mida keeleseadus nõuab juhtimisega seotud töökohtadel; algatajate sõnul on see vajalik, et osaleda volikogu istungitel ja komisjonides.",
+   "en": "A 2022 bill would have required local election candidates to speak C1-level Estonian, the level the Language Act requires for management jobs; its authors said this is needed to take part in council sessions and committees."
+  },
+  "means": {
+   "yes": {"et": "Kandideerijad peavad oskama eesti keelt C1-tasemel.", "en": "Candidates must speak Estonian at C1 level."},
+   "no": {"et": "Sellist keelenõuet kandideerijatele ei kehtestata.", "en": "No such language requirement is set for candidates."}
+  },
+  "context": {
+   "et": "EKRE fraktsiooni 2022. aasta eelnõu; ettepanek see tagasi lükata (17 poolt, 25 vastu) ei läinud läbi, kuid seadusena eelnõu vastu ei võetud.",
+   "en": "A 2022 bill by the EKRE faction; a motion to reject it (17 for, 25 against) failed, but the bill was never adopted."
+  },
+  "variants": [{"et": "Kohalikel valimistel kandideerijatele ei peaks kehtestama eesti keele oskuse nõuet.", "en": "There should be no Estonian language requirement for local election candidates.", "flip": true}],
+  "ballots": [
+   {"mark": 663, "type": "REJ", "date": "2022-11-07", "agree": "against", "note": "Kandidaatide keelenõude eelnõu tagasilükkamine"}
+  ]
+ },
+ {
+  "id": "plastics_ban", "topic": "energy", "axis": "climate", "pole": -1,
+  "et": "Ühekordsed plasttooted (nt plastnõud, kõrred, vahtplastist toidukarbid) peaksid olema keelatud.",
+  "en": "Single-use plastic products (e.g. plastic cutlery, straws, polystyrene food boxes) should be banned.",
+  "info": {
+   "et": "2023. aasta seadusega võeti üle ELi direktiiv: keelati turule lasta näiteks ühekordseid plastist söögiriistu, taldrikuid, kõrsi, vatitikuvarsi ja vahtpolüstüreenist toidu- ja joogipakendeid. Alates 2024. aastast tohib avalikel üritustel toitu ja jooki serveerida ainult korduskasutatavates nõudes.",
+   "en": "A 2023 law transposed an EU directive: it banned placing on the market e.g. single-use plastic cutlery, plates, straws, cotton bud sticks and polystyrene food and drink containers. Since 2024 food and drink at public events may only be served in reusable containers."
+  },
+  "means": {
+   "yes": {"et": "Ühekordsed plasttooted on keelatud, nagu nüüd seaduses.", "en": "Single-use plastics are banned, as the law now provides."},
+   "no": {"et": "Neid ei peaks keelama.", "en": "They should not be banned."}
+  },
+  "context": {
+   "et": "Vabariigi Valitsuse eelnõu võeti 2023. aastal vastu 54 poolt- ja 20 vastuhäälega; ettepanek see tagasi lükata (12 poolt, 38 vastu) ei läinud läbi.",
+   "en": "The government bill passed in 2023 by 54 to 20; a motion to reject it (12 for, 38 against) failed."
+  },
+  "variants": [{"et": "Ühekordseid plasttooteid ei peaks keelama.", "en": "Single-use plastic products should not be banned.", "flip": true}],
+  "ballots": [
+   {"mark": 665, "type": "REJ", "date": "2022-09-28", "agree": "against", "note": "Ühekordsete plasttoodete keelu eelnõu tagasilükkamine"},
+   {"mark": 665, "type": "FIN", "date": "2023-02-13", "agree": "for", "note": "Ühekordsete plasttoodete keelu seadus"}
+  ]
+ }
+]

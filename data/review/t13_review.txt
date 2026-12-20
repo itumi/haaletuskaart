@@ -1,0 +1,367 @@
+=== 703:FIN:2015-05-06  62-10  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Eesti Vabariigi põhiseaduse muutmise seadus kohaliku omavalitsuse volikogu valimistel valimisea langetamiseks
+    BY: Kristen Michal, Jaanus Tamkivi, Jüri Jaanson, Paul-Erik Rummo, Tarmo Mänd, Valdo Randpere, Imre Sooäär, Kalev Lillo, Meelis Mälberg, Tõnu Juul, Igor G
+    VOTES: REF:30/0/0/0  SDE:15/0/0/0  ISA:14/0/0/0  KESK:0/0/0/19  EKRE:0/7/0/0  VABA:3/3/2/0
+    INTRO: (none)
+
+=== 114:REJ:2015-11-25  41-42  status: I_LUGEMINE_LOPETATUD
+    TITLE: Kooseluseaduse rakendamise seadus
+    BY: Eiki Nestor, Ivari Padar, Vilja Toomast, Andre Sepp, Kalle Palling, Johannes Kert, Imre Sooäär, Remo Holsmer, Yoko Alender, Liina Kersna, Jüri Jaanson
+    VOTES: REF:0/25/0/3  SDE:0/15/0/0  ISA:11/1/0/2  KESK:16/0/0/6  EKRE:7/0/0/0  VABA:7/1/0/0
+    INTRO: Eelnõu täpsustab vastavalt kooseluseadusest tulenevast regulatsioonist õiguste realiseerimise korda. Kooseluseadus on vastu võetud eelmise Riigikogu koosseisu poolt, kuid enne jõustumist tuleva aasta algul on vaja Riigikogul vastu võtta rakendusaktid ehk sätted, millega saab kooseluseadust ka igapäevastes praktilistes olukordades rakendama hakata. Rakendamissätete ühtselt eraldi seaduses välja toomine on vajalik eelkõige seetõttu, et rakendusnormid on omavahel tihedalt seotud. Ühtne rakendusseadus võimaldab vältida erinevates seadustes seotud küsimusi reguleerivate normide ja neis sisalduvate viidete vahelisi ebakõlasid ning tagada selguse, arusaadavuse ja terminoloogilise ühtsuse. Eelnõu lähtub kooseluseaduse vastuvõtmisel esitatud sooneutraalsest regulatsioonist, mis hõlmab kooselulepingu sõlminud isikute (registreeritud elukaaslaste) omavahelisi õigussuhteid ja õigussuhteid kolmandate isikutega. Õigussuhte olemus ning sellest tulenevad õigused ja kohustused on sisustatud juba kooseluseaduses. Eelnõu eesmärk on kooseluseaduses toodud põhimõtetest lähtudes täpsustada, milline on kooseluseadusest tekkivate õiguste ja kohustuste realiseerimise kord ja tagada kooseluseaduse rakendumise võimalikkus. Eelnõuga muudetakse mitmeid seadusi. Rakendusseadus on suuresti tehniline tekst, mis reguleerib varasuhteid, pärimist, registritega seotud küsimusi jne.
+
+=== 149:REJ:2016-02-16  41-39  status: TAGASI_LYKATUD
+    TITLE: Kooseluseaduse kehtetuks tunnistamise seadus
+    BY: Märt Sults, Erki Savisaar, Mart Helme, Peeter Ernits, Vladimir Velman, Siret Kotka, Uno Kaskpeit, Olga Ivanova, Raivo Põldaru, Martin Helme, Jaanus Ka
+    VOTES: REF:23/0/0/4  SDE:13/0/0/1  ISA:1/8/0/5  KESK:0/23/0/0  EKRE:0/7/0/0  VABA:4/1/0/2
+    INTRO: (none)
+
+=== 185:REJ:2016-05-11  47-36  status: TAGASI_LYKATUD
+    TITLE: Kooseluseaduse kehtetuks tunnistamise seadus
+    BY: Märt Sults, Erki Savisaar, Mart Helme, Mihhail Stalnuhhin, Martin Repinski, Uno Kaskpeit, Olga Ivanova, Raivo Põldaru, Martin Helme, Arno Sild, Jaanus
+    VOTES: REF:28/0/0/1  SDE:14/0/0/0  ISA:2/8/0/3  KESK:0/20/0/2  EKRE:0/7/0/0  VABA:3/1/0/4
+    INTRO: (none)
+
+=== 461:REJ:2017-10-17  47-19  status: TAGASI_LYKATUD
+    TITLE: Kooseluseaduse kehtetuks tunnistamise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    VOTES: REF:21/1/0/4  SDE:15/0/0/0  ISA:1/10/0/1  KESK:7/0/0/9  EKRE:0/7/0/0  VABA:1/1/0/6  IND:2/0/0/0
+    INTRO: (none)
+
+=== 310:FIN:2016-10-26  55-6  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Pariisi kokkuleppe ratifitseerimise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:24/0/0/1  SDE:12/0/0/2  ISA:8/0/0/2  KESK:6/0/0/18  EKRE:0/6/0/0  VABA:5/0/0/1
+    INTRO: Eelnõu järgi ratifitseerib Eesti Pariisi kokkuleppe kasvuhoonegaaside heite üleilmse vähendamise kohta. Eesti on seadnud endale eesmärgiks ratifitseerida Pariisi kokkuleppe novembris algavaks kliimakonverentsiks Marrakeshis. Kliimakokkuleppe põhieesmärk on hoida ülemaailmne keskmine temperatuuri tõus tunduvalt alla 2°C võrreldes tööstusrevolutsiooni eelse ajaga. Selleks kohustusid riigid oluliselt vähendama oma kasvuhoonegaaside heitkoguseid. Pariisi kokkuleppega pannakse muuhulgas paika siduvad kasvuhoonegaaside vähendamise sihttasemed ja aruandlussüsteem, nähakse ette dünaamiline mehhanism, mis võimaldab võetud kohustusi aja jooksul hinnata ja suurendada, samuti kliimamuutustega seotud rahastamise tegevused ning kliimamuutustega seotud kohanemise pikaajaline kava. Kliimakokkulepe võeti 195 riigi osalusel vastu ÜRO kliimamuutuste raamkonventsiooni osaliste 21. konverentsil, mis toimus möödunud aasta oktoobris Pariisis. Kokkulepe jõustub 30. päeval pärast seda, kui vähemalt 55 konventsiooniosalist, kelle kasvuhoonegaaside heide kokku moodustab vähemalt 55 protsenti kasvuhoonegaaside koguheitest, on andnud hoiule oma ratifitseerimis-, heakskiitmis- või ühinemiskirja.
+
+=== 310:REJ:2016-10-19  7-37  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Pariisi kokkuleppe ratifitseerimise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/21/0/7  SDE:0/6/0/8  ISA:0/7/0/6  KESK:1/0/1/19  EKRE:6/0/0/1  VABA:0/3/0/5
+    INTRO: Eelnõu järgi ratifitseerib Eesti Pariisi kokkuleppe kasvuhoonegaaside heite üleilmse vähendamise kohta. Eesti on seadnud endale eesmärgiks ratifitseerida Pariisi kokkuleppe novembris algavaks kliimakonverentsiks Marrakeshis. Kliimakokkuleppe põhieesmärk on hoida ülemaailmne keskmine temperatuuri tõus tunduvalt alla 2°C võrreldes tööstusrevolutsiooni eelse ajaga. Selleks kohustusid riigid oluliselt vähendama oma kasvuhoonegaaside heitkoguseid. Pariisi kokkuleppega pannakse muuhulgas paika siduvad kasvuhoonegaaside vähendamise sihttasemed ja aruandlussüsteem, nähakse ette dünaamiline mehhanism, mis võimaldab võetud kohustusi aja jooksul hinnata ja suurendada, samuti kliimamuutustega seotud rahastamise tegevused ning kliimamuutustega seotud kohanemise pikaajaline kava. Kliimakokkulepe võeti 195 riigi osalusel vastu ÜRO kliimamuutuste raamkonventsiooni osaliste 21. konverentsil, mis toimus möödunud aasta oktoobris Pariisis. Kokkulepe jõustub 30. päeval pärast seda, kui vähemalt 55 konventsiooniosalist, kelle kasvuhoonegaaside heide kokku moodustab vähemalt 55 protsenti kasvuhoonegaaside koguheitest, on andnud hoiule oma ratifitseerimis-, heakskiitmis- või ühinemiskirja.
+
+=== 362:FIN:2017-04-05  63-6  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Riigikogu otsus "Kliimapoliitika põhialused aastani 2050"
+    BY: Vabariigi Valitsus
+    VOTES: REF:20/0/0/3  SDE:11/0/0/1  ISA:10/0/0/1  KESK:22/0/0/3  EKRE:0/6/0/1  VABA:0/0/6/2
+    INTRO: Kliimapoliitika põhialused aastani 2050 paneb paika Eesti kliimapoliitika pikaajalised sihid ja suuna selle poole liikumisel. Fookuses on kasvuhoonegaaside heite vähendamine ja kliimamuutuste leevendamine energeetika, transpordi, tööstuse, põllumajanduse ja metsanduse valdkondades. Eesti pikaajaline eesmärk on minna üle vähese süsinikuheitega majandusele, mis tähendab järk-järgult eesmärgipärast majanduse- ja energiasüsteemi ümberkujundamist ressursitõhusamaks, tootlikumaks ja keskkonnahoidlikumaks. Aastaks 2050 on sihiks Eestis kasvuhoonegaaside heidet vähendada ligi 80 protsenti võrreldes 1990. aasta tasemega. Mõjude hindamine näitas, et see eesmärk on täidetav ja toob endaga kaasa tõenäoliselt positiivse mõju majandusele ja energiajulgeolekule.
+
+=== 108:REJ:2015-11-25  13-63  status: I_LUGEMINE_LOPETATUD
+    TITLE: Eesti Vabariigi ja Venemaa Föderatsiooni vahelise Eesti-Vene riigipiiri lepingu ning Eesti Vabariigi ja Venemaa Föderatsiooni vahelise Narva ja Soome lahe merealade piiritlemise lepingu ratifitseerimise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:1/24/1/3  SDE:0/15/0/0  ISA:1/11/1/0  KESK:0/11/0/7  EKRE:6/0/0/1  VABA:5/2/0/0
+    INTRO: Lepingutega määratakse kindlaks Eesti ja Venemaa vaheline riigipiir ning piiritletakse nende riikide vahelised Narva jõe ja Soome lahe merealad. Kokkulepitav riigipiir erineb käesoleval ajal reaalselt valvatavast ajutisest kontrolljoonest minimaalselt. Võrreldes praeguse kontrolljoonega toimub mõlemal pool mõningate maade üleandmine teisele poolele; nii järvedel kui maismaal toimuvad lepingu kohaselt muudatused mõlemale poole kontrolljoont võrdsel määral. Valitsus algatas lepingute ratifitseerimise seaduse eelnõu 7. märtsil 2014. aastal. Eelnõu läbis Riigikogus esimese lugemise 16. aprillil 2014. Teise lugemiseni ei jõutud Riigikogu koosseisu lõppemise tõttu, millest tulenevalt langes eelnõu Riigikogu menetlusest välja ning valitsus pidi eelnõu uuesti algatama. Seadus jõustub üldises korras. Lepingud jõustuvad 30 päeva möödumisel ratifitseerimiskirjade vahetamise päevast.
+
+=== 476:FIN:2017-10-17  9-63  status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele peatamaks Eesti Vabariigi ja Venemaa Föderatsiooni vahelise piirilepingu ratifitseerimise protsess“
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    VOTES: REF:0/20/0/0  SDE:0/13/0/0  ISA:2/5/0/2  KESK:0/16/0/0  EKRE:7/0/0/0  VABA:0/7/0/1  IND:0/2/0/0
+    INTRO: Eelnõu näeb ette katkestada Eesti Vabariigi ja Venemaa Föderatsiooni vaheline piirilepingu ratifitseerimine ning võtta tagasi oma allkiri eelpool nimetatud piirilepingult. Juhtivkomisjoniks määrati väliskomisjon.
+
+=== 767:FIN:2019-01-22  14-51  status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele peatamaks Eesti Vabariigi ja Venemaa Föderatsiooni vahelise piirilepingu ratifitseerimise protsess"
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    VOTES: REF:0/18/0/0  SDE:1/8/0/0  ISA:6/0/0/3  KESK:0/20/0/2  EKRE:4/0/0/0  VABA:1/3/0/0  IND:2/2/0/0
+    INTRO: Eelnõuga tehakse ettepanek katkestada Eesti Vabariigi ja Venemaa Föderatsiooni vaheline piirilepingu ratifitseerimine ning võtta tagasi oma allkiri eelpool nimetatud piirilepingult.
+
+=== 457:FIN:2017-06-19  52-37  status: TEISTKORDNE_MENETLEMINE
+    TITLE: Magustatud joogi maksu seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/23/0/0  SDE:14/0/0/0  ISA:13/0/0/0  KESK:25/0/0/1  EKRE:0/7/0/0  VABA:0/7/0/0
+    INTRO: Maksuobjektiks on magustatud jook, mille suhkrusisaldus on vähemalt 5 grammi 100 milliliitri joogi kohta või millele on lisatud magusainet. Maksumäära astmed sõltuvad sellest, kas ja kui palju jook suhkrut või magusainet sisaldab. Maksust on vabastatud need magustatud joogid, mida kasutatakse näiteks teiste jookide, toidu ja ravimite tootmiseks. Maksu eesmärk on maksustada joogid nende Eesti turul esmakordsel kättesaadavaks tegemisel. Selleks, et tootjatel oleks aega oma toodete retsepte muuta ja tarbijatel harjuda uute maitsetega, kehtestatakse maksustamisele kaheaastane üleminekuaeg. Üleminekuajal on maksumäärad samad, kuid madalama määraga maksustatakse suuremat suhkrusisalduse vahemikku.
+
+=== 457:REJ:2017-05-17  37-50  status: TEISTKORDNE_MENETLEMINE
+    TITLE: Magustatud joogi maksu seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:23/0/0/2  SDE:0/14/0/0  ISA:0/13/0/1  KESK:0/23/0/3  EKRE:7/0/0/0  VABA:7/0/0/1
+    INTRO: Maksuobjektiks on magustatud jook, mille suhkrusisaldus on vähemalt 5 grammi 100 milliliitri joogi kohta või millele on lisatud magusainet. Maksumäära astmed sõltuvad sellest, kas ja kui palju jook suhkrut või magusainet sisaldab. Maksust on vabastatud need magustatud joogid, mida kasutatakse näiteks teiste jookide, toidu ja ravimite tootmiseks. Maksu eesmärk on maksustada joogid nende Eesti turul esmakordsel kättesaadavaks tegemisel. Selleks, et tootjatel oleks aega oma toodete retsepte muuta ja tarbijatel harjuda uute maitsetega, kehtestatakse maksustamisele kaheaastane üleminekuaeg. Üleminekuajal on maksumäärad samad, kuid madalama määraga maksustatakse suuremat suhkrusisalduse vahemikku.
+
+=== 458:FIN:2017-06-19  53-36  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Tulumaksuseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/22/0/1  SDE:14/0/0/0  ISA:13/0/0/0  KESK:26/0/0/0  EKRE:0/7/0/0  VABA:0/7/0/0
+    INTRO: Eelnõu muudab tulumaksuseaduses sätestatud osalusoptsioonide maksustamise reegleid. Eelnõu näeb ette kehtestada residendist krediidiasutustele ja mitteresidendist krediidiasutuste Eesti filiaalidele kohustus tasuda tulumaksu avansilisi makseid. Lisaks muudetakse eelnõuga käibemaksuseaduses ettevõttes kasutatavate sõiduautode maksustamise korda ja tulumaksuseaduses sõiduauto erisoodustuse hinna arvutamise aluseid.
+
+429, interval now 1.07s
+=== 302:FIN:2016-12-19  55-37  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Tulumaksuseaduse, sotsiaalmaksuseaduse ja teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:1/24/0/3  SDE:15/0/0/0  ISA:13/0/0/0  KESK:26/0/0/0  EKRE:0/6/0/0  VABA:0/7/0/0
+    INTRO: Eelnõu järgi tekib tööandjal võimalus hüvitada töötaja tervise edendamiseks tehtavaid kulutusi 100 euro ulatuses kvartalis ilma, et seda maksustataks erisoodustusena. Muudatus jõustub 2018 ning kehtestatakse tähtajaliselt viieks aastaks. Samuti tagab eelnõu, et 2017.aastal oleks keskmine pension tulumaksuvaba, selleks tõstetakse pensionide täiendav maksuvaba tulu 2832 euroni aastas. 2017. aasta 1. jaanuaril jõustub teise ja kolmanda haiguspäeva eest makstava haigushüvitise sotsiaalmaksuvabastus. Võrdse kohtlemise eesmärgil laiendatakse isikute ringi, kellel on õigus tulumaksuvabastusele hüvitiste ja toetuste puhul, mida makstakse tavaametniku, abipolitseiniku, vabatahtliku päästja ja eriolukorra tööle rakendatud isiku hukkumise, surma või töövõime vähenemise korral.
+
+=== 41:FIN:2015-06-15  58-41  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Sotsiaalmaksuseaduse, tulumaksuseaduse ja teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:30/0/0/0  SDE:14/0/0/1  ISA:14/0/0/0  KESK:0/26/0/0  EKRE:0/7/0/0  VABA:0/8/0/0
+    INTRO: Eelnõuga kehtestatakse sotsiaalmaksu määraks senise 33 protsendi asemel 2017. aastal 32,5 protsenti ja 2018. aastast alates 32 protsenti. Eelnõu näeb ette tubaka ja alkoholiaktsiisi tõstmise järgnevatel aastatel. Eelnõu näeb ette kütuseaktsiisi tõusu algselt planeeritud nelja aasta asemel kolmel järgneval aastal.
+
+=== 412:REJ:2017-05-10  48-33  status: TAGASI_LYKATUD
+    TITLE: Tulumaksuseaduse, sotsiaalmaksuseaduse ja teiste seaduste muutmise seaduse muutmise seadus
+    BY: Eesti Reformierakonna fraktsioon
+    VOTES: REF:0/21/0/5  SDE:15/0/0/0  ISA:11/0/0/1  KESK:22/0/0/3  EKRE:0/5/0/2  VABA:0/7/0/0
+    INTRO: Eelnõu näeb ette jätta ära eelmise aasta lõpus maksukobareelnõuna seadustatud gaasiaktsiisi täiendav tõstmine võrreldes eelneva seadusandliku olukorraga. Algatajad märgivad, et maagaasi aktsiisimäära liiga suur järsk tõus on kahjulik nii gaasitarbijatele, riigimajandusele kui ka maagaasituru arengule. Eelnõuga soovitakse seda lisatõusu tühistada. Juhtivkomisjoniks määrati rahanduskomisjon.
+
+=== 421:REJ:2017-05-30  43-30  status: TAGASI_LYKATUD
+    TITLE: Tulumaksuseaduse muutmise seadus
+    BY: Eesti Reformierakonna fraktsioon
+    VOTES: REF:0/22/0/4  SDE:10/0/0/1  ISA:10/0/0/2  KESK:23/0/0/2  EKRE:0/3/0/3  VABA:0/5/0/2
+    INTRO: Eelnõu näeb ette taastada võimalus esitada abikaasadel ühine tuludeklaratsioon. Praktikas tähendab see, et mõlema abikaasa tulud ja tuludest tehtavad mahaarvamised liidetakse. Ühine tulumaksudeklaratsioon tuleneb kehtivast perekonnaseadusest ning abikaasade ühisvara loogikast. Abielu tähendab tavaliselt lepingut ühise vara ja kohustuste kohta sh õigust ühisele tuludeklaratsioonile.
+
+=== 484:REJ:2017-10-24  42-37  status: TAGASI_LYKATUD
+    TITLE: Tulumaksuseaduse muutmise seadus
+    BY: Eesti Reformierakonna fraktsioon
+    VOTES: REF:0/23/0/6  SDE:11/0/0/4  ISA:10/0/0/1  KESK:21/0/0/4  EKRE:0/7/0/0  VABA:0/7/0/1  IND:0/0/0/1
+    INTRO: Eelnõu näeb ette taastada tulumaksuseaduses võimalus esitada abikaasadel ühine tuludeklaratsioon. Praktikas tähendab see seda, et mõlema abikaasa tulud ja tuludest tehtavad mahaarvamised liidetakse.
+
+=== 449:FIN:2017-06-19  63-20  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Eesti Vabariigi valitsuse, Leedu Vabariigi valitsuse ja Läti Vabariigi valitsuse vahelise Rail Balticu / Rail Baltica raudteeühenduse arendamise kokkuleppe ratifitseerimise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:16/2/0/5  SDE:13/0/0/1  ISA:11/2/0/0  KESK:23/2/0/1  EKRE:0/7/0/0  VABA:0/7/0/0
+    INTRO: Kokkulepe fikseerib õiguslikult siduva dokumendina riikide kohustused, mis on vajalikud RB raudteeühenduse rajamiseks Balti riikide kaudu Kesk-Euroopasse. Kokkulepe määrab kindlaks RB üldised tehnilised parameetrid, marsruudi ja rajamise tähtaja. Kokkuleppes lepitakse kokku RB ehitamise eeltingimustes, nende täitjas, ühisettevõtte RB Rail AS rollis eeltingimuste täitmisel ning RB rajamises kuni täieliku kasutusvalmiduse saavutamiseni. Kokkulepe reguleerib ehitatava infrastruktuuri ja sellealuse maa omandiküsimusi ning ehitamise rahastamise tingimusi. Lepitakse kokku juurdepääsu tagamises RB infrastruktuurile ning antakse üldised suunised RB haldamiseks raudteeinfrastruktuuri-ettevõtja määramiseks.
+
+=== 449:REJ:2017-05-18  14-47  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Eesti Vabariigi valitsuse, Leedu Vabariigi valitsuse ja Läti Vabariigi valitsuse vahelise Rail Balticu / Rail Baltica raudteeühenduse arendamise kokkuleppe ratifitseerimise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/0/0/25  SDE:0/11/0/3  ISA:0/12/0/2  KESK:0/24/0/2  EKRE:7/0/0/0  VABA:7/0/0/1
+    INTRO: Kokkulepe fikseerib õiguslikult siduva dokumendina riikide kohustused, mis on vajalikud RB raudteeühenduse rajamiseks Balti riikide kaudu Kesk-Euroopasse. Kokkulepe määrab kindlaks RB üldised tehnilised parameetrid, marsruudi ja rajamise tähtaja. Kokkuleppes lepitakse kokku RB ehitamise eeltingimustes, nende täitjas, ühisettevõtte RB Rail AS rollis eeltingimuste täitmisel ning RB rajamises kuni täieliku kasutusvalmiduse saavutamiseni. Kokkulepe reguleerib ehitatava infrastruktuuri ja sellealuse maa omandiküsimusi ning ehitamise rahastamise tingimusi. Lepitakse kokku juurdepääsu tagamises RB infrastruktuurile ning antakse üldised suunised RB haldamiseks raudteeinfrastruktuuri-ettevõtja määramiseks.
+
+=== 403:FIN:2017-05-17  7-30  status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele peatamaks Eesti osalemine pagulaste ümberjaotuskavas"
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    VOTES: REF:0/11/0/3  SDE:0/11/0/0  ISA:0/0/0/4  KESK:0/8/1/7  EKRE:7/0/0/0  VABA:0/0/0/2
+    INTRO: Eelnõu eesmärk on peatada Eesti osalemine pagulaste ümberjaotamise mehhanismis Kreekast, Itaaliast ja Türgist, milles lepiti kokku Euroopa Liidu justiits- ja siseküsimuste nõukogu 22. septembri 2015. aasta istungil.
+
+=== 758:FIN:2018-11-26  41-27  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Riigikogu avaldus "ÜRO globaalse ränderaamistiku kohta"
+    BY: Jevgeni Ossinovski, Eiki Nestor, Kalvi Kõva, Marianne Mikko, Jaanus Marrandi, Inara Luigas, Heljo Pikhof, Kersti Sarapuu, Tiit Terik, Mihhail Korb, He
+    VOTES: REF:0/0/0/29  SDE:14/0/0/0  ISA:0/11/0/0  KESK:25/0/0/0  EKRE:0/7/0/0  VABA:0/5/0/0  IND:2/4/0/1
+    INTRO: Avalduses on kirjas, et ÜRO Globaalne Ränderaamistik on õiguslikult mittesiduv koostööraamistik, seda on rõhutanud ka Eesti Vabariigi õiguskantsler. See on ÜRO liikmesriikide poolt ühiselt läbi räägitud deklaratsioon, mis annab meile võimaluse parandada rahvusvahelist rändealast koostööd, sealhulgas ennetada ebaseaduslikku rännet ja võidelda inimkaubanduse ja -smugeldamisega ning kaitsta Eesti inimeste õigusi välisriikides. Globaalne Ränderaamistik rõhutab fundamentaalset põhimõtet, et igal riigil on suveräänne õigus kujundada oma rändepoliitikat ise kooskõlas rahvusvahelise õigusega. Avalduses tuuakse välja Globaalse Ränderaamistiku põhimõtted, mida Riigikogu toetab. Riigikogu väljendab veendumust, et Raamistiku eesmärgid aitavad kaasa ebaseadusliku rände vastu võitlemisele ja selle vähendamisele, leevendades muuhulgas negatiivseid tagajärgi selle ohvrite jaoks. Eesti Vabariigi Riigikogu toetab ÜRO Globaalse Ränderaamistiku vastuvõtmist.
+
+=== 381:FIN:2017-12-20  49-40  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Alkoholiseaduse ja reklaamiseaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/28/0/1  SDE:14/0/0/0  ISA:11/0/0/0  KESK:24/0/0/1  EKRE:0/4/0/1  VABA:0/7/0/0  IND:0/1/0/1
+    INTRO: Eelnõuga muudetakse alkoholiseaduses alkoholimüüki, alkohoolse toote esitlust ja alkoholimüügil ostja vanuse kindlakstegemist reguleerivaid sätteid ning seadust täiendatakse sätetega riikliku järelevalve tegemise tõhustamiseks ja seaduse nõuete kontrollimiseks kontrolltehinguga, et tagada alaealisele kehtestatud alkoholimüügi keelunõude senisest parem täitmine ja tõhustada võitlust illegaalse alkoholimüügiga. Eelnõuga muudetakse reklaamiseaduse alkoholireklaami sisu piiravaid sätteid, täiendatakse kohtade loetelu, kus alkoholireklaam on keelatud, täpsustatakse sätteid, mis piiravad alkohoolse joogi reklaamimist soodsa hinna abil ning tervisehoiatusele esitatavaid reklaami- nõudeid. Eelnõu eesmärk on kaitsta rahvatervist, vähendada alkoholitarbimisest tulenevat sotsiaalset-, majandus- ja tervisekahju ning tagada lastele ja noortele toetav keskkond kasvuks ja arenguks.
+
+=== 559:FIN:2018-01-16  50-32  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning teiste seaduste muutmise seadus
+    BY: Isamaa ja Res Publica Liidu fraktsioon, Eesti Keskerakonna fraktsioon, Sotsiaaldemokraatliku Erakonna fraktsioon
+    VOTES: REF:0/25/0/1  SDE:13/0/0/0  ISA:12/0/0/0  KESK:24/0/0/1  EKRE:0/6/0/0  VABA:0/0/0/7  IND:1/1/0/0
+    INTRO: Eelnõuga vähendatakse poole võrra õlle, muu alkoholi ning etanoolisisaldusega kuni 6 mahuprotsenti veini ja kääritatud joogi 2018. aastaks planeeritud aktsiisitõusu. Alkoholiaktsiisi tõusud aastateks 2019 ja 2020 säilivad samas ulatuses, see on 10 protsenti ning etanoolisisaldusega üle 6 mahuprotsendi veini ja kääritatud joogi puhul 20 protsenti.
+
+=== 6:REJ:2015-09-15  43-34  status: TAGASI_LYKATUD
+    TITLE: Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    VOTES: REF:23/0/0/2  SDE:9/0/0/2  ISA:11/0/0/1  KESK:0/22/0/1  EKRE:0/5/0/2  VABA:0/7/0/0
+    INTRO: Eelnõu näeb ette elektriaktsiisi vähendamise 4,47 eurolt ühele eurole megavatt-tunni elektrienergia kohta.
+
+=== 439:REJ:2017-09-14  49-32  status: TAGASI_LYKATUD
+    TITLE: Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning tulumaksuseaduse, sotsiaalmaksuseaduse ja teiste seaduste muutmise seaduse muutmise seadus
+    BY: Eesti Reformierakonna fraktsioon
+    VOTES: REF:0/23/0/4  SDE:14/0/0/0  ISA:10/0/0/0  KESK:25/0/0/1  EKRE:0/3/0/1  VABA:0/6/0/2
+    INTRO: Eelnõu näeb ette taastada 2015. aastal kehtestatud alkoholiaktsiisi määrad aastani 2020. Seletuskirjas märgitakse, et 2016. aastal kehtestatud ja 2017. aastal suvel jõustuvad aktsiisitõusud olid ülemäärased ja ettearvamatud, nad soosivad kange alkoholi eelistamist lahjale alkoholile, mõjutavad riigieelarvele ebasoodsalt piirikaubandust ja asendustarbimist ning kahjustavad Eesti tootjaid ja kaubandust. Õiguslikult on aktsiisitõus vastuolus õiguspärase ootusega, mille riik lõi 2015. aastal tähtajaliselt sätestatud aktsiisimäärade ning lubadusega, et noid enne 2019. aastat ei tõsteta.
+
+=== 587:REJ:2018-04-19  42-27  status: TAGASI_LYKATUD
+    TITLE: Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning tulumaksuseaduse, sotsiaalmaksuseaduse ja teiste seaduste muutmise seaduse muutmise seadus
+    BY: Eesti Reformierakonna fraktsioon
+    VOTES: REF:0/19/0/3  SDE:11/0/0/1  ISA:8/0/0/1  KESK:22/0/0/1  EKRE:1/2/0/3  VABA:0/6/0/2  IND:0/0/0/2
+    INTRO: Eelnõu näeb ette alandada lahja alkoholi aktsiisimäärasid 2017. aasta veebruarikuu tasemele. Need on aktsiisimäärad, mis võeti vastu 2015. aastal. Seletuskirjas märgitakse, et 2016. aastal kehtestatud ning 2018. aastal veidi muudetud täiendavad lahja alkoholiaktsiisi tõusud on järsult suurendanud piirikaubandust ja asendustarbimist ning kahjustanud Eesti tootjaid, kaubandust ja maksulaekumist.
+
+=== 697:REJ:2018-12-05  45-32  status: TAGASI_LYKATUD
+    TITLE: Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning tulumaksuseaduse, sotsiaalmaksuseaduse ja teiste seaduste muutmise seaduse muutmise seadus
+    BY: Eesti Reformierakonna fraktsioon
+    VOTES: REF:0/28/0/0  SDE:13/0/0/0  ISA:7/0/0/1  KESK:22/0/0/1  EKRE:2/0/0/4  VABA:0/4/0/1  IND:1/0/0/4
+    INTRO: Eelnõu näeb ette alandada käesolevaks aastaks lahja alkoholi aktsiisimäärasid 2017. aasta veebruarikuu tasemele.
+
+=== 328:FIN:2017-06-14  58-24  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Karistusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (suhtumise karmistamine sõiduki joobes juhtimisse)
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/18/0/0  SDE:13/0/0/1  ISA:14/0/0/0  KESK:24/0/0/0  EKRE:6/0/0/0  VABA:0/6/0/0  IND:1/0/0/0
+    INTRO: Eelnõuga karmistatakse karistust raskete tagajärgedega liiklusõnnetuse põhjustamise eest joobeseisundis. Korduvalt sõiduki joobeseisundis juhtimise eest nähakse ette kohustuslik šokivangistus. Joobeseisundis juhtimise eest karistusena ette nähtud juhtimisõiguse äravõtmise kestus viiakse paremini kooskõlla süüteo raskusega. Samal ajal peab eelnõu otstarbekaks stimuleerida esmakordseid rikkujaid hoiduma uutest süütegudest, luues võimaluse väärteokaristusest tingimisi vabaneda ja teatud tingimustel säilitada juhtimisõiguse. Lubatud alkoholi piirmäära ületamise korral saab süüdlase suunata katseajaks ravile, koolitusele või sotsiaalprogrammi. Selleks, et muuta joobeseisundis juhi kaassõitjate väärtushinnanguid ühiskonna üldise heaolu nimel, eelkõige nende endi elu ja tervise huvides, nähakse ette täiendav regulatsioon nii liikluskasvatuse kui ka sõitja suhtumise osas
+
+=== 494:FIN:2018-02-14  52-33  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Relvaseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/25/0/1  SDE:13/0/0/1  ISA:11/0/0/0  KESK:21/0/0/3  EKRE:6/0/0/0  VABA:0/8/0/0  IND:1/0/0/1
+    INTRO: Eelnõuga tehtavad muudatused puudutavad eelkõige erinevate lubade menetlust ja laskekõlbmatute relvade regulatsiooni. Relvaseadusesse lisatakse nõudeid, mis kindlustavad selle, et relva omanikeks on õiguskuulekad ja usaldusväärsed inimesed. Edaspidi peab relvaloa taotleja põhjendama vajadust relva omamiseks ning politsei- ja piirivalveametil (PPA) on õigus loa andmisest keelduda, kui relva vajalikkus ei ole piisavalt põhjendatud. Relvaloa andmisest on võimalik keelduda ka inimestele, keda on korduvalt karistatud süüteo toimepanemise eest. Relvaloa andmisest võib keelduda või see kehtetuks tunnistada, kui on kahtlus, et relva omanik on ohuks riigi julgeolekule. Kui tulirelv on soetatud turvalisuse tagamiseks, peavad relva omanikud relvaloa aegumisel uuesti läbima tulirelva käsitsemise katse. Tulevikus tuleb ka laskekõlbmatud tulirelvad PPAs registreerida. Eestis elamisloa või elamisõiguse alusel elav välismaalasele kehtivad relvaloa taotlemisel samad tingimused Eesti kodanikega. Eksam tuleb välismaalasel sooritada ka siis kui talle on väljastatud relvaluba mõnes teises riigis. Relvaeksam tehakse eesti keeles või eesti keele mittevaldamisel tõlgi abil muus keeles. Ilma tõlgi abita tuleb aga sooritada tulirelva käsitsemise ja laskeoskuse katse. See tagab, et iga relvaomanik saab aru eestikeelsetest relva käsitsemisega seotud käsklustest, mis tagab nii tema enda kui teiste inimeste ohutuse
+
+=== 519:FIN:2018-01-10  46-44  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Põhikooli- ja gümnaasiumiseaduse muutmise ning sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/28/0/0  SDE:11/0/0/1  ISA:11/1/0/0  KESK:24/0/0/1  EKRE:0/6/0/1  VABA:0/8/0/0  IND:0/1/0/1
+    INTRO: Eelnõu muudab hariduslike erivajadustega õpilastele õppe korraldamisega seonduvat regulatsiooni. Eelnõu suurendab tugispetsialistide toetust, et tõsta lastele vajalike tugiteenuste kättesaadavust. Lisaks nähakse eelnõuga ette regulatsioon riiklike haridusstipendiumite ja –preemiate maksmiseks haridusasutustes töötavatele inimestele. Eelnõu järgi on põhihariduse korraldamine haridusliku erivajadustega õpilaste ehk tuge vajavate õpilaste osas, kohaliku omavalitsuse üksuse ülesanne. Kuigi ka senini on lähtutud kaasava hariduse põhimõttest, mille kohaselt peaksid tuge vajavad õpilased üldjuhul õppima elukohajärgses koolis ja ühtse põhikooli riikliku õppekava järgi, siis kehtiva õiguse järgi on riigil kohustus asutada ja pidada koole raskema haridusliku erivajadustega õpilastele. Riik jätkab erivajadusega lastele suunatud koolide pidamist leppides kohaliku omavalitsuse üksustega kokku nende pidamise võimalikus üleandmises. Eelnõu järgi on koolis tagatud vähemalt eripedagoogi, logopeedi, psühholoogi ja sotsiaalpedagoogi (tugispetsialistid) teenus. Kui tugispetsialisti pakutav üldine tugi ei anna õpilase arenguks soovitud tulemusi, siis on koolil võimalik õpilasele rakendada valdkonna eest vastutava ministri moodustatud koolivälise nõustamismeeskonna soovitusel ja vanema nõusolekul tõhustatud tuge või erituge. Eelnõu järgi toimub õpilasele tõhustatud toe või eritoe vajaduse hindamine koolivälise nõustamismeeskonna ja kooli koostöös. Koolil on õigus õppetöö läbiviimist vastavalt kohandada. Selleks nähakse nii munitsipaalkoolide kui ka eraüldhariduskoolide pidajatele lisaks haridustoetusele ette vahendid kooli tegevuskuludeks (näiteks kohandatud õppevahendid ja keskkond). Lisaks suurendatakse kohalike omavalitsuste võimekust eraldades toetust ka üldist tuge pakkuvate tugispetsialistide teenuse kättesaadavuseks. Eelnõu näeb ette haridusvaldkonna töötajate tunnustamiseks riiklike hariduspreemiaid. Valdkonna eest vastutav minister määrab riiklikke haridusstipendiume
+
+=== 613:FIN:2018-12-12  52-34  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Riikliku pensionikindlustuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/28/0/2  SDE:14/0/0/0  ISA:11/0/0/0  KESK:23/0/0/2  EKRE:0/0/0/5  VABA:1/5/0/0  IND:3/1/0/3
+    INTRO: Eelnõus käsitletakse pensioniea ja pensionivalemiga seotud muudatusi ning paindliku pensioni loomist, samuti II pensionisambaga liitumise taasavamist. Muudatuste eesmärk on muuta pensionid solidaarsemaks, rahvastikutrende arvestavaks ja piisavalt paindlikuks, et inimene saaks teha ise valiku, millal ta soovib pensionile jääda. Eelnõuga seotakse pensioniiga alates 2027. aastast eeldatava elueaga. Kehtiva korra kohaselt sõltub pensioniiga inimese sünniaastast ja on käesoleval ajal 63 aastat ja 6 kuud. Üleminekuaeg kestab 2026. aastani, mil pensioniiga on 65 aastat. Eelnõu seob pensioniea muutuse 65-aastaste inimeste keskmise eeldatava eluea muutusega. Kui eeldatav eluiga pikeneb, tõuseb ka pensioniiga ja vastupidi. Pensioniiga võib suureneda kuni 3 kuud kalendriaastas. Alates 2021. aastast muudetakse pensionile jäämine paindlikumaks. Eelnõu kohaselt on edaspidi võimalik minna pensionile kuni viis aastat enne pensioniiga või lükata pensioni saamist edasi nii kaua, kui soovi on. Muudatuste mõjul saavad inimesed vastavalt oma oskustele ja tervisele võimaluse töötada ja saada sel ajal ka paindlikku pensioni. Pensionide adekvaatsuse tagamiseks muudetakse pensionivalemit. See tähendab, et töötasu suurusest sõltuva kindlustusosa asemel koguvad inimesed aastatel 2021–2036 ühendosa, mis koosneb pooles ulatuses kindlustusosast, mis sõltub töötasust, ja pooles ulatuses staažiosast. Alates 2037. aastast sõltub I samba pensioni suurus üksnes töötatud aastatest. Seos töötasu suurusega säilib II samba kaudu, kuhu teevad makseid nii töötaja kui riik, mis on töötasult praegu vastavalt 2 protsenti ja 4 protsenti. II sambaga liitumise võimalus avatakse uuesti 1970–1982 aastal sündinud isikutele. Tuleviku pensionisüsteem koosneb töötamise pikkusest sõltuvast solidaarsest esimesest sambast, sotsiaalmaksust sõltuvast teisest sambast ja vabatahtlikust, inimese panusel põhinevast kolmandast sambast. Eelnõuga kavandatud muudatused puudutavad peamiselt neid isikuid, kes on sündinud 1962. aastal või hiljem ja jõuavad pensioniikka pärast 2026. aastat.
+
+=== 400:FIN:2018-06-13  52-39  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Euroopa Parlamendi valimise seaduse ja teiste seaduste muutmise seadus
+    BY: Isamaa ja Res Publica Liidu fraktsioon, Eesti Keskerakonna fraktsioon, Sotsiaaldemokraatliku Erakonna fraktsioon
+    VOTES: REF:0/23/0/0  SDE:15/0/0/0  ISA:9/0/0/0  KESK:27/0/0/0  EKRE:0/7/0/0  VABA:0/8/0/0  IND:1/1/0/0
+    INTRO: Eelnõu kohaselt ühtlustatakse valimisseadustes eelhääletamise periood, olenemata sellest, kas eelhääletamine toimub elektrooniliselt või valimisjaoskonnas. Eelhääletamine hakkab toimuma kuuendast kuni neljanda päevani enne valimispäeva. Põhiseadus sätestab ühetaoliste valimiste põhimõtte, mille kohaselt peavad valijad saama hääletada võimalikult sarnastes tingimustes. Mida pikem on hääletamisperiood, seda enam erinevad tingimused, milles valijad hääletavad. Eelhääletamise perioodi lühendamine aitab kaasa valijatele hääletamiseks sarnaste tingimuste loomisele.
+
+=== 634:REJ:2018-09-25  50-35  status: TAGASI_LYKATUD
+    TITLE: Kodakondsuse seaduse muutmise seadus
+    BY: Eesti Reformierakonna fraktsioon
+    VOTES: REF:0/27/0/2  SDE:9/1/0/3  ISA:8/0/0/3  KESK:25/0/0/0  EKRE:6/0/0/1  VABA:0/5/0/2  IND:2/2/0/1
+    INTRO: (none)
+
+=== 709:REJ:2018-12-13  40-38  status: TAGASI_LYKATUD
+    TITLE: Kodakondsuse seaduse muutmise seadus
+    BY: Eesti Reformierakonna fraktsioon
+    VOTES: REF:0/28/0/1  SDE:8/1/0/3  ISA:6/0/0/3  KESK:21/0/0/2  EKRE:4/0/0/1  VABA:0/6/0/0  IND:1/3/0/3
+    INTRO: Eelnõu näeb ette võimaldada mitmikkodakondsust Eesti kodanikele, kes on omandanud Eesti kodakondsuse sünniga. Eelnõuga nähakse ette ka Eesti kodakondsuse taastamise võimalus isikutele, kes omandasid Eesti kodakondsuse enne 1992. aasta 26. veebruari, kuid keda sunniti sellest loobuma või loeti Eesti kodakondsuse kaotanuks või sellest loobunuks. Eelnõuga täiendatakse kehtivat seadust kodakondsuse äravõtmise uute alustega. Uute kodakondsuse äravõtmise alustena tuuakse seadusesse karistusseadustikus sätestatud riigireetmise ja terrorikuriteo sooritamise eest süüdimõistva kohtuotsuse jõustumine.
+
+=== 682:FIN:2018-12-04  50-2  status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus "Ettepanek Vabariigi Valitsusele Eesti alus- ja koolihariduse ühtseks ja eestikeelseks muutmiseks"
+    BY: Eesti Reformierakonna fraktsioon
+    VOTES: REF:28/0/0/0  SDE:1/0/2/3  ISA:7/0/0/0  KESK:0/2/0/12  EKRE:5/0/0/0  VABA:4/0/0/0  IND:5/0/0/0
+    INTRO: (none)
+
+=== 683:REJ:2018-09-26  14-43  status: I_LUGEMINE_LOPETATUD
+    TITLE: Soolise võrdõiguslikkuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:1/1/0/27  SDE:0/14/0/0  ISA:2/5/0/5  KESK:0/21/0/4  EKRE:7/0/0/0  VABA:3/0/0/3  IND:1/2/0/2
+    INTRO: Soolise võrdõiguslikkuse seaduse (edaspidi SoVS) muutmisega luuakse senisest efektiivsemad ja mugavamad võimalused soolise palgalõhe analüüsiks, kehtestatakse riiklik ja haldusjärelevalve naiste ja meeste võrdväärse töö eest makstava palga võrdsuse põhimõtte üle avalikus sektoris (edaspidi ka võrdse palga põhimõtte järelevalve) ning täpsustatakse SoVS-i kehtivat regulatsiooni eesmärgiga toetada võrdse palga maksmise nõude rakendamist ja loodavat järelevalvet. Ettepaneku eesmärk on aidata kaasa soolise palgalõhe vähenemisele Eestis.
+
+=== 666:REJ:2018-10-25  32-16  status: TAGASI_LYKATUD
+    TITLE: Keeleseaduse muutmise seadus
+    BY: Jaanus Karilaid, Jaak Madison, Igor Gräzin, Madis Milling, Priit Sibul, Tarmo Kruusimäe, Henn Põlluaas, Märt Sults
+    VOTES: REF:0/1/0/23  SDE:9/0/0/3  ISA:2/6/0/1  KESK:20/0/0/3  EKRE:0/4/0/3  VABA:0/3/0/2  IND:1/2/0/3
+    INTRO: Eelnõu näeb ette tõsta vastava sunniraha ülemmäära 640 eurolt 6400 euroni, et Keeleinspektsioonil oleks võimalus paremini ja tulemuslikumalt teostada talle ülesandeks pandud tegevusi. Eelnõuga soovitakse parandada keeleseaduse täitmist, motiveerida asutuste juhte ja ettevõtjaid positiivselt, panustamaks enam töötajate eesti keele õppesse.
+
+=== 755:REJ:2019-01-22  28-25  status: TAGASI_LYKATUD
+    TITLE: Loomakaitseseaduse ja looduskaitseseaduse muutmise seadus
+    BY: Hannes Hanso, Toomas Jürgenstein, Heljo Pikhof, Marianne Mikko, Barbi Pilvre, Heidy Purga, Hardi Volmer, Keit Pentus-Rosimannus, Inara Luigas, Oudekki
+    VOTES: REF:3/10/1/11  SDE:0/8/0/2  ISA:6/1/0/4  KESK:11/4/0/9  EKRE:4/0/0/0  VABA:2/0/0/2  IND:2/2/0/2
+    INTRO: Eelnõu näeb ette keelata loomade pidamine üksnes või peamiselt karusnaha tootmise eesmärgil, samuti nende aretamine ja paljundamine üksnes või peamiselt karusnaha tootmise eesmärgil. Nimetatud keelu kohaldamine loomapidajate suhtes nähakse ette alates 2024. aasta 1.juunist. Seletuskirjas märgitakse, et karusloomafarmide keelustamist on arutatud Eestis alates 2009. aastast, mil selle teema tõstatasid looma- ja looduskaitsekaitseorganisatsioonid, Erakond Eestimaa Rohelised ning Sotsiaaldemokraatlik Erakond. Uuesti tõusis inimeste teadvusesse karusloomafarmide keelustamine 2013. aastal, kui Eesti Rahvusringhäälingut telesaates Pealtnägija avaldati loomapidamisreeglite rikkumist kajastavaid kaadreid Balti Karusnahk AS Karjaküla rebase- ja naaritsafarmist . Samal ajal tõstatas ka Keskkonnaministeerium karusloomafarmide keelustamise küsimuse, kuna karusloomafarmides ei olnud täidetud keskkonnanõudeid juba aastaid. Eestis kasvatatakse karusloomadena tšintšiljasid, küülikuid, naaritsaid ja rebaseid. Kokku peetakse Eestis umbes 200 000 karuslooma.
+
+=== 392:REJ:2017-05-10  49-24  status: TAGASI_LYKATUD
+    TITLE: Loomakaitseseaduse ja looduskaitseseaduse muutmise seadus
+    BY: Heidy Purga, Inara Luigas, Marianne Mikko, Heimar Lenk, Barbi Pilvre, Lauri Luik, Oudekki Loone, Liina Kersna, Hannes Hanso, Rainer Vakra, Hardi Volme
+    VOTES: REF:8/9/1/8  SDE:3/10/0/2  ISA:9/0/0/3  KESK:17/5/0/3  EKRE:7/0/0/0  VABA:5/0/0/2
+    INTRO: Eelnõu näeb ette keelata loomade pidamine üksnes või peamiselt karusnaha tootmise eesmärgil, samuti nende aretamine ja paljundamine üksnes või peamiselt karusnaha tootmise eesmärgil. Nimetatud keeldu soovitakse kohaldada loomapidajate suhtes alates 1. jaanuarist 2028.
+
+=== 4:REJ:2015-06-10  53-32  status: TAGASI_LYKATUD
+    TITLE: Pühade ja tähtpäevade seaduse § 2 täiendamise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    VOTES: REF:28/0/1/0  SDE:14/0/0/1  ISA:11/1/0/0  KESK:0/24/0/1  EKRE:0/7/0/0  VABA:0/0/4/2
+    INTRO: Eelnõuga soovitakse lisada riigipühade hulka teine ülestõusmispüha. Eelnõu jõustumisel suureneks riigipühade arv Eestis kaheteistkümneni.
+
+=== 618:REJ:2018-09-11  37-12  status: TAGASI_LYKATUD
+    TITLE: Pühade ja tähtpäevade seaduse muutmise seadus
+    BY: Martin Helme, Uno Kaskpeit, Laine Randjärv, Liina Kersna, Maire Aunaste, Krista Aru, Henn Põlluaas, Helmen Kütt, Artur Talvik, Enn Meri, Monika Haukan
+    VOTES: REF:3/2/0/22  SDE:5/2/0/4  ISA:9/0/0/3  KESK:20/0/1/4  EKRE:0/2/0/5  VABA:0/6/0/1  IND:0/0/0/6
+    INTRO: Eelnõu eesmärgiks on riiklik tähtpäev 14. märts – emakeelepäev, nimetada ümber riigipühaks.
+
+=== 1:REJ:2015-05-12  41-31  status: TAGASI_LYKATUD
+    TITLE: Põhikooli- ja gümnaasiumiseaduse ja kutseõppeasutuse seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    VOTES: REF:24/0/0/2  SDE:8/0/0/5  ISA:9/0/0/2  KESK:0/23/0/1  EKRE:0/3/0/2  VABA:0/5/0/2
+    INTRO: Eelnõu näeb ette tõsta koolilõuna toetus 78 sendilt ühele eurole.
+
+=== 140:FIN:2015-12-17  55-38  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Põhikooli- ja gümnaasiumiseaduse ning erakooliseaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:29/0/0/1  SDE:15/0/0/0  ISA:11/1/0/1  KESK:0/25/0/0  EKRE:0/5/0/0  VABA:0/7/0/0
+    INTRO: Eelnõu muudab kohalikele omavalitsustele ja eraüldhariduskoolidele eraldatava hariduskulude toetuse struktuuri. Riikliku haridustoetuse prioriteediks seatakse õpetajate töötasu kasv. Hariduskulude toetuse investeeringuteks ettenähtud vahendid, mis on ligi 2,6 miljonit eurot, suunatakse õpetajate palgakasvu. Riigieelarvest eraldatud õpetajate tööjõukulude toetust on sellest tulenevalt võimalik tõsta 1,4 protsenti. Koolipidaja saab tööjõukulu toetust ka edaspidi kasutada üksnes õpetajate töö tasustamiseks. Eelnõu motiveerib kohalike omavalitsuste volikogu korraldama koolivõrku ümber vastavalt demograafilistele muutustele. See võimaldab maksimaalselt kasutada tõukefondide vahendeid, mis on suunatud koolide rekonstrueerimisele, õpetajate ja koolijuhtide täiendõppeks ning digitaalse õppevara senisest suuremas mahus kasutamiseks. Selgitustes märgitakse et vajalike investeeringute tegemiseks koolivõrgu arendamise nimel on aastatel 2015–2020 kavandatud kasutada EL struktuuritoetuse vahendeid ligikaudu 241 miljonit euro ulatuses. See suunatakse koolivõrgu korrastamise suuremahulisematele investeeringutele.
+
+=== 207:REJ:2016-05-19  38-38  status: I_LUGEMINE_LOPETATUD
+    TITLE: Põhikooli- ja gümnaasiumiseaduse ja kutseõppeasutuse seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    VOTES: REF:24/0/0/2  SDE:10/0/0/2  ISA:4/4/0/4  KESK:0/24/0/2  EKRE:0/4/0/3  VABA:0/6/0/0
+    INTRO: Eelnõu näeb ette koolilõuna toetuse määra ühe õpilase kohta. Koolilõuna toetuse alammäär ühe õpilase kohta on 1 euro õppepäevas. Koolilõuna toetuse jaotamise korra kehtestab Vabariigi Valitsus.
+
+=== 224:REJ:2016-09-20  44-33  status: TAGASI_LYKATUD
+    TITLE: Koolieelse lasteasutuse seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    VOTES: REF:25/0/0/2  SDE:8/0/0/7  ISA:11/0/0/3  KESK:0/22/0/2  EKRE:0/3/0/4  VABA:0/8/0/0
+    INTRO: Eelnõuga nähakse riigieelarves ette toetus toidukulude katmiseks koolieelses munitsipaal- ja eralasteasutuses alusharidust omandavatele 5-7 aastastele lastele ja kehtestatakse toetuse summaks 1,5 eurot lapse kohta.
+
+=== 478:REJ:2017-09-26  69-5  status: TAGASI_LYKATUD
+    TITLE: Koolieelse lasteasutuse seaduse § 27 muutmise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    VOTES: REF:14/0/0/14  SDE:11/0/0/3  ISA:12/0/0/0  KESK:25/0/0/1  EKRE:0/5/0/0  VABA:7/0/0/1  IND:0/0/0/2
+    INTRO: Eelnõu näeb ette alandada lasteaia kohamaksu, millega soovitakse ühtlustada ja parendada olukorda Eesti erinevate piirkondade vahel. Seletuskirjas märgitakse, et seoses mitmekordsete vahedega lasteaia kohamaksudes ja alampalga määra tõusuga on vajalik piirata kohatasude ülempiiri.
+
+=== 731:REJ:2018-12-13  3-50  status: I_LUGEMINE_LOPETATUD
+    TITLE: Koolieelse lasteasutuse seaduse muutmise seadus
+    BY: Eesti Vabaerakonna fraktsioon
+    VOTES: REF:0/15/0/14  SDE:0/9/0/3  ISA:3/0/2/4  KESK:0/15/0/8  EKRE:0/2/0/3  VABA:0/6/0/0  IND:0/3/0/4
+    INTRO: Eelnõu näeb ette tagada kodulähedane tasuta lasteaiakoht kõigile lastele üle Eesti.
+
+=== 89:REJ:2016-01-12  49-38  status: TAGASI_LYKATUD
+    TITLE: Riiklike peretoetuste seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    VOTES: REF:26/1/0/1  SDE:12/0/0/3  ISA:11/0/0/3  KESK:0/25/0/0  EKRE:0/5/0/1  VABA:0/7/0/0
+    INTRO: Eelnõu eesmärgiks on taastada riiklik koolitoetus, mis tagab osaliselt kooliaasta algusega seonduvad kulud koolitarvetele sh sporditarvetele, kooliriietele või jalanõudele. Tegemist on üks kord aastas makstava lisatoetusega ja selle suurus oleks 100 eurot lapse kohta.
+
+=== 18:REJ:2015-09-23  53-33  status: TAGASI_LYKATUD
+    TITLE: Eesti Vabariigi põhiseaduse muutmise seadus Vabariigi Presidendi valimiskorra muutmiseks
+    BY: Enn Eesmaa, Mihhail Korb, Märt Sults, Andrei Novikov, Erki Savisaar, Mihhail Stalnuhhin, Vladimir Velman, Priit Toobal, Siret Kotka, Martin Repinski, 
+    VOTES: REF:28/0/0/1  SDE:11/0/0/0  ISA:11/1/0/2  KESK:0/22/0/2  EKRE:0/7/0/0  VABA:3/3/2/0
+    INTRO: Eelnõu näeb ette presidendi otsevalimised.
+
+=== 294:REJ:2016-11-22  26-32  status: I_LUGEMINE_LOPETATUD
+    TITLE: Vabariigi Presidendi valimise seaduse muutmise seadus
+    BY: Eesti Vabaerakonna fraktsioon
+    VOTES: REF:20/0/1/6  SDE:0/11/0/3  ISA:0/11/0/3  KESK:0/2/1/23  EKRE:6/0/0/0  VABA:0/8/0/0
+    INTRO: Eelnõu näeb ette Vabariigi Presidendi valimise seaduse muutmise, et tagada Vabariigi Presidendi valimine valimiskogus.
+
+=== 228:REJ:2016-09-28  55-24  status: TAGASI_LYKATUD
+    TITLE: Eesti Vabariigi põhiseaduse muutmise seadus rahvaalgatuse võimaldamiseks
+    BY: Peeter Ernits, Siret Kotka, Enn Eesmaa, Rein Ratas, Marika Tuus-Laul, Vladimir Velman, Toomas Vitsut, Mailis Reps, Jaanus Karilaid, Mihhail Stalnuhhin
+    VOTES: REF:27/0/0/0  SDE:13/0/0/0  ISA:8/0/0/3  KESK:0/21/0/4  EKRE:6/0/0/1  VABA:1/3/0/3
+    INTRO: Eelnõu näeb ette luua kodanikele võimalus algatada seaduse eelnõu sõltumata Riigikogus esindatud erakondade algatustest. Seaduse algatamise õigus on rahvaalgatuse korras vähemalt 25 000 hääleõiguslikul Eesti kodanikul ja Euroopa Liidu kodanikul ja isikul, kes ei ole Eesti ega muu Euroopa Liidu liikmesriigi kodanik, kuid kes elab Eestis pikaajalise elaniku elamisloa ja alalise elamisõiguse alusel ja on vähemalt 16-aastane.
+
+=== 419:FIN:2017-06-14  52-34  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Liiklusseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:0/22/0/3  SDE:14/0/0/1  ISA:14/0/0/0  KESK:23/0/0/3  EKRE:0/6/0/0  VABA:0/6/0/1  IND:1/0/0/0
+    INTRO: Eelnõuga kehtestatakse veoauto teekasutustasu. Veoauto teekasutustasu raamistik on kehtestatud ELi vastava direktiiviga raskete kaubaveokite maksustamise kohta teatava infrastruktuuri kasutamise eest, mis võetakse vajalikus osas käesoleva seadusega üle. Teekasutustasu tasumäär sõltub veoauto ja selle haagise täismassist, EURO-heitgaasiklassist ja telgede arvust. Päevane teekasutustasu määr jääb vahemikku 9–12 eurot ning aastane teekasutustasu määr vahemikku 500–1300 eurot. Lisaks on võimalik teekasutustasu tasuda nädala, kuu või kvartali eest. Teekasutustasudest laekuvate tulude sihtotstarbeks on määratud transporditaristu hoid. Ajapõhine teekasutustasu tähendab, et kindlaks määratud summa tasumine annab isikule õiguse kasutada sõidukiga kindla ajavahemiku jooksul kindlaks määratud taristut. Veoautode teekasutustasu kehtestatakse avalikult kasutatavate teede kasutamise eest üle 3500 kilogrammise täismassiga veoauto ja selle haagisega. Teekasutustasust on vabastatud Kaitseväe, Kaitseliidu, välisriigi relvajõudude, Politsei- ja Piirivalveameti ja päästeasutuse sõidukid ning vanasõidukid liiklusseaduse § 83 tähenduses. Seletuskirjas märgitakse, et Eesti ja Soome on ainukesed Euroopa Liidu liikmesriigid, kes ei ole kehtestanud veoautodele teekasutustasu. Euroopa Liidus on kasutusel ajapõhised ja läbisõidupõhised teekasutustasud. Eestis kehtestatakse tulenevalt Riigikantselei poolt 2015. aastal tellitud uuringus „Transpordimaksude rakendamise võimalused Eestis“ analüüsitud alternatiividest veoauto ajapõhine teekasutustasu, kuna selle eeliseks on madalam investeeringu ja hoolduskulu ning sarnane süsteem Lätis ja Leedus rakendatavaga. Teekasutustasu administreerimisega hakkavad tegelema Maanteeamet ja Maksu- ja Tolliamet. Maanteeameti ülesandeks on tagada teekasutustasu tasumise võimalus ööpäev läbi ning seadusega antakse Maanteeametile õigus sõlmida teekasutustasu tasumise võimaluste loomiseks ja tasumise võimaluste korraldamiseks haldusleping eraõigusliku juriidilise isikuga. Kasutusele võetakse ka teekasutustasu tasumise võimalused internetis. Riikliku järelevalvet veoauto teekasutustasu tasumise üle hakkavad teostama Politsei- ja Piirivalveamet ja Maksu- ja Tolliamet oma muude ülesannete täitmise raames. Samuti antakse riikliku järelevalve teostamise õigus Maanteeametile. Juhtivkomisjoniks määrati majanduskomisjon.
+
+=== 53:REJ:2015-09-23  49-17  status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus immigratsiooni kohta
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    VOTES: REF:26/0/0/3  SDE:11/0/0/1  ISA:12/1/0/1  KESK:0/2/0/22  EKRE:0/7/0/0  VABA:0/7/0/1
+    INTRO: Eelnõu näeb ette, et valitsus esitaks kõik põgenike teemat puudutavad küsimused Riigikogule arutamiseks ning otsustamiseks.
+
+=== 229:REJ:2016-09-22  47-30  status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus "Rahvahääletuse korraldamine Eesti rahvusvahelise kaitse saajate piirarvu kehtestamiseks"
+    BY: Heimar Lenk, Mihhail Korb, Peeter Ernits, Siret Kotka, Enn Eesmaa, Rein Ratas, Vladimir Velman, Marika Tuus-Laul, Toomas Vitsut, Mailis Reps, Jaanus K
+    VOTES: REF:26/0/0/3  SDE:10/0/0/1  ISA:11/0/0/3  KESK:0/22/0/4  EKRE:0/7/0/0  VABA:0/1/2/5
+    INTRO: Eelnõu näeb ette rahvahääletuse korraldamist välismaalasele rahvusvahelise kaitse andmise aluspõhimõtete osas. Eelnõuga soovitakse saada rahvalt nõusolekut poliitika osas, mis näeb ette, et Eesti Vabariik määraks igal aastal piirmäära inimeste suhtes, kellele Eesti pakub rahvusvahelist kaitset.
+
+=== 261:REJ:2016-09-27  51-14  status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus "Rahvahääletuse korraldamine Euroopa Liidu immigrantide ümberjaotamise kava osas“
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    VOTES: REF:26/0/0/1  SDE:14/0/0/1  ISA:11/0/0/3  KESK:0/8/0/16  EKRE:0/6/0/0  VABA:0/0/4/4
+    INTRO: (none)
+
+=== 251:FIN:2016-12-14  87-7  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Välismaalaste seaduse ja teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:27/0/0/0  SDE:15/0/0/0  ISA:13/0/0/0  KESK:26/0/0/1  EKRE:0/7/0/0  VABA:6/0/0/0
+    INTRO: Eelnõu soodustab ja lihtsustab nende välismaalaste Eestis ajutist viibimist ja elamist, kes panustavad Eesti majanduskeskkonna arengusse.
+
+=== 590:FIN:2018-05-02  65-13  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Välismaalaste seaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:15/0/8/3  SDE:14/0/0/0  ISA:12/0/0/0  KESK:23/0/0/3  EKRE:0/6/0/0  VABA:0/7/0/0  IND:1/0/0/1
+    INTRO: Eelnõu võtab välismaalaste seadusesse üle Euroopa Liidu õpi- ja teadusrände direktiivi, mis lihtsustab kolmandatest riikidest pärit teadlaste ja üliõpilaste liikumist Euroopa Liidu piires. Direktiivi ülevõtmise tähtaeg on 23. mai 2018.
+
+=== 146:FIN:2016-04-13  50-42  status: TAGASI_LYKATUD
+    TITLE: Karistusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus, millega suurendatakse trahviühikut
+    BY: Vabariigi Valitsus
+    VOTES: REF:23/3/0/1  SDE:14/0/0/0  ISA:13/0/0/0  KESK:0/24/0/0  EKRE:0/7/0/0  VABA:0/8/0/0
+    INTRO: Eelnõu kohaselt tõstetakse karistusseadustikus väärteotrahvide määramise aluseks oleva trahviühiku suurust 4 eurolt 8 eurole. Trahviühiku suurus on sisuliselt püsinud muutumatuna alates 1. oktoobrist 2001. Euro kasutamisele võtmisel 2011. aastal ümardati väärteotrahvi ühik 3,8 eurolt 4 eurole. Praegused väärteotrahvid avaldavad süüdlastele üha vähem mõju. Seoses trahviühiku tõusuga kasvab ka hoiatustrahvi määr kiiruse ületamise eest. Senise kolme euro asemel võetakse arvestamise aluseks viis eurot. Lisaks on ette nähtud muudatused, millega trahviühiku suuruse tõstmist mõnevõrra leevendatakse. Esiteks arvestatakse alaealistele rahatrahvi kohaldamisel poolega täiskasvanutele vastavate seaduste vastutuse peatükkides sätestatud suurimast lubatud karistusest. Teiseks pikendatakse rahatrahvi vabatahtliku tasumise aega senise 15 päeva asemel 45 päevani. Kolmandaks langetatakse eelnõuga väikseima võimaliku rahatrahvi suurust 12 eurolt 8 eurole.
+
+=== 200:FIN:2016-06-07  56-38  status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Haldusreformi seadus
+    BY: Vabariigi Valitsus
+    VOTES: REF:29/0/0/0  SDE:13/0/0/2  ISA:14/0/0/0  KESK:0/24/0/0  EKRE:0/7/0/0  VABA:0/7/0/0
+    INTRO: Eelnõuga sätestatakse kohaliku omavalitsusüksuse haldusterritoriaalse korralduse muutmise alused ja kord, kohalike omavalitsuste miinimumsuurus, sealhulgas erandid ning ühinemisega kaasnevad õigused ja kohustused. Haldusreformi eesmärk on omavalitsuste moodustumine, kes suudavad pakkuda inimestele paremaid avalikke teenuseid, tagada piirkondade konkurentsivõime kasvu ning täita iseseisvalt neile seadusega pandud ülesandeid.
+

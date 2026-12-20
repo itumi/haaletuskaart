@@ -1,0 +1,435 @@
+### 1. Riigikogu otsus "Riigimetsa Majandamise Keskuse nõukogu liikmete nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Keskkonnakomisjon
+    13 45:FIN:2015-06-09  47-34  REF:22/0/0/4  SDE:13/0/0/2  ISA:12/0/0/1  KESK:0/22/0/3  EKRE:0/6/0/0  VABA:0/6/0/2
+    INTRO: (none)
+
+429, interval now 1.07s
+### 2. Riigikogu otsus "Eesti Arengufondi nõukogu liikmete nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Majanduskomisjon
+    13 46:FIN:2015-06-09  51-27  REF:23/0/0/4  SDE:14/0/0/1  ISA:12/0/0/1  KESK:0/18/0/7  EKRE:1/4/0/1  VABA:1/5/2/0
+    INTRO: Eelnõu näeb ette nimetada nõukogu liikmeteks Riigikogu liikmed Maris Lauri ja Jevgeni Ossinovski ning avalikkuse ja üldsuse esindajad Sven Papp ja Mart Einasto. Seadusest tulenevalt nimetab Riigikogu majanduskomisjoni ettepanekul viis nõukogu liiget tähtajaga kuni neli aastat. Kaks liiget on Riigikogu liikmed ning kolm ettevõtluse ja üldsuse esindajad. Ettevõtluse esindajana jätkab Arengufondi nõukogu esimees Ville Jehe, kelle volitused kehtivad 2017. aasta 13. maini. Arengufondi nõukogu on kokku üheksaliikmeline. Kaks nõukogu liiget nimetab ka rektorite nõukogu avalik-õiguslike ülikoolide nõukogude liikmete hulgast, kelleks on hetkel Andres Keevallik ja Volli Kalm. Juhtivkomisjoniks määrati majanduskomisjon.
+
+### 3. Riigikogu otsus „Euroopa Komisjoni ja Kreeka Vabariigi vahel sõlmitava vastastikuse mõistmise memorandumi kavandi heakskiitmine“
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    13 69:FIN:2015-08-18  50-37  REF:24/1/0/2  SDE:15/0/0/0  ISA:11/0/0/3  KESK:0/22/0/1  EKRE:0/7/0/0  VABA:0/7/0/0
+    INTRO: Kreeka esitas Euroopa stabiilsusmehhanismile (ESM) avalduse finantsabi saamiseks 08.07.2015. Eurorühm avaldas avaldusele poliitilist toetust 16.07.2015. a. ning ESM juhatajate nõukogu langetas põhimõttelise finantsabiotsuse 17.07.2015. Selle otsusega algasid Euroopa Komisjoni, Euroopa Keskpanga (EKP) ja Rahvusvahelise Valuutafondi (IMF), nn institutsioonid, läbirääkimised Kreekaga abiprogrammi täpsemaks kokkuleppimiseks.
+
+### 4. Riigikogu otsus immigratsiooni kohta
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    13 53:REJ:2015-09-23  49-17  REF:26/0/0/3  SDE:11/0/0/1  ISA:12/1/0/1  KESK:0/2/0/22  EKRE:0/7/0/0  VABA:0/7/0/1
+    INTRO: Eelnõu näeb ette, et valitsus esitaks kõik põgenike teemat puudutavad küsimused Riigikogule arutamiseks ning otsustamiseks.
+
+### 5. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    13 158:FIN:2016-01-21  24-34  REF:0/19/0/2  SDE:0/12/0/0  ISA:0/2/0/4  KESK:18/0/0/0  EKRE:5/0/0/0  VABA:1/1/3/0
+    INTRO: Vabariigi Valitsusele tehakse ettepanek töötada välja meetmed ja programmid, mis suurendaksid Eesti iseseisvat kaitsevõimet ning vähendaksid meie sõltuvust liitlasvägede siirdevõimest ja -mahust.
+
+### 6. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    13 147:FIN:2016-03-09  33-20  REF:1/10/1/15  SDE:0/8/0/4  ISA:0/1/0/8  KESK:24/0/0/0  EKRE:1/1/0/4  VABA:7/0/0/0
+    INTRO: Eelnõu näeb ette seaduse muutmise, et siduda riikliku vanemahüvitise saamine lapse arstlikus kontrollis käimise kohustusega.
+
+### 7. Riigikogu otsus "Põlevkivi kasutamise riikliku arengukava 2016–2030 kinnitamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    13 166:FIN:2016-03-16  55-11  REF:20/0/0/7  SDE:9/0/0/4  ISA:9/0/0/4  KESK:17/0/0/6  EKRE:0/5/0/0  VABA:0/6/1/1
+    INTRO: Põlevkivi arengukava koostamise vajadus tuleneb maapõueseadusest ja säästva arengu seadusest. „Põlevkivi kasutamise riiklikus arengukavas 2008–2015“ on kavandatud arengukava elluviimise järgmine etapp aastateks 2016–2030. Põlevkivivaldkonna eesmärk on riigi huvi elluviimine, mis seisneb põlevkivi kui rahvusliku rikkuse efektiivses ja säästlikus kasutamises ning põlevkivisektori jätkusuutliku arengu tagamises.
+
+### 8. Riigikogu otsus "Põhjendatud arvamus Euroopa Parlamendi ja Euroopa Komisjoni presidendile ning Euroopa Liidu Nõukogu eesistujale Euroopa Parlamendi ja nõukogu direktiivi ettepaneku, millega muudetakse Euroopa Parlamendi ja nõukogu 16. detsembri 1996. aasta direktiivi 96/71/EÜ töötajate lähetamise kohta seoses teenuste osutamisega, mittevastavuse kohta subsidiaarsuse põhimõttele"
+    status: AVALDATUD_RIIGITEATAJAS | by: Euroopa Liidu asjade komisjon
+    13 225:FIN:2016-05-10  55-28  REF:28/0/0/1  SDE:2/10/0/2  ISA:13/0/0/0  KESK:3/16/1/4  EKRE:5/0/0/2  VABA:4/2/1/0
+    INTRO: (none)
+
+### 9. Riigikogu otsus „Riigikogu VEB Fondi uurimiskomisjoni materjalide avalikustamisest“
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    13 234:REJ:2016-09-21  46-23  REF:27/0/0/2  SDE:13/0/0/2  ISA:6/1/1/5  KESK:0/10/0/16  EKRE:0/6/0/0  VABA:0/6/1/1
+    INTRO: Eelnõu näeb ette Riigikogu VEB Fondi uurimiskomisjoni materjalide avalikustamise.
+
+### 10. Riigikogu otsus "Rahvahääletuse korraldamine Eesti rahvusvahelise kaitse saajate piirarvu kehtestamiseks"
+    status: TAGASI_LYKATUD | by: Heimar Lenk, Mihhail Korb, Peeter Ernits, Siret Kotka, Enn Eesmaa, Rein Ratas, Vladimir Velman, Marika Tuus-Laul, Toomas Vitsut, Mailis Reps, Jaanus Karilaid, M
+    13 229:REJ:2016-09-22  47-30  REF:26/0/0/3  SDE:10/0/0/1  ISA:11/0/0/3  KESK:0/22/0/4  EKRE:0/7/0/0  VABA:0/1/2/5
+    INTRO: Eelnõu näeb ette rahvahääletuse korraldamist välismaalasele rahvusvahelise kaitse andmise aluspõhimõtete osas. Eelnõuga soovitakse saada rahvalt nõusolekut poliitika osas, mis näeb ette, et Eesti Vabariik määraks igal aastal piirmäära inimeste suhtes, kellele Eesti pakub rahvusvahelist kaitset.
+
+### 11. Riigikogu otsus "Rahvahääletuse korraldamine Euroopa Liidu immigrantide ümberjaotamise kava osas“
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    13 261:REJ:2016-09-27  51-14  REF:26/0/0/1  SDE:14/0/0/1  ISA:11/0/0/3  KESK:0/8/0/16  EKRE:0/6/0/0  VABA:0/0/4/4
+    INTRO: (none)
+
+### 12. Riigikogu otsus "Umbusalduse avaldamine peaminister Taavi Rõivasele"
+    status: AVALDATUD_RIIGITEATAJAS | by: Marika Tuus-Laul, Vladimir Velman, Toomas Vitsut, Mailis Reps, Jaak Madison, Ain Lutsepp, Raivo Põldaru, Jaanus Karilaid, Andres Ammas, Monika Haukanõmm, Arno S
+    13 326:FIN:2016-11-09  63-28  REF:0/28/0/0  SDE:12/0/0/2  ISA:12/0/0/0  KESK:26/0/0/0  EKRE:7/0/0/0  VABA:6/0/0/0
+    13 326:FIN:2016-11-09  63-28  REF:0/28/0/0  SDE:12/0/0/2  ISA:12/0/0/0  KESK:26/0/0/0  EKRE:7/0/0/0  VABA:6/0/0/0
+    INTRO: (none)
+
+### 13. Riigikogu otsus "Riigikogu probleemkomisjoni moodustamine rahvastikukriisi lahendamiseks"
+    status: AVALDATUD_RIIGITEATAJAS | by: Eesti Keskerakonna fraktsioon, Sotsiaaldemokraatliku Erakonna fraktsioon, Isamaa ja Res Publica Liidu fraktsioon
+    13 367:FIN:2017-02-14  62-13  REF:7/8/5/7  SDE:14/0/0/0  ISA:13/0/0/0  KESK:23/0/0/2  EKRE:5/0/0/1  VABA:0/5/1/1
+    INTRO: Eelnõuga moodustatakse Riigikogu probleemkomisjon rahvastikukriisi lahendamiseks. Probleemkomisjoni ülesandeks on uurida nii Eesti riiklikke poliitikaid kui ka välisriikide omi ning teha selle põhjal ettepanekuid olukorra parandamiseks.
+
+### 14. Riigikogu otsus "Riigikogu probleemkomisjoni moodustamine riigireformi arengusuundade väljatöötamiseks"
+    status: AVALDATUD_RIIGITEATAJAS | by: Sotsiaaldemokraatliku Erakonna fraktsioon, Eesti Keskerakonna fraktsioon, Isamaa ja Res Publica Liidu fraktsioon
+    13 368:FIN:2017-02-14  62-12  REF:10/5/3/9  SDE:13/0/0/1  ISA:12/0/0/1  KESK:23/0/0/3  EKRE:4/0/0/3  VABA:0/7/0/1
+    INTRO: Eelnõuga moodustatakse Riigikogu probleemkomisjon riigireformi arengusuundade läbitöötamiseks. Riigireformi all peetakse silmas avaliku võimu ümberkorraldamist, mis on oluline protsess selle jätkusuutlikkuse tagamiseks. Avaliku võimu all peetakse silmas nii keskvõimu kui ka kohalikke omavalitsusi.
+
+### 15. Riigikogu otsus "Hasartmängumaksu Nõukogu liikmete nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Rahanduskomisjon
+    13 366:FIN:2017-02-16  49-26  REF:0/20/2/5  SDE:12/0/0/1  ISA:10/0/0/1  KESK:23/0/0/1  EKRE:4/0/0/3  VABA:0/6/0/1
+    INTRO: Eelnõu näeb ette arvata nõukogu koosseisust välja Mailis Reps ja Meelis Mälberg ning nimetada nende asemele Märt Sults ja Mart Helme.
+
+### 16. Riigikogu otsus "Eesti Rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjatest Eesti Rahvusringhäälingu nõukogu liikmete nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Kultuurikomisjon
+    13 437:FIN:2017-05-03  57-11  REF:14/0/0/5  SDE:11/0/1/3  ISA:11/0/2/0  KESK:21/0/0/3  EKRE:0/7/0/0  VABA:0/4/2/0
+    INTRO: (none)
+
+### 17. Riigikogu otsus "Tagatisfondi nõukogu liikme tagasikutsumine ja uue liikme nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Rahanduskomisjon
+    13 565:FIN:2018-01-16  54-22  REF:0/16/0/10  SDE:14/0/0/0  ISA:12/0/0/0  KESK:23/0/0/2  EKRE:5/0/0/1  VABA:0/6/0/1  IND:0/0/0/2
+    INTRO: Eelnõu näeb ette kutsuda tagasi nõukogu liige Aivar Sõerd ja nimetada nõukogu liikmeks Dmitri Dmitrijev.
+
+### 18. Riigikogu otsus „Eesti Vabadussõjalaste Liidu ja sellega seotud isikute ning organisatsioonide rehabiliteerimisest“
+    status: TAGASI_LYKATUD | by: Tarmo Kruusimäe, Mart Helme, Henn Põlluaas, Märt Sults, Arno Sild, Raivo Põldaru, Jaanus Karilaid, Jaak Madison, Igor Gräzin, Martin Helme, Uno Kaskpeit, Madis 
+    13 552:REJ:2018-02-13  31-22  REF:0/7/0/20  SDE:11/1/0/2  ISA:9/1/0/2  KESK:11/6/1/6  EKRE:0/7/0/0  VABA:0/0/0/7  IND:0/0/0/2
+    INTRO: Otsuse eelnõu näeb ette rehabiliteerida kõik isikud ja ühendused, kes olid süüdi mõistetud või represseeritud seoses osalusega Eesti Vabadussõjalaste Liidu ja sellega seotud ühenduste tegevuses, samuti selle tegevusele kaasaaitamises ja toetamises.
+
+### 19. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele seoses tulumaksu osalise suunamisega vabaühendustele maksumaksja poolt"
+    status: TAGASI_LYKATUD | by: Eesti Vabaerakonna fraktsioon
+    13 589:FIN:2018-04-03  10-14  REF:0/7/1/1  SDE:0/1/0/3  ISA:1/1/1/0  KESK:0/5/0/2  VABA:8/0/0/0  IND:1/0/0/0
+    INTRO: Eelnõuga tehakse Vabariigi Valitsusele ettepanek viia sisse nn ühe protsendi seadus, millega kõik tulumaksu maksnud Eesti inimesed saaksid suunata ühe protsendi oma maksustatavast tulust heategevuseks või vabaühenduste tegevuse toetuseks. Seletuskirjas põhjendatakse, et selline maks või meetod on kasutusel mitmes Euroopa riigis. Ettepaneku eesmärk on läbi sellise süsteemi teha vabaühendusi vabamaks ja anda kodanikele suurepärane võimalus osaleda riigieelarve tegemisel.
+
+### 20. Riigikogu avaldus "ÜRO globaalse ränderaamistiku kohta"
+    status: AVALDATUD_RIIGITEATAJAS | by: Jevgeni Ossinovski, Eiki Nestor, Kalvi Kõva, Marianne Mikko, Jaanus Marrandi, Inara Luigas, Heljo Pikhof, Kersti Sarapuu, Tiit Terik, Mihhail Korb, Heimar Lenk,
+    13 758:FIN:2018-11-26  41-27  REF:0/0/0/29  SDE:14/0/0/0  ISA:0/11/0/0  KESK:25/0/0/0  EKRE:0/7/0/0  VABA:0/5/0/0  IND:2/4/0/1
+    INTRO: Avalduses on kirjas, et ÜRO Globaalne Ränderaamistik on õiguslikult mittesiduv koostööraamistik, seda on rõhutanud ka Eesti Vabariigi õiguskantsler. See on ÜRO liikmesriikide poolt ühiselt läbi räägitud deklaratsioon, mis annab meile võimaluse parandada rahvusvahelist rändealast koostööd, sealhulgas ennetada ebaseaduslikku rännet ja võidelda inimkaubanduse ja -smugeldamisega ning kaitsta Eesti inimeste õigusi välisriikides. Globaalne Ränderaamistik rõhutab fundamentaalset põhimõtet, et igal riigil on suveräänne õigus kujundada oma rändepoliitikat ise kooskõlas rahvusvahelise õigusega. Avalduses tuuakse välja Globaalse Ränderaamistiku põhimõtted, mida Riigikogu toetab. Riigikogu väljendab veendumust, et Raamistiku eesmärgid aitavad kaasa ebaseadusliku rände vastu võitlemisele ja selle vähendamisele, leevendades muuhulgas negatiivseid tagajärgi selle ohvrite jaoks. Eesti Vabariigi Riigikogu toetab ÜRO Globaalse Ränderaamistiku vastuvõtmist.
+
+### 21. Riigikogu otsus "Rahvahääletuse korraldamine ÜRO globaalses rändepaktis osalemise küsimuses"
+    status: I_LUGEMINE_LOPETATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    13 764:REJ:2019-02-14  14-14  REF:0/0/0/29  SDE:8/0/0/4  ISA:0/6/0/3  KESK:5/1/0/18  EKRE:0/5/0/1  VABA:1/1/0/3  IND:0/1/0/3
+    INTRO: Otsuse eelnõu eesmärk on korraldada ÜRO globaalse rändepakti osalemise küsimuses rahvahääletus.
+
+### 22. Riigikogu otsus "Eesti keele õppe arengu probleemkomisjoni moodustamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Eesti Keskerakonna fraktsioon, Eesti Konservatiivse Rahvaerakonna fraktsioon, Isamaa fraktsioon
+    14 3:FIN:2019-05-30  54-24  REF:0/24/0/3  SDE:5/0/0/3  ISA:9/0/0/1  KESK:21/0/0/0  EKRE:19/0/0/0
+    INTRO: Eelnõu kohaselt on komisjoni ülesanne uurida eesti keelega seotud riiklike poliitikate põhialuste, valdkonna arengukavade ja programmide hetkeseisu ning teha ettepanekuid kvaliteetse eesti keele õppe tagamiseks läbi kvaliteetsete õppevahendite, õppekavade ja metoodikate ettevalmistamise.
+
+### 23. Riigikogu otsus "Rahvastikukriisi lahendamise probleemkomisjoni moodustamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Eesti Konservatiivse Rahvaerakonna fraktsioon, Eesti Keskerakonna fraktsioon, Isamaa fraktsioon
+    14 4:FIN:2019-05-30  54-22  REF:0/22/0/5  SDE:6/0/0/2  ISA:9/0/0/1  KESK:20/0/0/1  EKRE:19/0/0/0
+    INTRO: Eelnõu kohaselt on komisjoni ülesanne kujundada Eesti rahvastikupoliitikat, et tagada eesti rahvuse, keele ja kultuuri säilimine läbi aegade.
+
+### 24. Riigikogu otsus "Riigikogu otsuse ˮPõhja-Atlandi Lepingu Organisatsiooni Parlamentaarse Assamblee Eesti delegatsiooni moodustamineˮ muutmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Väliskomisjon
+    14 85:FIN:2019-11-07  50-33  REF:0/27/0/0  SDE:0/4/0/3  ISA:9/1/0/1  KESK:24/0/0/0  EKRE:17/0/0/1  IND:0/1/0/0
+    INTRO: Eelnõu näeb ette arvata delegatsiooni koosseisust välja delegatsiooni juht Kadri Simson ja nimetada delegatsiooni juhiks Kerstin-Oudekki Loone, samuti arvata delegatsiooni koosseisust välja delegatsiooni liige Sven Sester ja nimetada delegatsiooni liikmeks Andres Metsoja ning arvata delegatsiooni koosseisust välja delegatsiooni asendusliige Sven Mikser ja nimetada delegatsiooni asendusliikmeks Jevgeni Ossinovski.
+
+### 25. Riigikogu otsus "Riigikogu otsuse ˮEuroopa Nõukogu Parlamentaarse Assamblee Eesti delegatsiooni moodustamineˮ muutmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Väliskomisjon
+    14 96:FIN:2019-11-12  52-44  REF:0/32/0/0  SDE:0/10/0/0  ISA:10/1/1/0  KESK:23/0/0/2  EKRE:19/0/0/0  IND:0/1/0/0
+    INTRO: Eelnõu näeb ette arvata delegatsiooni koosseisust välja delegatsiooni liige Jaak Madison ja nimetada delegatsiooni liikmeks Urmas Reitelmann. Riigikogu moodustas käesoleva aasta 5. juuni otsusega Euroopa Nõukogu Parlamentaarse Assamblee Eesti delegatsiooni koosseisus: delegatsiooni juht Maria Jufereva-Skuratovski, liikmed Eerik-Niiles Kross ja Jaak Madison ning asendusliikmed Indrek Saar ja Raivo Tamm. Seoses Jaak Madisoni Riigikogu liikme volituste lõppemisega arutas väliskomisjon oma 9. septembri istungil Eesti Konservatiivse Rahvaerakonna fraktsiooni ettepanekut nimetada tema asemel delegatsiooni liikmeks Urmas Reitelmann.
+
+### 26. Riigikogu otsus "Riigikogu otsuse ˮEuroopa Nõukogu Parlamentaarse Assamblee Eesti delegatsiooni moodustamineˮ muutmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Väliskomisjon
+    14 160:FIN:2020-05-12  57-18  REF:26/0/0/3  SDE:5/0/0/1  ISA:10/0/1/1  KESK:15/1/3/6  EKRE:0/17/0/1  IND:1/0/0/0
+    INTRO: Eelnõu näeb ette nimetada Eesti delegatsiooni asendusliikmeks Raimond Kaljulaid Indrek Saare asemel. Ettepaneku vahetuseks tegi Sotsiaaldemokraatliku Erakonna fraktsioon.
+
+### 27. Riigikogu otsus "Eesti Rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjatest Eesti Rahvusringhäälingu nõukogu liikmete nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Kultuurikomisjon
+    14 189:FIN:2020-05-19  53-39  REF:0/28/0/2  SDE:0/9/0/0  ISA:10/1/0/1  KESK:24/0/0/0  EKRE:19/0/0/0  IND:0/1/0/0
+    INTRO: Seoses Eesti Rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjatest nõukogu liikmete Agu Uudelepa, Paavo Nõgeneni ja Pille Pruulmann-Vengerfeldti volituste lõppemisega ja lähtudes Eesti Rahvusringhäälingu seadusest näeb eelnõu ette nimetada nõukogu liikmeteks järgmised Eesti Rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjad: Peeter Espak, Priit Hõbemägi ja Viktor Trasberg. Riigikogu liikmetest kuuluvad Eesti Rahvusringhäälingu nõukogusse Viktoria Ladõnskaja-Kubits (I), Marika Tuus-Laul (K), Jevgeni Ossinovski (SDE), Valdo Randpere (RE) ja Urmas Reitelmann (EKRE).
+
+### 28. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele moodustada ekspertidest COVID-19 analüüsikomisjon"
+    status: TAGASI_LYKATUD | by: Eesti Reformierakonna fraktsioon
+    14 220:FIN:2020-10-13  41-25  REF:31/0/0/1  SDE:9/0/0/1  ISA:1/7/0/4  KESK:0/0/0/24  EKRE:0/18/0/0
+    INTRO: Eelnõuga tehakse ettepanek moodustada komisjon, kes hakkab analüüsima kevadel 2020 Eestit tabanud viiruse COVID-19 epideemiaga võitlemist. Ettepaneku põhjenduse kohaselt on ekspertidest moodustatav sõltumatu komisjon vajalik, et analüüsida saadud kogemusi, kaardistada õnnestumisi ning kohad kus tehti vigu ning mida saab tulevikus paremini korraldada. Komisjoni loomine on vajalik juba selle pärast, et nii mõnedki vahetult kriisi lahendamist juhtinud ametnikud on vallandatud või omal soovil lahkunud, ning saadud kogemused tuleb kaardistada, et parimini valmis olla tulevikus sarnaste epideemiate ohjeldamisel.
+
+### 29. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele Eesti alus- ja üldharidusasutuste töö ühtsetel alustel korraldamiseks COVID-19 viiruse oludes"
+    status: TAGASI_LYKATUD | by: Eesti Reformierakonna fraktsioon
+    14 242:FIN:2020-11-10  38-42  REF:31/0/0/1  SDE:7/0/0/1  ISA:0/3/0/9  KESK:0/22/0/2  EKRE:0/17/0/0  IND:0/0/0/1
+    INTRO: Eelnõuga tehakse Vabariigi Valitsusele ettepanek töötada välja Haridus-ja Teadusministeeriumi valitsemisalas alus- ja üldharidusasutuste töö korraldamise kava COVID-19 viiruse oludes, koos vajalike muudatuste rakendamise juhistega ühtsetel alustel kogu Eestis, tagades õpilastele ja õpetajatele turvaline koolikeskkond.
+
+### 30. Riigikogu otsus "Riigikogu liikmest Eesti Rahvusringhäälingu nõukogu liikme nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Kultuurikomisjon
+    14 280:FIN:2020-11-10  48-29  REF:1/28/2/1  SDE:0/0/2/6  ISA:10/0/0/2  KESK:21/0/0/3  EKRE:16/0/0/1  IND:0/1/0/0
+    INTRO: Eelnõu näeb ette nimetada nõukogu liikmeks Riigikogu liige Anti Poolamets seoses nõukogu liikme Urmas Reitelmanni volituste ennetähtaegse lõppemisega. Eesti Rahvusringhäälingu nõukogu koosneb Riigikogu liikmetest ja Rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjatest. Riigikogu nimetab Riigikogu kultuurikomisjoni ettepanekul nõukokku ühe esindaja igast Riigikogu fraktsioonist Riigikogu koosseisu volituste lõppemiseni ning neli asjatundjat Rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjate hulgast, kelle volitused kestavad viis aastat.
+
+### 31. Riigikogu otsus "Peaministrikandidaat Kaja Kallasele Vabariigi Valitsuse moodustamiseks volituste andmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi President
+    14 320:FIN:2021-01-25  70-30  REF:34/0/0/0  SDE:10/0/0/0  ISA:0/11/0/1  KESK:25/0/0/0  EKRE:0/19/0/0  IND:1/0/0/0
+    INTRO: (none)
+
+### 32. Riigikogu otsus "Riigikogu otsuse „Rahvastikukriisi lahendamise probleemkomisjoni moodustamine“ muutmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Eesti Reformierakonna fraktsioon, Eesti Keskerakonna fraktsioon
+    14 338:REJ:2021-03-11  28-39  REF:0/24/0/7  SDE:3/0/0/0  ISA:9/0/0/2  KESK:0/15/0/8  EKRE:16/0/0/1  IND:0/0/0/1
+    14 338:FIN:2021-06-02  48-37  REF:29/0/0/2  SDE:0/7/0/3  ISA:0/11/0/1  KESK:19/0/0/3  EKRE:0/19/0/0  IND:0/0/0/1
+    INTRO: Eelnõu näeb ette lõpetada rahvastikukriisi lahendamise probleemkomisjoni tegevus ja tegeleda vastavate sisuteemadega edasi nii Riigikogus, eeskätt sotsiaalkomisjonis ning sotsiaalministeeriumis, kui ka sise-, kultuuri ja välisministeeriumis. Seletuskirjas märgitakse, et Riigikogu rahvastikukriisi lahendamise probleemkomisjon dubleerib Riigikogu sotsiaal- ja kultuurikomisjoni ning sotsiaal-, sise-, haridus- ja välisministeeriumide tööd. Seetõttu pole probleemkomisjoni olemasolu vajalik, mõistlik ega ka majanduslikult otstarbekas, kuna komisjoni töö nõuab lisaks märkimisväärseid lisakulutusi riigieelarvest. Olukorras, kus riigi eesmärgiks on avaliku sektori kulutuste kärpimine, on Riigikogu poolt kokkuhoiukohtade leidmine vajalik eeskuju. 2021. aasta jaanuaris kaotati ka rahvastikuministri koht ja ametnikud viidi üle ministeeriumidesse, kus vastavate poliitikatega varasemalt tegeleti.
+
+### 33. Riigikogu otsuse "Riigikogu otsuse „Eesti keele õppe arengu probleemkomisjoni moodustamine’’ muutmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Eesti Reformierakonna fraktsioon, Eesti Keskerakonna fraktsioon
+    14 335:REJ:2021-03-11  26-44  REF:0/25/0/4  SDE:2/0/0/0  ISA:9/0/0/2  KESK:0/19/0/2  EKRE:15/0/0/2  IND:0/0/0/1
+    14 335:FIN:2021-06-02  55-20  REF:29/0/0/2  SDE:0/8/0/2  ISA:0/12/0/0  KESK:23/0/0/0  EKRE:3/0/0/16  IND:0/0/0/1
+    INTRO: Eelnõu näeb ette komisjoni koosseisu moodustamine proportsionaalsuse printsiibist lähtuvalt.
+
+### 34. Riigikogu otsus "Sihtasutuse Keskkonnainvesteeringute Keskus nõukogu liikmete tagasikutsumine ja uute liikmete nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Keskkonnakomisjon
+    14 342:FIN:2021-03-17  57-30  REF:32/0/0/0  SDE:2/4/0/3  ISA:0/8/0/4  KESK:23/0/0/1  EKRE:0/18/0/0  IND:0/0/0/1
+    INTRO: Vastavalt keskkonnatasude seaduse § 56 lõikele 11 nimetatakse Sihtasutuse Keskkonnainvesteeringute Keskus (SA KIK) nõukogu liikmetest neli liiget Riigikogu otsusega keskkonnakomisjoni ettepanekul. Keskkonnakomisjon on otsustanud teha Riigikogu täiskogule ettepaneku kutsuda SA KIK nõukogust tagasi Merry Aart ja Priit Sibul ning nimetada SA KIK nõukogusse uuteks liikmeteks Riigikogu liikmed Annely Akkermann ja Martin Repinski.
+
+### 35. Riigikogu otsus "Riigimetsa Majandamise Keskuse nõukogu liikme tagasikutsumine ja uue liikme nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Keskkonnakomisjon
+    14 343:FIN:2021-03-17  53-39  REF:29/0/0/4  SDE:0/8/0/1  ISA:0/12/0/0  KESK:24/0/0/0  EKRE:0/18/0/0  IND:0/1/0/0
+    INTRO: Vastavalt metsaseaduse § 49 lõikele 3 on Riigimetsa Majandamise Keskuse (RMK) nõukogu üheksaliikmeline, kuhu kuulub kaks Riigikogu otsusega nimetatud liiget. Sama seaduse § 49 lõike 5 kohaselt nimetab Riigikogu oma otsusega nõukogu liikmed keskkonnakomisjoni ettepanekul. Keskkonnakomisjon on otsustanud teha Riigikogu täiskogule ettepaneku kutsuda RMK nõukogust tagasi Andres Metsoja ja nimetada RMK nõukogusse Riigikogu liige Yoko Alender.
+
+### 36. Riigikogu otsus "Riigikogu uurimiskomisjoni moodustamine COVID-19 haigust põhjustava koroonaviiruse levikuga seotud kriisi ja sellest tuleneva eriolukorra mõju leevendamiseks ette nähtud toetusmeetmete otstarbekuse, tõhususe ning meetmete rakendamisel toimunud võimaliku korruptsiooni uurimiseks"
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon, Raimond Kaljulaid
+    14 319:REJ:2021-03-17  53-39  REF:30/0/0/1  SDE:0/8/0/1  ISA:0/12/0/0  KESK:23/0/0/1  EKRE:0/18/0/0  IND:0/1/0/0
+    INTRO: Eelnõu näeb ette moodustada uurimiskomisjon, mille töösse kaasatakse kõikide Riigikogus esindatud erakondade esindajad. Eesmärgiks seatakse välja selgitada rakendatud toetusmeetmete otstarbekus ning tõhusus, toetuse andmise või finantsinstrumendi rakendamise otsuse tegemise protsessi mõjutanud isikute ring ning nende mõju otsuse kujunemisele. Samuti ka toetuse saajate ning nendega seotud isikute annetused ja muud soodustused erakondadele, nende juhtorganite liikmetele ning nendega seotud isikutele.
+
+### 37. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon
+    14 317:FIN:2021-04-06  20-26  REF:0/24/0/8  SDE:10/0/0/0  ISA:10/0/0/1  KESK:0/2/0/21  EKRE:0/0/0/16
+    INTRO: Eelnõuga tehakse valitsusele ettepanek koostada 1. maiks 2021analüüs ja esitada selle põhjal Riigikogule ettepanekud raha mõju ja raiskamise vähendamiseks Euroopa Parlamendi valimistel, kohaliku omavalitsuse volikogu valimistel, Riigikogu valimistel ning rahvahääletustel, sealhulgas ülempiiri seadmise valimiskuludele ja valimisreklaami mahule.
+
+### 38. Riigikogu otsus "Euroopa Liidu taaskäivitamise kava rahastamise ja Euroopa Liidu Nõukogu otsuse omavahendite süsteemi kohta heakskiitmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    14 353:REJ:2021-04-08  17-55  REF:0/31/0/2  SDE:0/4/0/3  ISA:0/0/0/9  KESK:0/20/0/2  EKRE:17/0/0/2
+    14 353:FIN:2021-05-10  63-19  REF:33/0/0/1  SDE:5/0/0/3  ISA:0/0/0/8  KESK:25/0/0/0  EKRE:0/19/0/0
+    INTRO: Otsusega annab Riigikogu heakskiidu ELi nõukogu (nõukogu) otsusele omavahendite süsteemi kohta. Selles sätestatakse ELi taaskäivitamise kava rahastamine ühenduse laenu teel, mille maksavad tagasi kõik liikmesriigid ELi eelarve sissemaksete kaudu alates hiljemalt 2027. aastast kuni 2058. aasta lõpuni ning uue omavahendina võetakse EL eelarve rahastamiseks kasutusele ringlusse võtmata plastpakendijäätmete põhine omavahend.
+
+### 39. Riigikogu otsus ˮˮRiigi pikaajaline arengustrateegia ˮEesti 2035ˮˮ heakskiitmineˮ
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    14 262:FIN:2021-05-12  71-18  REF:32/0/1/0  SDE:7/0/1/1  ISA:8/0/1/1  KESK:24/0/0/1  EKRE:0/18/0/0
+    INTRO: Strateegiaga luuakse raamistik, mis koondab riigisiseselt kokku lepitud ning rahvusvahelisi kohustusi arvestavad olulisemad Eesti strateegilised sihid ja tegevussuunad; seob pikaajalise strateegia rahastamisega, st arvestab riigi rahanduse väljavaadetega ja võimalustega ning on aluseks eelarveliste otsuste tegemisel, sh struktuurivahendite planeerimiseks ja kasutamiseks; annab aluse Eesti seisukohtade kujundamiseks rahvusvahelistes koordinatsiooniprotsessides (sh Euroopa Liidu poliitika planeerimises osalemise tasemel). Strateegiaga luuakse tingimused riigi strateegilise ja tulemusjuhtimise paremaks korraldamiseks, sh strateegiadokumentide arvu vähendamiseks ning ÜRO säästva arengu eesmärkide keskseks integreerimiseks riigi arengudokumentidesse.
+
+### 40. Riigikogu otsus "Riigikogu otsuse „Julgeolekuasutuste järelevalve erikomisjoni moodustamine" muutmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Eesti Reformierakonna fraktsioon, Eesti Keskerakonna fraktsioon
+    14 334:FIN:2021-05-18  67-13  REF:32/0/0/1  SDE:4/0/0/3  ISA:0/11/0/1  KESK:24/0/0/0  EKRE:6/2/0/10  IND:1/0/0/0
+    INTRO: (none)
+
+### 41. Riigikogu otsus ’’Riigikogu otsuse „Korruptsioonivastase erikomisjoni moodustamine’’ muutmine’’
+    status: AVALDATUD_RIIGITEATAJAS | by: Eesti Reformierakonna fraktsioon, Eesti Keskerakonna fraktsioon
+    14 337:FIN:2021-05-18  56-37  REF:33/0/0/1  SDE:0/10/0/0  ISA:0/10/0/2  KESK:23/0/0/1  EKRE:0/16/0/3  IND:0/1/0/0
+    INTRO: (none)
+
+### 42. Riigikogu otsus "Riigikogu uurimiskomisjoni moodustamine aprillis 2021 Tallinna kesklinnas toimunud politseioperatsiooni seaduslikkuse ja proportsionaalsuse selgitamiseks"
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    14 379:REJ:2021-09-15  53-18  REF:30/0/0/2  SDE:3/0/0/6  ISA:0/0/0/10  KESK:20/0/0/3  EKRE:0/18/0/0  IND:0/0/0/1
+    INTRO: Eelnõu näeb ette moodustada Riigikogu uurimiskomisjon Politsei- ja Piirivalveameti ning teiste jõustruktuuride käitumise seaduslikkuse ja proportsionaalsuse välja selgitamiseks, et edaspidi välistada põhiseaduslike kodanikuvabaduste meelevaldne ja seadusevastane piiramine.
+
+### 43. Riigikogu otsus "Perioodi 2021-2027 Euroopa Liidu ühtekuuluvuspoliitika fondide rakendamise põhimõtete heakskiitmine regionaalse ebavõrdsuse vähendamiseks"
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon
+    14 390:REJ:2021-09-27  44-24  REF:26/0/0/5  SDE:0/9/0/1  ISA:0/5/0/5  KESK:18/0/0/5  EKRE:0/9/0/8  IND:0/1/0/0
+    INTRO: Eelnõu eesmärk on peatada regionaalse ebavõrdsuse suurenemine. Eelnõuga seatakse eesmärgiks aeglasema kasvutempoga regioonide kasvu kiirendamine.
+
+### 44. Riigikogu avaldus "Venemaa põlisrahvaste toetuseks"
+    status: TAGASI_LYKATUD | by: Peeter Ernits, Jaak Juske, Ruuben Kaalep, Uno Kaskpeit, Martin Helme, Riho Breivel, Leo Kunnas, Merry Aart, Siim Pohlak, Anti Poolamets, Helle-Moonika Helme, Ma
+    14 391:FIN:2021-10-27  15-46  REF:0/27/0/2  SDE:0/0/0/7  ISA:0/0/0/7  KESK:0/19/0/2  EKRE:15/0/0/0  IND:0/0/0/1
+    INTRO: Riigikogu avalduse eesmärgiks on juhtida tähelepanu aastakümneid kestnud venestamispoliitikale paljude Venemaa põlisrahvaste suhtes, mis on viimastel aastatel eriti hoogustunud. Avalduses mõistetakse hukka Venemaa Föderatsiooni võimude poolt ellu viidav venestamispoliitika. Riigikogu avaldusega soovitakse toetada kõigi rahvaste kustumatut enesemääramise õigust. Ühtlasi rõhutatakse vajadust toetada Venemaa põlisrahvaste säilimist ning tutvustada nende ajalugu, kultuuri ja olukorda kogu maailmas.
+
+### 45. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele ebaseadusliku rände tõkestamiseks Kagu-Eestis ajutisele kontrolljoonele füüsilise tõkke kiirkorras ehitamiseks“
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    14 435:FIN:2021-11-23  27-26  REF:0/25/0/6  SDE:5/0/0/3  ISA:7/1/0/3  KESK:0/0/0/20  EKRE:15/0/0/4  IND:0/0/0/1
+    INTRO: Eelnõu eesmärk on tõkestada ebaseaduslikku sisserännet kolmandatest riikidest Euroopa Liidu riikidesse. Möödunud suvel ja alanud sügisel on see probleem jõudnud teravalt ka Lätisse, Leedusse ja Poolasse, kuhu üle Valgevene piiri on hakanud saabuma suurearvuliselt ebaseaduslikke sisserändajaid. Kuigi Eestil puudub ühine piir Valgevenega ei saa Eesti suhtuda toimunusse ükskõikselt, sest meie ajutine kontrolljoon on faktiliselt ka Euroopa Liidu välispiir ja meie piirinaabriks on agressiivne Venemaa, kes mõni aasta tagasi organiseeris ebaseaduslikku rännet Vene-Norra piiril. Eelnõuga tehakse Vabariigi Valitsusele ettepanek ebaseadusliku rände tõkestamiseks ehitada Kagu-Eestis ajutisele kontrolljoonele kiirkorras füüsiline tõke ning näha selleks ette vahendid 2022. aasta riigieelarves ja järgnevate aastate riigieelarve strateegias.
+
+### 46. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon
+    14 428:FIN:2021-11-24  39-30  REF:0/30/0/1  SDE:8/0/0/0  ISA:11/0/0/0  KESK:1/0/0/21  EKRE:18/0/0/1  IND:1/0/0/0
+    INTRO: Eelnõuga tehakse valitsusele ettepanek kompenseerida AS-ile Elering 2021. aasta taastuvenergiatoetuse maksmise kulud täies mahus, mis võimaldaks vabastada kõik elektritarbijad ajutiselt taastuvenergiatasust.
+
+### 47. Riigikogu otsus "Kaitseväe kasutamise tähtaja pikendamine Eesti riigi rahvusvaheliste kohustuste täitmisel Euroopa Liidu väljaõppemissioonil ja ÜRO rahutagamismissioonil Malis"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    14 450:FIN:2021-12-08  46-16  REF:22/0/0/12  SDE:1/0/0/8  ISA:4/0/0/8  KESK:19/0/0/6  EKRE:0/16/0/2  IND:0/0/0/1
+    INTRO: Eelnõu võimaldab panustada kuni kümne kaitseväelasega Euroopa Liidu (EL) väljaõppemissioonile Malis ja kuni viie kaitseväelasega Ühinenud Rahvaste Organisatsiooni (ÜRO) rahutagamismissioonile Malis. EUTM Mali eesmärk on toetada Mali relvajõudude sõjalise võime arendamist, et Mali oleks võimeline ise panustama riigi elanikkonna ja territooriumi kaitsmisesse, ning parandada julgeolekuolukorda Malis. Lisaks sellele toetatakse poliitilise stabiilsuse saavutamist ja Alžiiri rahuleppe rakendamist, tõhustamaks riigivõimu ja õigusriikluse taastamist üle Mali. EUTM Mali toetab Saheli piirkonda laiemalt läbi G5 Saheli ühendväe operatsioonialase võimekuse parandamise ja piirkondliku koostöö tihendamise, keskendudes esmajoones ühistele julgeolekuohtudele, eelkõige terrorismile ja inimkaubandusele. EUTM Mali mandaat kehtib kuni 18. maini 2024 ning operatsiooniala laiendati kogu Mali territooriumile teistele Saheli riikidele, keskendudes esmajoones Burkina Fasole ja Nigerile. MINUSMA strateegiline eesmärk on toetada 2015. aastal sõlmitud Mali rahu- ja leppimisleppe rakendamist. Missiooni teine strateegiline eesmärk on Mali laiaulatusliku strateegia rakendamise hõlbustamine kaitsmaks tsiviilisikuid, vähendamaks kogukondadevahelist vägivalda ning taastamaks riigivõimu ja tagamaks peamiste avalike teenuste osutamist esmajoones Kesk-Malis. MINUSMA kohandab mandaadi elluviimisel oma tegevusi, arvestades piirkonnas toimuvaid arenguid ning tõhustades koordinatsiooni teiste piirkonnas tegutsevate rahvusvaheliste ja piirkondlike ühenduste ning G5 Saheliga. Eelnõu seletuskirjas märgitakse, et Mali väljakutseteks on stabiilsuse ja julgeoleku suurendamine kogu riigis ning Eesti aitab sellesse panustada läbi osalemise rahvusvahelises väljaõppealases koostöös. Läbi selle koostöö panustab Eesti Euroopat mõjutavate ohtude vastasesse ühisesse võitlusesse, kaasaarvatud terrorismivastasesse võitlusesse ja rändeprobleemide lahendamisse.
+
+### 48. Riigikogu otsus "Kaitseväe kasutamise tähtaja pikendamine Eesti riigi rahvusvaheliste kohustuste täitmisel Prantsusmaa juhitud sõjalisel operatsioonil sihtüksuses Takuba Malis ja Nigeris (endise nimetusega Prantsusmaa sõjaline operatsioon Barkhane Malis)"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    14 452:FIN:2021-12-08  44-17  REF:24/0/0/10  SDE:0/0/0/9  ISA:4/0/0/8  KESK:16/0/0/9  EKRE:0/17/0/1  IND:0/0/0/1
+    INTRO: Eelnõu võimaldab panustada kuni 75 kaitseväelasega Prantsusmaa juhitud sõjalisse operatsiooni sihtüksuses Takuba Malis ja Nigeris. Osalemine operatsioonil selle erioperatsioonide sihtüksuses Takuba aitab süvendada strateegilist suhet Eesti ja Prantsusmaa vahel, mis baseerub lisaks jagatud väärtusruumile ka ühisel arusaamal julgeolekukeskkonnast ning seda mõjutavatest ohtudest. Prantsusmaa osaleb aktiivselt NATO heidutushoiaku tugevdamisel Läänemere piirkonnas, panustades oma liitlasüksuste kohalviibimisega Balti riikide julgeolekusse. Prantsusmaa valitsusliikmed ja kõrged sõjaväelased on Eesti panust operatsiooni hinnanud väga kõrgelt ning tunnustanud operatsiooni raames tehtud Eesti kaitseväelaste tööd. Lisaks sellele aitab osalemine operatsioonil ja selle erioperatsioonide sihtüksuses Takuba tagada stabiilsuse ja julgeolekuolukorra parandamist Malis ja Nigeris. Mali kaitseväelaste väljaõpetamisel toetab Eesti Mali armee võimete suurendamist, et Mali suudaks ise kindlustada oma julgeolekut, k.a. võidelda tõhusamalt relvastatud mässuliste ja terroristlike rühmituste vastu piirkonnas.
+
+### 49. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele luua koroona viiruse vastu vaktsineerimise kõrvalmõjudest tekitatud kahjude hüvitamise fond“
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    14 482:FIN:2022-01-25  31-25  REF:0/25/0/2  SDE:4/0/0/3  ISA:10/0/0/0  KESK:0/0/0/20  EKRE:17/0/0/1
+    INTRO: Eelnõuga tehakse ettepanek arutada teemat kiiremas korras Riigikogus ja anda valitsusele ülesanne koroonaviiruse vastu vaktsineerimise kõrvalmõjude kahjude hüvitamise fondi loomiseks. Ettepanekut põhjendatakse, et valitsuse piirangud on Eesti elanikkonnale mitmed vaba aja veetmise ja sportimise võimalused sidunud vaktsineerimisega. Koroonaviiruse vastu vaktsineerimine on ulatuslik ja vaktsiinide kasutamise aeg on olnud lühike, mistõttu on vajalik eraldi fondi loomine, mille kaudu hakatakse hüvitama vaktsineerimise kõrvalmõjude võimalikke kahjusid.
+
+### 50. Riigikogu otsus „Eesti Panga Nõukogu liikme nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Rahanduskomisjon
+    14 528:FIN:2022-02-22  61-13  REF:28/0/0/3  SDE:7/0/0/1  ISA:9/0/0/0  KESK:17/0/0/1  EKRE:0/13/0/2
+    INTRO: Eelnõu näeb ette nimetada Eesti Panga Nõukogu liikmeks Ivi Proos. Eelnõu esitamine tuleneb ajaolust, et Eesti Panga Nõukogu valdkonna asjatundjast liikme Kaie Keremi volitused lõppesid ennetähtaegselt.
+
+### 51. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    14 497:FIN:2022-03-08  24-29  REF:0/28/0/1  SDE:0/1/0/4  ISA:8/0/0/0  KESK:0/0/0/22  EKRE:16/0/0/1
+    INTRO: Eelnõu näeb ette, et valitsusel on vaja töötada välja ühe kuu jooksul käesoleva otsuse jõustumisest väiketarbijate kaitseks elektrituru reformi kava seoses energiakriisist tuleneva erakorralise elektrienergia hinnatõusuga.
+
+### 52. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    14 513:FIN:2022-03-08  17-26  REF:0/26/0/3  SDE:0/0/0/5  ISA:0/0/0/8  KESK:0/0/0/22  EKRE:17/0/0/1
+    INTRO: Eelnõuga tehakse valitsusele ettepanek peatada vähemalt aastaks Eestis elektrituru börs ning kehtestada riiklikult reguleeritud hind; peatada vähemalt aastaks Eesti osalemine CO2 kauplemissüsteemis ehk ETS mehhanismis.
+
+### 53. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon
+    14 515:FIN:2022-03-09  37-27  REF:0/25/0/4  SDE:9/0/0/0  ISA:9/0/0/1  KESK:1/2/0/19  EKRE:18/0/0/0
+    INTRO: Eelnõuga esitatakse valitsusele plaan, kuidas kaitsta inimesi lubamatult kõrgete elektri- , maagaasi- ja küttearvete eest ning kuidas seda kõrget hinda kompenseerida.
+
+### 54. Riigikogu avaldus "Eesti rahvuslike huvide kohta kliimapaketi "Eesmärk 55" läbirääkimistel"
+    status: TAGASI_LYKATUD | by: Priit Sibul, Urmas Reinsalu, Mihhail Lotman, Helir-Valdor Seeder, Heiki Hepner, Tarmo Kruusimäe, Üllar Saaremäe, Aivar Kokk, Sven Sester, Kalle Grünthal, Peeter
+    14 526:FIN:2022-03-21  25-42  REF:0/27/0/3  SDE:0/0/0/6  ISA:10/0/0/0  KESK:0/15/0/3  EKRE:15/0/0/1  IND:0/0/0/1
+    INTRO: Eesmärk 55 kliimapakett omab laiaulatuslikku mõju Eesti ettevõtluse konkurentsivõimele, tarbijatele, koduomanikele ning töötajatele. Seetõttu on tähtis, et oleks olemas selgus selle paketi tegelike mõjude kohta. Arvestades paketi määratult suurt mõju, on oluline, et just Riigikogu avalduse tasemel antakse poliitiline käsitlus, millistest põhimõtetest lähtudes Eesti Vabariik läbirääkimistel oma positsioone nimetatud ettepaneku suhtes käsitleb. Valitsuse positsioonidele mandaadi andmine ELi asjade komisjoni tasemel pole piisav. Avalduse eelnõus on Eesti rahvuslike huvide osas rõhutatud vajadust mõjuanalüüsi järele ning pandud ette esialgsed positsioonid, mis algatajate meelest toetavad meie rahvuslikke huvisid selle küsimuse käsitlemisel.
+
+### 55. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele „Covid-19 haiguse leviku tõkestamiseks kehtestatud piirangute kaotamiseks“"
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    14 527:FIN:2022-03-21  20-39  REF:0/26/0/4  SDE:0/0/0/6  ISA:9/0/0/1  KESK:0/13/0/5  EKRE:11/0/0/5  IND:0/0/0/1
+    INTRO: Eelnõuga tehakse valitsusele ettepanek lõpetada Covid-19 leviku tõkestamiseks seatud piirangud.
+
+### 56. Riigikogu otsus „Riigikogu otsuse „Eesti Vabariigi, Leedu Vabariigi ja Läti Vabariigi Parlamentidevahelise Assamblee Eesti delegatsiooni moodustamineˮ muutmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Väliskomisjon
+    14 546:FIN:2022-03-24  34-24  REF:19/0/0/8  SDE:0/3/0/1  ISA:0/7/0/1  KESK:15/0/0/3  EKRE:0/13/0/2  IND:0/1/0/1
+    INTRO: (none)
+
+### 57. Riigikogu otsus "Ettepaneku tegemine Vabariigi Valitsusele Eesti sõjalise kaitseplaani täiendamiseks"
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    14 554:FIN:2022-04-13  28-31  REF:0/29/0/2  SDE:2/0/0/7  ISA:12/0/0/0  KESK:1/2/0/20  EKRE:13/0/0/5  IND:0/0/0/3
+    INTRO: Eelnõuga tehakse valitsusele ettepanek töötada välja ja esitada ühe kuu jooksul käesoleva otsuse jõustumisest Riigikogule tegevuskava Eesti kaitseplaani täiendamiseks seoses rahvusvahelise olukorraga. Eelnõuga tehakse valitsusel ettepanek esitada ühe kuu jooksul käesoleva otsuse jõustumisest Riigikogule Eesti kaitseplaan ja selle rahaline maht ning ettepanekud rahastamisvajaduse katmiseks eesmärgiga kahekordistada riigikaitse kulutusi suhtena SKT-sse. Samuti tehakse valitsusele ettepanek taotleda koostöös teiste Euroopa Liidu riikidega erisust Euroopa Liidu eelarve tasakaalu põhimõttest, et Eesti riigikaitsesse tehtavaid kulutusi oleks võimalik käsitleda eelarve tasakaalu reegli väliselt. Valitsusele pannakse ette taotleda koostöös teiste Euroopa Liidu riikidega kaitsekokkuleppe sõlmimist, millega kahekordistatakse Euroopa Liidu kaitsevõimet.
+
+### 58. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    14 549:FIN:2022-05-18  10-36  REF:0/29/0/3  SDE:0/0/0/7  ISA:9/0/0/1  KESK:1/6/0/16  EKRE:0/0/0/16  IND:0/1/0/0
+    INTRO: Eelnõu näeb ette kinnitada elektrituru reformi põhimõtted, mille kohaselt on elektrimüüjatel uue universaalteenusena sätestatult kohustus pakkuda väiketarbijatele börsivälist elektrienergia paketti, mille hinnakujundus kooskõlastatakse Konkurentsiametiga. Eelnõu näeb ette, et Nord Pooli elektrituru Eesti hinnapiirkonnas turgu valitseval elektritootjal on kohustus müüa otse, ilma börsi vahenduseta, elektrimüüjatele elektrit, mis on vajalik uue universaalteenuse kohustuse täitmiseks. Hinnakujundusel lähtutakse elektrienergia tootmise kuludest ning kapitali tootlusest vastavalt Konkurentsiameti kehtestatud reeglitele ning hinnad kooskõlastatakse Konkurentsiametiga. Eelnõu kohaselt kompenseerib riik eelarvelise eraldisena elektri tootjatele universaalteenusena toodetava elektri CO2 kvoodi kulud. Eelnõu näeb ette, et Vabariigi Valitsus peab koostama eelpool toodut arvestades elektrireformi elluviimise kava hiljemalt ühe kuu jooksul alates käesoleva otsuse jõustumisest ning esitama selle Riigikogu fraktsioonidele.
+
+### 59. Riigikogu otsus "Peaministrikandidaat Kaja Kallasele Vabariigi Valitsuse moodustamiseks volituste andmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi President
+    14 650:FIN:2022-07-15  52-26  REF:31/0/0/0  SDE:9/0/0/0  ISA:11/0/0/0  KESK:0/9/0/0  EKRE:0/17/0/0  IND:1/0/0/0
+    INTRO: (none)
+
+### 60. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    14 661:FIN:2022-11-17  15-18  REF:0/0/0/25  SDE:0/2/0/6  ISA:0/1/0/7  KESK:0/13/0/7  EKRE:15/0/0/2  IND:0/2/0/3
+    INTRO: Valitsusele tehakse ettepanek esitada keeleseaduse, meediateenuste seaduse, reklaamiseaduse, karistusseadustiku ja teiste vajalike õigusaktide muutmise eelnõud, millega: lubatakse Eesti Vabariigi avalik-õiguslike isikute ning eraõiguslike juriidiliste isikute nendes tegevustes, mis on suunatud Eesti elanikkonnale, kasutada ainult riigikeelt. Eelnõu kohaselt võib lisada eestikeelse teksti tõlke võõrkeelde, mis ei tohi olla vene keel. Seejuures peab eestikeelne tekst olema esikohal ning paremini vaadeldav kui võõrkeelne tekst. Vaja on tagada ka kontroll ja vastutus ülaltoodud nõuete täitmise üle.
+
+### 61. Riigikogu otsus „Metsanduse arengukava aastani 2030 kinnitamine“
+    status: I_LUGEMINE_LOPETATUD | by: Vabariigi Valitsus
+    14 774:REJ:2023-01-24  22-43  REF:0/28/0/1  SDE:0/7/0/0  ISA:0/7/0/2  KESK:7/0/0/7  EKRE:14/0/0/2  IND:1/1/0/3
+    INTRO: Arengukava seab peaeesmärgiks Eesti metsanduse kestlikkuse. Selleks tuleb metsanduses tagada metsaökosüsteemide ja nende elurikkuse püsimise ning kohanemine kliimamuutuste mõjuga. Metsasektor peab olema majanduslikult konkurentsivõimeline. Metsanduspoliitika peab olema kaasav ning arvestama sotsiaalsete ja kultuuriliste väärtustega. Arengukava koostamisel on keskne roll olnud mitmel juhtkogul, keskkonnaministeeriumi metsandusnõukogul, arengukava algatamiseks moodustatud töörühmal, rahva esindajatest koosnenud metsakogul, huvirühmadel, samuti muul tagasisidel. Arengukava annab põhjaliku ülevaate metsanduse olukorrast. Eesti metsamaa pindala on 2,3 miljonit hektarit, mis moodustab üle poole kogu Eesti maismaa (koos siseveekogudega) pindalast. Eesti metsamaa pindala on järjepidevalt suurenenud peamiselt endiste põllumajanduslike maade varal. Viimasel kümnendil on suurenenud ka looduskaitse alla kuuluva metsamaa osakaal. 2021 a andmeil on riigimetsamaa 1,08 miljonist hektarist nüüdseks range kaitse all rohkem kui kolmandik ning kogu Eesti metsamaa pindalast moodustab range kaitse all olev mets 17,5 protsenti. Metsa majandamine tähendab metsa uuendamist, kasvatamist, kasutamist ja kaitset. Metsade uuendamiseks kasutatakse uuendusraieid, mis jagunevad lage- ning turberaieteks. Uuendusraietele on seadusega pandud mitmeid piiranguid, näiteks raievanus, langi maksimaalne pindala, säilik- ja seemnepuude jätmine jm, et toetada ennekõike elurikkuse säilimist. Uuendusraiete mahud annavad suurema osa kogu aastasest raiemahust, aga raietele seatud tingimustega saab riik kaudselt neid mahtusid suunata. Erametsade uuendamine sõltub metsaseadusega määratud kohustuse järgimisest, et uuendusraiega raiutud puistud uuendataks õigel ajal, erametsaomanikule tehtud tulumaksuseaduse erisusest, metsa uuendamise toetustest ja metsapuutaimede kättesaadavusest turul. Metsaseaduse kohaselt koostatakse metsanduse suunamiseks iga kümne aasta jaoks metsanduse arengukava, milles määratakse metsanduse arengueesmärgid ning kirjeldatakse nende saavutamiseks vajalikke meetmeid ja vahendeid. Käesolev arengukava on kolmas järjestikune metsanduse arengudokument ja on jätkuks „Eesti metsanduse arengukavale 2011–2020“.
+
+### 62. Riigikogu otsus "Peaministrikandidaat Kaja Kallasele Vabariigi Valitsuse moodustamiseks volituste andmine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Eesti Vabariigi President Alar Karis
+    15 6:FIN:2023-04-12  59-38  REF:37/0/0/0  E200:14/0/0/0  SDE:8/0/0/0  ISA:0/8/0/0  KESK:0/16/0/0  EKRE:0/14/0/0
+    INTRO: (none)
+
+### 63. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele parandada üldist poliitilist kultuuri"
+    status: AVALDATUD_RIIGITEATAJAS | by: Isamaa fraktsioon
+    15 97:FIN:2023-09-21  37-19  REF:12/14/0/2  E200:6/5/0/2  SDE:5/0/0/1  ISA:3/0/0/1  KESK:1/0/0/11  EKRE:10/0/0/3  IND:0/0/0/1
+    INTRO: (none)
+
+### 64. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine peaministri abikaasa osalusega ettevõtte Venemaa-suunalise äritegevuse asjaolude uurimiseks“
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    15 262:REJ:2023-09-27  52-16  REF:34/0/0/2  E200:9/0/0/5  SDE:9/0/0/0  ISA:0/6/0/1  KESK:0/8/0/4  EKRE:0/0/0/15  IND:0/2/0/0
+    INTRO: (none)
+
+### 65. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine mõttekoja SALK poolt valimiste mõjutamisega seotud asjaolude uurimiseks“
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 251:REJ:2023-12-14  47-27  REF:30/0/0/1  E200:11/0/0/2  SDE:5/0/0/1  ISA:0/4/0/1  KESK:0/9/0/0  EKRE:0/12/0/0  IND:1/2/0/0
+    INTRO: Komisjoni eesmärgiks seatakse uurida ajakirjanduses esitatud väiteid mõttekoja SALK tegevuse kohta Riigikogu valimiste mõjutamisel.
+
+### 66. Riigikogu otsus „Eesti Vabariigi osaluse suurendamine Euroopa Nõukogu Arengupangas"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 259:FIN:2023-12-20  71-11  REF:34/0/0/0  E200:14/0/0/0  SDE:8/0/0/1  ISA:6/0/0/0  KESK:7/0/0/2  EKRE:0/10/0/2  IND:2/1/0/1
+    INTRO: Otsusega annab Riigikogu nõusoleku suurendada Eesti Vabariigi osalust Euroopa Nõukogu Arengupangas (ingl k Council of Europe Development Bank, edaspidi CEB) 9 872 000 euro võrra, millest sisse tuleb maksta 2 787 853 eurot ning sissenõutav kapital on 7 084 147 eurot.
+
+### 67. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine peaministri abikaasa osalusega äriühingu Venemaaga seotud äritegevuse asjaolude uurimiseks“
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 307:REJ:2023-12-20  51-26  REF:31/0/0/3  E200:12/0/0/2  SDE:7/0/0/2  ISA:0/5/0/1  KESK:0/7/0/3  EKRE:0/12/0/1  IND:1/2/0/1
+    INTRO: Eelnõu näeb ette moodustada Riigikogu kodu- ja töökorra seaduse § 20 alusel eraldi uurimiskomisjon juhtunu kõigi asjaolude välja uurimiseks. Uurimiskomisjoni laiapõhjalisuse tagamiseks peaks sinna kuuluma üks esindaja igast Riigikogu fraktsioonist.
+
+### 68. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele taastada noorte koolispordi toetus"
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    15 405:FIN:2024-05-29  10-40  REF:0/23/0/11  E200:0/10/0/3  SDE:0/4/0/3  ISA:0/0/0/8  KESK:6/0/0/0  EKRE:3/0/0/8  IND:1/3/0/6
+    INTRO: Eelnõuga tehakse valitsusele ettepanek töötada välja koolispordi toetuse taastamine.
+
+### 69. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele rakendada tõhusaid meetmeid kaitsmaks alaealisi kokkupuudete eest pornograafiaga“
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 409:FIN:2024-06-03  16-34  REF:0/20/0/12  E200:0/6/0/7  SDE:2/5/0/1  ISA:1/0/0/6  KESK:0/0/0/4  EKRE:12/0/0/4  IND:1/3/0/6
+    INTRO: Seletuskirjas märgitakse, et lapse õiguste konventsioon, mille osapooleks Eesti Vabariik on, paneb artiklis 3 riikidele kohustuse seada igasugustes lapsi puudutavates ettevõtmistes lapse huvid esikohale ning tagada lastele nende heaoluks vajalik kaitse, rakendades selleks muu hulgas kohaseid seadusandlikke ja administratiivseid meetmeid. Samad põhimõtted on sätestatud ka lastekaitseseaduses, mille kohaselt on riik kohustatud tegutsema laste igakülgset arengut soodustava ja lapsi toetava ühiskondliku keskkonna kujunemise nimel. Neist aluspõhimõtetest lähtudes on Eesti Vabariigis igati põhjendatult kehtestatud seaduslik kord, mille kohaselt ei tohi pornograafilise sisuga materjalid (sarnaselt alkoholile ja tubakale) olla alaealistele vabalt kättesaadavad. Täpsemalt on pornograafilise sisuga ja vägivalda või julmust propageerivate teoste leviku reguleerimise seaduse (PorTS) paragrahv 3 punktis 1 sätestatud, et pornograafilise sisuga teoste pakkumine peab olema korraldatud viisil, mis ei võimalda alaealistel selliste teostega tutvuda.
+
+### 70. Riigikogu otsus „Rahvastikukriisi lahendamise probleemkomisjoni moodustamine"
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 324:REJ:2024-10-09  47-12  REF:29/0/0/4  E200:8/0/0/3  SDE:5/0/0/1  ISA:0/1/0/4  KESK:0/0/0/7  EKRE:0/8/0/1  IND:5/3/0/5
+    INTRO: Eelnõu näeb ette moodustada rahvastikukriisi lahendamise probleemkomisjon, mille koosseisu kuulub igast fraktsioonist üks liige. Komisjoni ülesanne on kujundada Eesti rahvastikupoliitikat, et tagada eesti rahvuse, keele ja kultuuri säilimine läbi aegade.
+
+### 71. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine Rail Balticu projektiga seonduvate asjaolude uurimiseks“
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    15 460:REJ:2024-11-11  48-22  REF:31/0/0/1  E200:6/0/0/4  SDE:6/0/0/0  ISA:0/5/0/1  KESK:0/4/0/0  EKRE:0/8/0/0  IND:5/5/0/5
+    INTRO: Eelnõu näeb ette moodustada Riigikogu uurimiskomisjon, mille ülesanne on kontrollida projekti vastavust 2017. aastal Riigikogu poolt ratifitseeritud Rail Balticu lepingule; selgitada välja projekti kogueelarve, rahastamise võimalused jm; teha vajadusel Riigikogule ja valitsusele ettepanek, millisel viisil saab projektiga edasi minna. Lõpparuanne 01.12.2024.
+
+### 72. Riigikogu otsus „Eesti Vabariigi osaluse suurendamine Euroopa Rekonstruktsiooni- ja Arengupangas"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 542:REJ:2024-12-03  17-41  REF:1/22/0/8  E200:0/10/0/1  SDE:0/5/0/2  ISA:0/0/0/8  KESK:3/0/0/3  EKRE:11/0/0/0  IND:2/4/0/10
+    INTRO: Otsusega annab Riigikogu nõusoleku suurendada Eesti Vabariigi osalust Pangas 403 sissemakstava aktsia ulatuses koguväärtuses 4 030 000 eurot vastavalt panga juhatajate nõukogu 15. detsembri 2023.a resolutsioonis nr 265 märgitud tingimustele. Vabariigi Valitsust volitatakse tegema aktsiate märkimiseks vajalikke toiminguid. Otsus jõustub selle allakirjutamisel.
+
+### 73. Riigikogu otsus „Riigi 2023. aasta majandusaasta koondaruande kinnitamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 503:FIN:2024-12-04  46-25  REF:25/0/0/5  E200:11/0/0/1  SDE:5/0/0/1  ISA:0/4/0/4  KESK:0/7/0/0  EKRE:0/8/0/3  IND:5/6/0/4
+    INTRO: Riigi majandusaasta koondaruandest saab ülevaate riigieelarve eesmärkide saavutamisest, riigi finantsseisust ja -tulemusest, samuti rahavoogudest ja see võimaldab Riigikogul kontrollida valitsust.
+
+### 74. Riigikogu otsus „Kaitseväe kasutamine Eesti riigi rahvusvaheliste kohustuste täitmisel Põhja-Atlandi Lepingu Organisatsiooni või selle liikmesriigi, Euroopa Liidu või Ühinenud Rahvaste Organisatsiooni juhitaval muul rahvusvahelisel sõjalisel operatsioonil sellesse esmakordsel panustamisel"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 479:FIN:2024-12-04  50-11  REF:24/0/0/6  E200:10/0/0/2  SDE:5/0/0/1  ISA:4/0/0/4  KESK:0/0/0/7  EKRE:0/10/0/1  IND:7/1/0/8
+    INTRO: Eelnõu võimaldab kasutada kuni 100 kaitseväelast riigikaitseseaduse alusel, mille kohaselt määrab Riigikogu oma otsusega igaks aastaks osalejate piirarvu Põhja-Atlandi Lepingu Organisatsiooni (NATO) või selle liikmesriigi, Euroopa Liidu (EL) või Ühinenud Rahvaste Organisatsiooni (ÜRO) juhitavale rahvusvahelisele sõjalisele operatsioonile esmakordseks panustamiseks. Mandaadi piirmäär on sama, mis 2024. aastal. Eesti täpne panus ja selle suurus oleneb konkreetse operatsiooni vajadustest ning otsustatakse seaduse alusel.
+
+### 75. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine Nordica tegevuse lõpetamisega seonduvate asjaolude uurimiseks“
+    status: I_LUGEMINE_LOPETATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 543:REJ:2025-03-10  35-38  REF:28/1/0/4  E200:6/0/0/2  SDE:0/8/0/0  ISA:0/8/0/0  KESK:0/5/0/1  EKRE:0/9/0/0  IND:1/7/0/5
+    INTRO: Seletuskirjas märgitakse, et tulenevalt juhtimisvigade tõsidusest ning Nordicasse varasematel perioodidel suunatud märkimisväärsetest investeeringutest, on vajalik koheselt moodustada Riigikogu uurimiskomisjon. Uurimiskomisjoni enda usaldusväärsuse ja laiapõhjalisuse tagamiseks peaks sinna kuuluma igast Riigikogu fraktsioonist vähemalt üks esindaja.
+
+### 76. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine Riigikogu e-valimiste protsessi turvalisuse uurimiseks“
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    15 576:REJ:2025-04-21  48-16  REF:33/0/0/2  E200:13/0/0/0  SDE:0/0/0/7  ISA:0/0/0/7  KESK:0/6/0/1  EKRE:0/8/0/1  IND:2/2/0/11
+    INTRO: Eelnõu näeb ette uurimiskomisjoni moodustamise, mille eesmärk on analüüsida e-valimistega seotud riske ja seaduspärasust ning leida võimalikud lahendused süsteemi parandamiseks.
+
+### 77. Riigikogu otsus „Rahvahääletuse korraldamine põlevkivist elektri tootmiseküsimuses“
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    15 581:REJ:2025-05-13  41-20  REF:27/0/0/6  E200:11/0/0/1  SDE:0/0/0/6  ISA:0/1/0/6  KESK:0/6/0/1  EKRE:0/8/0/0  IND:3/5/0/8
+    INTRO: Eelnõu näeb ette panna 2025. aasta 1. augustil korraldatavale rahvahääletusele järgmine muu riigielu küsimus: „Kas Eestis tuleb loobuda põlevkivi kasutamisest energeetikas 2040. aastaks?“
+
+### 78. Riigikogu otsus „Eesti Rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjatest Eesti Rahvusringhäälingu nõukogu liikmete nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Kultuurikomisjon
+    15 643:FIN:2025-05-14  50-11  REF:31/0/0/2  E200:13/0/0/0  SDE:0/0/0/9  ISA:0/1/0/7  KESK:3/0/0/4  EKRE:0/7/0/3  IND:3/3/0/10
+    INTRO: Eelnõuga tehakse ettepanek nimetada Eesti Rahvusringhäälingu nõukogu tunnustatud eksperdist liikmeteks Paavo Nõgene ja Raul Rebane. Nõukogu ekspertidest uute liikmete nimetamine tuleneb asjaolust, et 2020. aastal nõukogu liikmeteks nimetatud Peeter Espaki ja Viktor Trasbergi volitused lõpevad 27. mail. Kahe ülejäänud asjatundjast liikme, nõukogu esimehe Rein Veidemanni ja Sulev Valneri volitused algasid 2022. aastal ja kestavad 2027. aastani. Rahvusringhäälingu nõukokku kuulub üks esindaja igast Riigikogu fraktsioonist Riigikogu koosseisu volituste lõppemiseni ning neli asjatundjat rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjate hulgast, kelle volituste tähtaeg on viis aastat.
+
+### 79. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele"
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon
+    15 630:FIN:2025-06-18  18-46  REF:0/31/0/3  E200:0/13/0/0  SDE:5/0/0/2  ISA:1/0/0/6  KESK:5/0/0/2  EKRE:0/0/0/7  IND:7/2/0/7
+    INTRO: Sotsiaaldemokraatliku Erakonna fraktsiooni esitatud Riigikogu otsuse eelnõu teeb Vabariigi Valitsusele ettepaneku töötada välja pettuste vastane tegevuskava, et võidelda järjest keerukamaks ja laialdasemaks muutuva pettuselaine vastu.
+
+### 80. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine Kaitseministeeriumi valitsemisala rahakasutuse kontrollimiseks"
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon, Tanel Kiik, Jaak Aab, Andre Hanimägi, Züleyxa Izmailova
+    15 714:REJ:2025-11-13  43-17  REF:32/0/0/5  E200:9/0/0/4  SDE:0/7/0/2  ISA:0/5/0/3  KESK:0/0/0/7  EKRE:0/0/0/10  IND:2/5/0/9
+    INTRO: Eelnõuga nähakse ette moodustada erakondade ülene Riigikogu uurimiskomisjon Kaitseministeeriumi valitsemisala rahakasutuse kontrollimiseks. Komisjoni kuulub igast fraktsioonist üks liige. Komisjoni ülesanne on selgitada välja Kaitseministeeriumi valitsemisalas ilmnenud rahakasutuse alaste süsteemsete puuduste ulatus ja põhjused ning teha ettepanekud olukorra parandamiseks, et taastada maksumaksjate usaldus kaitsevaldkonna suhtes. Komisjoni moodustamine on oluline, et Kaitseministeeriumi rahakasutuse osas tõusetunud küsitavused ei mõjutaks negatiivselt Eesti inimeste kaitsetahet ning valmisolekut riigikaitsesse panustada.
+
+### 81. Riigikogu otsus „Riigi 2024. aasta majandusaasta koondaruande kinnitamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 720:FIN:2025-12-03  49-12  REF:34/0/0/3  E200:9/0/0/4  SDE:1/0/0/6  ISA:0/4/0/2  KESK:0/3/0/3  EKRE:2/2/0/4  IND:3/3/0/10
+    INTRO: Koondaruanne annab ülevaate riigieelarves seatud eesmärkide saavutamisest, riigi finantsseisundist, finantstulemusest ja rahavoogudest ning võimaldada Riigikogul kontrollida valitsuse tegevust. Valitsus saab võimaluse selgitada oma tegevust aruandeaastal ja esitada Riigikogule informatsiooni uute eelarveliste otsuste tegemiseks. Riigi majandusaasta koondaruande juurde kuulub Riigikontrolli kontrolliaruanne.
+
+### 82. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine politseijuhtide kriminaalmenetluse ja sellele eelnenud Kaitsepolitseiameti tegevuse õigusriigi põhimõtetele vastavuse uurimiseks“
+    status: TAGASI_LYKATUD | by: Urmas Reinsalu, Helir-Valdor Seeder, Aivar Kokk, Andres Metsoja, Lauri Laats, Andrei Korobeinik, Mart Maastik, Kalle Grünthal, Jaak Valge, Kersti Sarapuu, Aleks
+    15 790:REJ:2026-03-18  44-14  REF:34/0/0/2  E200:9/0/0/3  SDE:0/0/0/8  ISA:0/4/0/1  KESK:0/4/0/2  EKRE:0/0/0/9  IND:1/6/0/10
+    INTRO: Eelnõu näeb ette moodustada Riigikogu uurimiskomisjon politseijuhtide kriminaalmenetluse ja sellele eelnenud Kaitsepolitseiameti tegevuse õigusriigi põhimõtetele vastavuse uurimiseks. Komisjon moodustatakse fraktsioonide võrdse esindatuse printsiibist lähtudes selliselt, et iga fraktsioon määrab sinna ühe esindaja. Komisjoni ülesandeks on selgitada välja ja anda hinnang, kas Elmar Vaherile, Eerik Heldnale ja Aivar Alaverele süüdistuse esitamine ja selle kaitsmine läbi kolme kohtuastme oli õiglane ning kooskõlas õigusriigi põhimõtetega.
+
+### 83. Riigikogu otsus „Riigimetsa Majandamise Keskuse nõukogu liikme tagasikutsumine ja uue liikme nimetamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Keskkonnakomisjon
+    15 852:FIN:2026-03-24  43-15  REF:31/0/0/6  E200:10/0/0/0  SDE:0/6/0/2  ISA:0/3/0/5  KESK:0/0/0/5  EKRE:0/1/0/2  IND:2/5/1/7
+    INTRO: Eelnõu näeb ette kutsuda Riigimetsa Majandamise Keskuse nõukogust tagasi Riigikogu liige Anti Allas ning nimetada Riigimetsa Majandamise Keskuse nõukogu liikmeks Riigikogu liige Diana Ingerainen.
+
+### 84. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine välisriikide Eesti huvide vastase mõjutustegevuse, selle rahastamise viiside ning sellega seotud riskide uurimiseks“
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 803:REJ:2026-04-09  28-15  REF:20/0/0/9  E200:7/0/0/2  SDE:0/0/0/8  ISA:0/0/0/4  KESK:0/5/0/1  EKRE:0/10/0/0  IND:1/0/0/10
+    INTRO: Eelnõu kohaselt moodustatakse Riigikogu uurimiskomisjon, mille ülesandeks on süstemaatiliselt välja selgitada ja analüüsida välisriikide Eesti huvide vastast mõjutustegevust, selle rahastamise viise, seotust Eesti avaliku sektoriga ning erinevaid propagandaprojekte koos nendega kaasnevate riskidega. Algatajate hinnangul on välisriikide Eesti huvide vastane mõjutustegevus osa laiematest strateegiatest, mille eesmärk on nõrgendada Eesti riigi julgeolekut ja vastupanuvõimet. Selline tegevus on suunatud Eesti elanikkonna ja ühiskondliku sidususe vastu ning levitab narratiive, mis kahjustavad Eesti riiki ja tema liitlasi.
+
+### 85. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine kaitsevaldkonna finantsjuhtimise, lepinguliste kohustuste ja riigivara haldamise asjaolude uurimiseks“
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon, Tanel Kiik, Andre Hanimägi, Ester Karuse
+    15 985:REJ:2026-09-23  48-41  REF:34/0/0/1  E200:12/0/0/0  SDE:0/8/0/0  ISA:0/6/0/2  KESK:0/6/0/0  EKRE:0/9/0/0  IND:2/12/0/5
+    INTRO: Eelnõu näeb ette moodustada erakondade ülene uurimiskomisjon kaitsevaldkonna finantsjuhtimise, lepinguliste kohustuste ja riigivara haldamise asjaolude uurimiseks. Komisjon moodustatakse Riigikogus esindatud erakondade võrdse esindatuse printsiibist lähtudes. Sellest tulenevalt kuulub komisjoni igast fraktsioonist üks liige. Uurimiskomisjoni moodustamise eesmärk selgitada välja Riigikontrolli poolt Kaitseministeeriumi valitsemisalas tuvastatud tõsiste puuduste asjaolud ja põhjused ning teostada parlamentaarset kontrolli riigi raha ja vara kasutamise üle.
+
+### 86. Riigikogu otsus „Eesti Rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjatest Eesti Rahvusringhäälingu nõukogu liikmete nimetamine"
+    status: SAADETUD_RT | by: Kultuurikomisjon
+    15 1027:FIN:2026-09-30  58-24  REF:36/0/0/0  E200:12/0/0/0  SDE:5/0/0/4  ISA:0/7/0/1  KESK:0/4/0/0  EKRE:0/6/0/1  IND:5/7/0/7
+    INTRO: Kultuurikomisjon otsustas teha Riigikogule ettepaneku nimetada uuteks ERR-i tegevusvaldkonna tunnustatud asjatundjatest nõukogu liikmeteks Veronika Kalmus, Merit Kopli ja Marek Tamm. Kandidaatide valikul peeti eelkõige oluliseks nende erialast pädevust, sõltumatust ja usaldusväärsust ning ERR-i tegevusvaldkonna seisukohalt oluliste teadmiste ja kogemuste olemasolu. Seaduse kohaselt koosneb ERR-i nõukogu Riigikogu liikmetest ja rahvusringhäälingu tegevusvaldkonna tunnustatud asjatundjatest. Seadusemuudatuste tulemusena peab ERR-i tegevusvaldkonna tunnustatud asjatundjate hulgast nimetatavate liikmete arv olema ühe liikme võrra suurem kui Riigikogus esindatud fraktsioonide arv. Juhtivkomisjoniks määrati kultuurikomisjon.
+

@@ -1,0 +1,734 @@
+=== car_tax  [taxes/econ+]  Automaks tuleks kaotada.
+    INFO: Mootorsõidukimaksu seadus võeti vastu 2024. aastal. See maksustab sõiduautode registreerimise ja omamise. Opositsioon on esitanud mitu eelnõu maksu kaotamiseks, koalitsioon on need tagasi lükanud.
+  - FIN 2024-07-29 #364 54-28 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Mootorsõidukimaksu seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga kehtestatakse 2025. aastast mootorsõidukimaks, millega soovitakse suunata inimesi kasutama vähem saastavamaid sõidukeid. Mootorsõidukimaks hakkab koosnema kahest osast. Esiteks osast, mida tasub mootorsõidukiomanik iga-aastaselt liiklusregistris registreeritud sõidukitelt. Sõiduautode mootorsõidukimaksu määr hakkab koosnema baasosast, CO2 eriheite osast ja täismassi osast. Teiseks kehtestatakse mootorsõiduki registreerimistasu, mida makstakse sõiduautode ja kaubikute liiklusregistris registreerimise eel. Registreerimistasuga soovitakse mõjutada tulevasi autoostu otsuseid. Registreerimistasu valemis on CO2 osakaal suurem, et soodustada vähemsaastavate sõidukite ostmist. Registreerimistasu suurust hakkab ka mõjutama sõiduki vanus. Vanusevähendus väheneb lineaarselt iga aastaga kuni mootorsõiduki esmase registreerimise kuupäevast möödub 15 aastast, pärast mida on vanusekoefitsient 0,20. Mootorsõidukimaksu kogub maksu- ja tolliamet. Registreerimistasu hakkab koguma transpordiamet ja see tasutakse hiljemalt mootorsõiduki registrikande tegemise eel ja see on kande tegemise eelduseks.
+  - REJ 2024-11-06 #488 48-28 agree=against | status: TAGASI_LYKATUD
+    TITLE: Mootorsõidukimaksu seaduse kehtetuks tunnistamise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on mootorsõidukimaksu seaduse kehtetuks tunnistamine, et välistada selle maksu jõustamine Eestis.
+
+=== security_tax  [taxes/econ-]  Kaitsekulude kasvu tuleks rahastada maksutõusudega (nt julgeolekumaks).
+    INFO: Julgeolekumaksu seadus (2024) nägi ette ajutise lisamaksu tulule ja ettevõtete kasumile, et rahastada kaitsekulude kasvu. Hiljem kaotati tulumaksu osa koos maksuküüru kaotamisega.
+  - FIN 2024-12-11 #512 53-27 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Julgeolekumaksu seadus
+    BY: Vabariigi Valitsus
+    INTRO: Kuni 2028. aasta lõpuni kehtestatakse Eesti kaitsevõime arendamiseks ja julgeolekuinvesteeringuteks vahendite saamiseks julgeolekumaks. Julgeolekumaks koosneb kolmest osast: 2% käibelt alates 1. juulist 2025; 2% füüsiliste isikute tuludelt alates 1. jaanuarist 2026; 2% ettevõtete kasumilt alates 1. jaanuarist 2026.
+  - REJ 2025-05-07 #595 39-9 agree=for | status: TAGASI_LYKATUD
+    TITLE: Julgeolekumaksu seaduse kehtetuks tunnistamise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Seletuskirjas märgitakse, et arvestades Eesti majanduse hetkeolukorda, mida iseloomustab sügav majanduslangus ja selle jätkumine, on julgeolekumaksu kehtestamine olnud sotsiaalselt ebaõiglane ning ebaproportsionaalne koormus ühiskonna kõige haavatavamatele gruppidele.
+
+=== vat_hike  [taxes/econ-]  Käibemaksu tõstmine oli riigieelarve tasakaalustamiseks õigustatud.
+    INFO: 2023. aastal otsustati tõsta käibemaksu 20%-lt 22%-le alates 2024. aastast, et vähendada eelarvepuudujääki.
+  - FIN 2023-06-19 #147 59-35 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Käibemaksuseaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Käibemaksuseaduse muutmise seaduse eelnõu kohaselt kavandatakse alates 2024. aasta 1. jaanuarist kehtestada käibemaksu standardmääraks 22 protsenti senise 20 protsendi asemel ja alates 2025. aasta 1. jaanuarist tunnistada kehtetuks majutusele kehtiv soodusmäär 9 protsenti.
+
+=== tax_peace  [taxes/econ+]  Hiljutised maksutõusud (käibemaks, tulumaks, kasumimaks) tuleks tühistada.
+    INFO: Isamaa „maksurahu“ eelnõud nägid ette tühistada käibemaksu ja tulumaksu tõusu 2 protsendipunkti võrra ning ettevõtete kasumimaksu. Mõlemad lükati esimesel lugemisel tagasi.
+  - REJ 2025-05-21 #607 44-14 agree=against | status: TAGASI_LYKATUD
+    TITLE: Maksurahu kehtestamise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu näeb ette vastuvõetud rea maksutõusude kehtetuks tunnistamise, et seeläbi kasvatada Eesti ettevõtete konkurentsivõimet ning suurendada elanikkonna majanduslikku kindlustunnet. Eelnõuga nähakse ette tunnistada kehtetuks käibemaksu tõstmine 2-protsendipunkti võrra, füüsilise isiku tulu maksustamise tõstmine 2-protsendipunkti võrra, ettevõtetele kasumimaks ja maksuvaba tulu arvestamise uus süsteem.
+  - REJ 2025-11-13 #680 40-8 agree=against | status: TAGASI_LYKATUD
+    TITLE: Maksurahu kehtestamise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on läbi maksukoormuse alandamise pöörata Eesti majandus uuesti kasvule. Selleks näeb eelnõu ette mitme maksutõusu kehtetuks tunnistamise, et seeläbi kasvatada Eesti ettevõtete konkurentsivõimet ning suurendada elanikkonna majanduslikku kindlustunnet.
+
+=== food_vat  [taxes/econ-]  Toidukaupadele peaks kehtima madalam käibemaks.
+    INFO: Opositsioon on korduvalt teinud valitsusele ettepaneku langetada toidu käibemaksu (5% või 9%). Koalitsioon ei ole ettepanekuid toetanud, viidates kulule eelarvele ja sellele, et soodustus ei jõua alati hindadesse.
+  - FIN 2024-03-13 #272 20-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele toiduainete ja ravimite käibemaksu langetamiseks 5-le protsendile“
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele ettepanek langetada 5-le protsendile toidukaupade (välja arvatud alkohol) käibemaks. Samuti tehakse ettepanek langetada 5-le protsendile ravimite käibemaks.
+  - FIN 2024-05-29 #406 12-2 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele kodumaiste puu- ja juurviljade käibemaksu langetamiseks 5-le protsendile"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse ettepanek alandada just kodumaiste puu- ja juurviljade käibemaksu. Antud tootegruppide soodustamine suunab inimesi tervislikemate toodete tarbimisele ja parendab seeläbi ka tervislikke toitumisharjumusi.
+  - FIN 2024-11-07 #492 15-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele toiduainete käibemaksu langetamiseks 5-le protsendile"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse ettepanek langetada 5-le protsendile toidukaupade, jookide ja muude selliste inimestele tarbimiseks mõeldud toorainete (välja arvatud alkohol ja tubakatooted) ja nende valmistamiseks või säilitamiseks kasutatavate maitseainete, säilitusainete, värv- ja muude lisaainete käibemaks. Samuti tehakse ettepanek langetada 5-le protsendile sööda- ja segasööda ning nende valmistamiseks kasutatavate tooraine- ja lisaaine, loomade toiduainena kasutatavate tööstuse jäätmed ning sööda tooraine käibemaks. Veel tehakse ettepanek langetada 5-le protsendile ka restorani- ja toitlustusteenuste käibemaks.
+  - FIN 2025-12-11 #672 19-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele toiduainete käibemaksu langetamiseks 9-le protsendile"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse ettepanek langetada 9-le protsendile põhitoidugruppide käibemaks – juur- ja köögiviljad, piima-, liha-, teravilja- ning kalatooted.
+  - FIN 2026-03-18 #783 29-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele toiduainete käibemaksu langetamiseks 9-le protsendile"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Käibemaksu alandamine aitaks vähendada toiduainete lõpphinda, muutes esmatarbekaupade ostmise taskukohasemaks.
+
+=== bank_tax  [taxes/econ-]  Pankadele tuleks kehtestada ajutine solidaarsusmaks.
+    INFO: Keskerakond on korduvalt teinud ettepaneku maksustada pankade kõrgeid kasumeid ajutise solidaarsusmaksuga. Ettepanekud ei saanud Riigikogus toetust.
+  - FIN 2024-05-08 #367 14-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele pangandussektori ajutise solidaarsusmaksu kehtestamise kohta"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga soovitakse reageerida praegusele keerulisele majanduslikule olukorrale. Solidaarsusmaksu kehtestamine on üks viis, kuidas tagada täiendavaid vahendeid majandusliku stabiilsuse ja sotsiaalse heaolu tagamiseks Eestis.
+  - FIN 2024-10-22 #487 19-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele pangandussektori ajutise solidaarsusmaksu kehtestamise kohta"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele ettepanek töötada välja seaduse eelnõu, millega kehtestatakse ajutine solidaarsusmaks Eesti pangandussektorile aastateks 2025–2027.
+  - FIN 2025-02-18 #535 10-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele pangandussektori ajutise solidaarsusmaksu kehtestamise kohta"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele ettepanek töötada välja seaduse eelnõu, millega kehtestatakse ajutine solidaarsusmaks Eesti pangandussektorile aastateks 2025–2027.
+  - FIN 2026-01-21 #746 15-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele pangandussektori ajutise solidaarsusmaksu kehtestamise kohta"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele ettepanek töötada välja seaduseelnõu, millega kehtestatakse ajutine solidaarsusmaks Eesti pangandussektorile aastateks 2026–2028. Maksu määr oleks 30% panga aastasest kasumist. Juhul, kui pank lõpetab majandusaasta kahjumiga, väheneb järgneva aasta solidaarsusmaks vastavalt kahjumi määrale.
+
+=== progressive_tax  [taxes/econ-]  Suurema sissetulekuga inimesed peaksid maksma suuremat tulumaksuprotsenti.
+    INFO: Eestis on ühetaoline tulumaks. Keskerakond tegi 2026. aastal ettepaneku astmelise tulumaksu kehtestamiseks. 2025. aastal kaotati „maksuküür“, mis tähendab, et kõik saavad sama maksuvaba tulu – see vähendas suurema sissetulekuga inimeste maksukoormust.
+  - FIN 2026-03-18 #745 17-1 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele õiglase astmelise tulumaksu kehtestamise kohta"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele ettepanek töötada välja seaduseelnõu, millega kehtestatakse Eestis astmeline tulumaks alates 1. juulist 2026. Eelnõu kohaselt asendatakse senine ühetaoline tulumaksusüsteem astmelise süsteemiga. Tulumaksu astmed ja määrad määratakse selliselt, et madalama sissetulekuga isikute maksukoormus väheneks, samas kui kõrgema sissetulekuga isikute panus suureneks.
+  - FIN 2025-06-18 #645 46-33 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Ettevõtlustulu lihtsustatud maksustamise seaduse ja tulumaksuseaduse muutmise ning julgeolekumaksu seaduse kehtetuks tunnistamise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu kohaselt kaotatakse algselt kuni 2028. aastani kavandatud julgeolekumaks, sealhulgas nii ettevõtte kasumimaks kui füüsiliste isikute maksustamine alates esimesest eurost. Muudatus lähtub eesmärgist tagada riigi kaitsekulude rahastamiseks stabiilne, milleks tõstetakse kaitsevõime pikaajaliseks tugevdamiseks alates 2026. aastast üldist tulumaksumäära 24%-ni ja ettevõtlustulu maksumäära 22%-ni. Jõusse jääb käibemaksumäära tõstmine 2025. aasta juulist 24%-ni, mis muutub tähtajatuks. Ettevõtete tulumaksus tuuakse tagasi lihtne, ühetaoline ja ettevõtjasõbralikum lahendus, kus ettevõtted maksavad tulumaksu üksnes jaotatud kasumilt, mitte jooksvalt kasumilt. See hoogustab nii ettevõtlust kui majanduskasvu.
+
+=== land_tax_home  [taxes/econ+]  Kodualune maa peaks olema maamaksust vabastatud.
+    INFO: 2024. aastal anti omavalitsustele suurem õigus maamaksu määrata ja kodualuse maa riiklik maksuvabastus kaotati. Isamaa eelnõud vabastuse taastamiseks ja maamaksu tõusu tagasipööramiseks lükati tagasi.
+  - FIN 2024-06-19 #437 56-20 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Maamaksuseaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu muudatused suurendavad kohalike omavalitsuste (KOV) otsustusvõimalusi maamaksu määramisel. Praegu on KOVide maksuautonoomia ebapiisav, mistõttu on Eesti KOVid suures sõltuvuses keskvalitsuse rahastamise otsustest. See sunnib KOVe ära ootama riigipoolsed rahastamise otsused eelarvete tegemisel ning pärsib pikemaajalist planeerimist kohaliku elu korraldamisel. KOVi tasandi maksuautonoomia võimaldab kogukonnal leida tasakaalu teenuste taseme ja maksudega panustamise vahel. See tähendab, et kogukonnas saab kokku leppida, mida ollakse nõus maksma mingi teenuse kättesaadavuse või kvaliteedi tõstmise eest.
+  - REJ 2025-04-16 #582 44-12 agree=against | status: TAGASI_LYKATUD
+    TITLE: Maamaksuseadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on maamaksutõusu regulatsiooni tagasipööramine. Eelnõuga soovitakse kehtestada maamaksuseaduse suuresti 1. jaanuaril 2024. aastal kehtinud redaktsioon koos tollal kehtinud maksumääradega ja maksusoodustustega.
+  - REJ 2025-11-13 #721 47-9 agree=against | status: TAGASI_LYKATUD
+    TITLE: Maamaksuseaduse muutmise seadus kodualuse maa maksuvabastuse taastamiseks
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu näeb ette koduomanikele kodualuse maa riikliku maksuvabastuse taastamise, et tagada koduomanikele maamaksuküsimuses kindlustunne.
+  - REJ 2026-03-18 #792 42-9 agree=against | status: TAGASI_LYKATUD
+    TITLE: Maamaksuseaduse muutmise seadus kodualuse maa maksuvabastuse taastamiseks
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu näeb ette kodualuse maa maksuvabastuse riikliku regulatsiooni taastamise, et tagada koduomanikele kindlustunne ja mitte halvendada nende elujärge.
+
+=== fuel_excise  [taxes/econ+]  Kütuse hinnatõusu leevendamiseks tuleks kütuseaktsiisi langetada.
+    INFO: Isamaa ja Keskerakond on teinud ettepanekuid jätta ära kütuse aktsiisitõusud või langetada diislikütuse aktsiisi ajutiselt ELi miinimumini. Koalitsioon lükkas need tagasi.
+  - REJ 2025-06-04 #627 42-9 agree=against | status: TAGASI_LYKATUD
+    TITLE: Energiakandjate aktsiisitõusude kehtetuks tunnistamise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu näeb ette tunnistada kehtetuks eesseisvad vedelgaasi, diislikütuse, põlevkivikütteõli, maagaasi, mootori maagaasi, elektrienergia, pliivaba bensiini ja teiste pliivaba bensiini aktsiisimääraga samaväärselt maksustatud kütuste aktsiisitõusud.
+  - FIN 2026-05-11 #842 10-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele töötada välja kütuse hinnatõusu leevendamise meetmed"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Valitsusele tehakse ettepanek alandada mootorikütustele rakendatav käibemaksumäär 13 protsendile üheks aastaks ja jätta ära 1. mail jõustuma planeeritud kütuseaktsiisi tõus mitmetele kütuseliikidele.
+  - REJ 2026-05-13 #868 36-10 agree=against | status: TAGASI_LYKATUD
+    TITLE: Diislikütuse aktsiisi tähtajalise langetamise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu näeb ette vähendada kütusehindade järsu tõusu mõju ja langetada diislikütuse aktsiisi kolmeks kuuks Euroopa liidu miinimummäärani 330 eurot 1000 liitri diislikütuse kohta.
+
+=== sugar_tax  [health/econ-]  Magusatele jookidele tuleks kehtestada maks.
+    INFO: Valitsus esitas 2024. aastal magusa joogi maksu eelnõu, et vähendada suhkru tarbimist. Opositsiooni ettepanek see esimesel lugemisel tagasi lükata ei läinud läbi, kuid seadust lõpuks vastu ei võetud.
+  - REJ 2024-05-02 #418 22-51 agree=against | status: TAGASI_VOETUD
+    TITLE: Magusa joogi maksu seadus
+    BY: Vabariigi Valitsus
+    INTRO: Seletuskirjas märgitakse, et magusa joogi maksu eesmärk on vähendada magusates jookides suhkru kogust ja magusainete kasutamist, et suunata elanikke tarbima väiksema suhkrusisaldusega või suhkru ja magusaineta jooke. Kehtestatav maks suunab tootjaid jookide magustamiseks lisama vähem suhkruid ja magusaineid.
+
+=== cut_spending  [taxes/econ+]  Riik peaks eelarve tasakaalustamiseks eelkõige kärpima valitsemiskulusid, mitte tõstma makse.
+    INFO: Opositsioon tegi 2025. ja 2026. aastal ettepaneku esitada negatiivne lisaeelarve, et vähendada valitsemiskulusid. Koalitsioon ettepanekuid ei toetanud.
+  - FIN 2025-05-14 #608 14-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele esitada negatiivne lisaeelarve seaduse eelnõu valitsemiskulude vähendamiseks 2025. aastal“
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu näeb ette teha valitsusele ettepanek esitada negatiivne lisaeelarve seaduse eelnõu vähemalt 300 miljoni euro ulatuses riigi valitsemiskulude vähendamiseks 2025. aastal, kusjuures ei vähendata riigikaitsekulusid, õpetajate, politseinike ja päästetöötajate töötasusid.
+  - FIN 2026-06-03 #884 6-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele esitada negatiivne lisaeelarve seaduse eelnõu valitsemiskulude vähendamiseks 2026. aastal“
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele ettepanek esitada negatiivne lisaeelarve mahus vähemalt 300 miljonit eurot, et vähendada riigi valitsemiskulusid 2026. aastal.
+
+=== flexible_work  [work/econ+]  Seadus peaks lubama paindlikke tööaja kokkuleppeid, kus töötunnid nädalati kõiguvad.
+    INFO: Töölepingu seaduse muudatus lubab sõlmida kokkuleppe, kus töötaja teeb lisaks kokkulepitud minimaalsetele tundidele soovi korral lisatunde (vähemalt 1,2-kordse miinimumtunnitasuga). Toetajate sõnul suurendab see paindlikkust, vastaste sõnul vähendab töötaja kindlustunnet.
+  - FIN 2026-01-28 #602 44-23 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Töölepingu seaduse ja teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga luuakse tööandjale ja töötajale võimalus sõlmida paindliku tööaja kokkuleppeid. Paindliku tööaja kokkulepe võimaldab töötajal lisaks kokkulepitud töötundidele teha soovi korral lisatunde kuni täistööajanormi täitumiseni. Nähakse ette tingimused, mis peavad olema paindliku tööaja kokkuleppe sõlmimiseks täidetud, näiteks kirjalik vorm, töötaja tunnitasu on vähemalt 1,2-kordne tunnitasu alammäär, tööaeg vähemalt 10 tundi 7-päevase ajavahemiku jooksul jne. Muudatused võimaldavad pakkuda nii tööandjale kui ka töötajale senisest paindlikumat töökorraldust ning tulla neil paremini toime tingimustes, kus tööandja töömahu- ja tööjõuvajadus kõiguvad ning töötaja töö tegemise võimalus ja valmisolek periooditi erineb. Oluline eesmärk on vähendada tööandjate soovi sõlmida töölepingu kõrval teisi võlaõiguslikke lepinguid nagu töövõtuleping või käsundusleping, mis ei taga töötajatele piisavaid sotsiaalseid tagatisi ja vajalikku tööalast kaitset.
+
+=== unemployment  [work/econ+]  Töötu hüvitis peaks sõltuma sellest, kas inimene on enne töötanud.
+    INFO: 2025. aasta seadusega kaotati töötutoetus. Selle asemel makstakse baasmääras hüvitist neile, kes on viimase 36 kuu jooksul töötanud vähemalt 8 kuud, ning sissetulekupõhist hüvitist nagu varem.
+  - FIN 2025-05-14 #519 49-28 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Töötuskindlustuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu kohaselt lõpetatakse töötutoetuse maksmine. Edaspidi makstakse töö kaotuse korral registreeritud töötule kas sissetulekupõhist töötuskindlustushüvitist või uut eelnõuga loodavat baasmääras töötuskindlustushüvitist. Senine töötuskindlustushüvitis nimetatakse ümber sissetulekupõhiseks töötuskindlustushüvitiseks ja selle saamise tingimusi ei muudeta. Baasmääras töötuskindlustushüvitis määratakse isikule, kes on enne töötuna arvele võtmisele eelnenud 36 kuu jooksul töötanud vähemalt 8 kuud. Hüvitist makstakse kuni 180 päeva ja hüvitise suurus on kõigile sama, 50% eelneva kalendriaasta töötasu alammäärast (2024. a oleks hüvitise suurus 374,50 eurot kuus). Inimesed, kes nendele nõuetele ei vasta, saavad KOVilt taotleda toimetulekutoetust. Prognoosi kohaselt kasvavad seaduse rakendamisel kulud 2026. aastal 2,3 miljoni euro võrra, sest samaaegselt makstakse enne 2026. aastal määratud töötutoetusi ja uue süsteemi järgi määratud baasmääras töötuskindlustushüvitist. Aastatel 2027 ja 2028 tekib kulude kokkuhoid, vastavalt ca 23,2 ja ca 25,3 miljonit eurot. Muudatused jõustuvad 1. jaanuaril 2026. Lisaks lahendatakse õiguskantsleri tõstatatud probleem, et kehtiv kord lubab kuni 24-aastasele perest eraldi elavale õppurile maksta toimetulekutoetust üksnes juhul, kui tema perekonnale määrati toimetulekutoetus eelmisel või jooksval kuul. Samuti nähakse ette võimalus maksta erandina toimetulekutoetust kuni 24-aastastele perest eraldi elavatele õpilastele ja üliõpilastele, kui nende suhted pereliikmetega on katkenud või vanematel puudub võimekus oma lapsi toetada. Menetluse käigus tegi sotsiaalkomisjon muudatusettepaneku, millega viiakse töövõimetoetuse seadus põhiseadusega kooskõlla. 2024. aasta 6. juunil toimus täiskogus õiguskantsleri ettepaneku arutelu, täiskogu toetas õiguskantsleri ettepanekut ning sotsiaalkomisjon sai ülesande algatada eelnõu töövõimetoetuse seaduse põhiseadusega kooskõlla viimiseks. Muudatusettepanekuga lisatakse töövõimetoetuse suuruse arvutamise erandite hulka võimalus hõlmata ka olukord, kus isikule makstakse ühes kalendrikuus välja nii eelmise kuu töötasu kui ka töölepingu või teenistussuhte lõppemisel samal kuul teenitud töötasu, mis oleks tavapäraselt (st kui töölepingut või teenistussuhet ei oleks lõpetatud) makstud välja järgmisel kuul. Inimene saab taotleda töövõimetoetuse ümberarvutamist juhul, kui tõendab töötukassale, et tema sissetulekud ületavad 90-kordset päevamäära seetõttu, et talle on ühes kalendrikuus makstud nii eelmise kuu töötasu kui ka töölepingu lõppemise tõttu samal kuul teenitud, kuid veel maksmata töötasu. Töövõimetoetuse ümberarvutamiseks tuleb esitada töötukassale avaldus ja tööandja tõend, kus on näha saadud tasud ja tasude liik, ning väljavõtte töölepingust, kus on näha kokkulepitud töötasu saamise aeg.
+
+=== industry_energy  [work/climate+]  Suurtele energiamahukatele ettevõtetele tuleks taastuvenergia tasu vähendada, et hoida nende konkurentsivõimet.
+    INFO: 2026. aasta muudatusega maksavad ettevõtted, kelle elektritarbimine ületab 1 GWh aastas (umbes 80 ettevõtet), taastuvenergia tasu 75–85% väiksemas määras.
+  - FIN 2026-04-08 #787 52-10 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Elektrituruseaduse, alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning tulumaksuseaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Seadust muudetakse, et vähendada taastuvenergia tasu energiamahukatele ettevõtetele ja parandada Eesti tööstussektori konkurentsivõimet ning soodustada investeeringuid. Energia on paljude tööstusettevõtete üks suurimaid kulusid ja hinnalangus aitab muuta Eesti ettevõtete tooted konkurentsivõimelisemaks nii kodu- kui välisturgudel. Muudatuse kohaselt saavad alates 1. jaanuarist 2026 ettevõtted, kelle aastane elektritarbimine ületab 1 GWh, maksta taastuvenergia tasu senisest madalamas määras. Eestis on selliseid ettevõtteid ligikaudu 80. Soodustus ulatub sõltuvalt sektorist 75–85 protsendini, mis tähendab keskmiselt 6,8 eurot vähem iga tarbitud MWh kohta. Suurim mõju on puidu- ja paberitööstusele, toiduainetetööstusele ning keemiatööstusele. Soodustus rakendub tagasiulatuvalt, hüvitamine toimub Eleringi kaudu ning see on seotud tingimustega: ettevõte peab kasutama energiajuhtimissüsteeme või -auditeid ning soodustus seotakse järk-järgult pikaajaliste taastuvenergia otselepingute olemasoluga. Nii tagatakse, et toetus jõuab vaid nende ettevõteteni, kes parandavad süsteemselt energiatõhusust ja vähendavad heitkoguseid. Meetme aastane kulu on ligikaudu 9 miljonit eurot, see kaetakse riigieelarvest ning puudujääk taastuvenergia tasus kompenseeritakse EL kasvuhoonegaaside kauplemissüsteemi tuludest. Muudatus ei too kaasa taastuvenergia tasu tõusu teistele tarbijatele. Eelnõu rakendamine eeldab Euroopa Komisjoni riigiabi luba.
+
+=== easter_monday  [work/None]  Ülestõusmispühade teine püha (lihavõtteesmaspäev) peaks olema riigipüha ja puhkepäev.
+    INFO: Keskerakond ja EKRE esitasid 2024. aastal eelnõud, et lisada riigipühade hulka lihavõtteesmaspäev. EKRE eelnõu oleks andnud ka lisapuhkepäeva, kui riigipüha langeb nädalavahetusele. Mõlemad lükati tagasi.
+  - REJ 2024-09-10 #402 48-12 agree=against | status: TAGASI_LYKATUD
+    TITLE: Pühade ja tähtpäevade seaduse § 2 muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga täiendatakse pühade ja tähtpäevade seaduses sätteid, millega lisatakse riigipühade hulka ülestõusmispühade teine püha. Eelnõu jõustumisel suureneks riigipühade arv Eestis kaheteistkümneni. Ülestõusmispühade teine püha järgneb esimesele pühale, mis tähendab, et see langeb alati esmaspäevale.
+  - REJ 2024-11-11 #453 43-24 agree=against | status: TAGASI_LYKATUD
+    TITLE: Pühade ja tähtpäevade seaduse muutmise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Käesoleva eelnõuga täiendatakse pühade ja tähtpäevade seadust sättega, mis muudab ülestõusmispühade 2. püha riigipühaks ja puhkepäevaks ning annab lisapuhkepäeva, kui rahvuspüha või riigipüha langeb nädalavahetusele. Seaduse vastuvõtmiseks on vajalik Riigikogu lihthäälteenamus.
+
+=== family_benefits  [family/econ-]  Lasterikaste perede toetusi ei oleks tohtinud kärpida.
+    INFO: 2023. aastal vähendati eelarve tasakaalustamiseks lasterikka pere toetust, mida oli 2022. aastal oluliselt tõstetud.
+  - FIN 2023-06-14 #17 56-37 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Perehüvitiste seaduse ning perehüvitiste seaduse, perekonnaseaduse ja töölepingu seaduse muutmise seaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu kohaselt suureneb alates 1. jaanuarist 2024 elatisabi, mida riik maksab lapsele juhul, kui elatist maksma kohustatud vanem elatist ei maksa või ei tee seda vajalikus mahus, 100 eurolt 200 eurole kuus. Eesti ühe vanemaga pered on võrreldes teiste peretüüpidega suurimas vaesuses – kolmandik üksikvanema leibkondadest elab suhtelises vaesuses. Elatisabi suurendamisega tagatakse peredele lapse ülalpidamiskulude suurusega paremas vastavuses toetus, mis aitab kaasa vaesuse ennetamisele ja leevendamisele. Alates 1. jaanuarist 2024 on lasterikka pere toetuse suurus 3–6 lapse puhul 450 eurot kuus ning 7 ja enama lapse puhul 650 eurot kuus. Vaatamata planeeritavatele muudatustele jääb 3–6 lapsega peredel lasterikka pere toetus võrreldes 2022. aastaga 150 euro võrra ning 7 ja enama lapsega peredel 250 euro võrra suuremaks. See tähendab, et peresid toetatakse võrreldes varasemaga jätkuvalt suuremas ulatuses, aidates seeläbi katta suurema arvu laste kasvatamisega seotud kulusid. Alates 1. juulist 2023 tunnistatakse kehtetuks lasterikka pere toetuse maksmise sujuva lõppemise regulatsioon, mis nägi ette lasterikka pere toetuse maksmist kuni pere noorima lapse 19-aastaseks saamiseni. Kuna regulatsioon on jõudnud kehtida vaid mõned kuud, puudutab see muudatus väheseid peresid. Peredele, kellele juba aasta algusest makstakse lasterikka pere toetust 2/3 ulatuses, sätestatakse muudatusega kohanemiseks 6-kuuline üleminekuperiood, st neile jätkatakse lasterikka pere toetuse maksmist kuni 2023. aasta lõpuni. Peredele, kellel oleks lasterikka pere toetuse jätkamise õigus tekkinud alates 1. juulist 2023, toetuse maksmist ei jätkata, st kolmest lapsest vanima 19-aastaseks saamisel lõpeb toetuse maksmine täies ulatuses ja toetuse etapiviisilist vähendamist ei rakendata. Seletuskirjas märgitakse, et lasterikaste perede toetusmeetmed on algatanud ühiskonnas laialdase diskusiooni, keda ja kui palju peab riik toetama, riivata on saanud ühe- ja kahelapseliste vanemate õiglustunne. Piiratud riigieelarve tingimustes tuleb tasakaalustatuma toetussüsteemi loomiseks teha perepoliitikas muudatusi. Tuginedes Vabariigi Valitsuse suunistele, suurendatakse käesoleva eelnõuga elatisabi suurust, korrigeeritakse lasterikka pere toetuste suuruseid, tunnistatakse kehtetuks lasterikka pere toetuse maksmise sujuva lõppemise regulatsioon ning loobutakse 1. maist 2024 jõustuma pidanud lasterikka pere toetuse indekseerimisest pensioniindeksiga.
+
+=== child_benefit  [family/econ-]  Lapsetoetusi ja sünnitoetust tuleks tõsta.
+    INFO: SDE eelnõud nägid ette tõsta iga lapse toetuse 100 eurole kuus ja üksikvanema lapse toetust; Keskerakonna eelnõu tõstaks sünnitoetuse 1000 eurole. Koalitsioon lükkas eelnõud tagasi.
+  - REJ 2025-09-17 #659 43-19 agree=against | status: TAGASI_LYKATUD
+    TITLE: Perehüvitiste seaduse muutmise seadus
+    BY: Sotsiaaldemokraatliku Erakonna fraktsioon, Jaak Aab, Ester Karuse, Tanel Kiik, Andre Hanimägi, Züleyxa Izmailova
+    INTRO: Eelnõu näeb ette võrdsustada lapsetoetused iga lapse kohta summas 100 eurot kuus. Hetkel on esimese ja teise lapse toetuse suurus 80 eurot, samal ajal kui kolmanda ja iga järgmise lapse kohta makstakse 100 eurot. Lisaks tõstetakse eelnõuga üksikvanema lapse toetus 80 eurolt 100 eurole kuus. Eesmärgiks on parandada ka üksikvanemaga laste perede toimetulekut ja tõsta üksikvanema lapse toetuse suurus võrdseks lapsetoetuse suurusega pere esimese ja iga järgmise lapse kohta.
+  - REJ 2026-04-13 #808 42-23 agree=against | status: TAGASI_LYKATUD
+    TITLE: Perehüvitiste seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõu näeb ette teha seaduses järgmised muudatused: sünnitoetuse suurus on 1000 eurot iga sündinud lapse kohta; kaksikute sünni korral on sünnitoetuse suurus 3000 eurot ning kolmikute või suurema arvu mitmike sünni korral on sünnitoetuse suurus 10 000 eurot iga sündinud lapse kohta, lapsendamistoetust makstakse 1000 eurot iga lapsendatud lapse kohta.
+  - REJ 2026-09-22 #876 42-22 agree=against | status: TAGASI_LYKATUD
+    TITLE: Perehüvitiste seaduse muutmise seadus
+    BY: Sotsiaaldemokraatliku Erakonna fraktsioon, Jaak Aab, Ester Karuse, Tanel Kiik, Andre Hanimägi, Züleyxa Izmailova
+    INTRO: Eelnõuga võrdsustatakse lapsetoetused iga lapse kohta summas 100 eurot kuus. Hetkel on esimese ja teise lapse toetuse suurus 80 eurot, samal ajal kui kolmanda ja iga järgmise lapse kohta makstakse 100 eurot. Lisaks tõstetakse eelnõuga üksikvanema lapse toetus 80 eurolt 100 eurole kuus. Eelnõu eesmärgiks on parandada ka üksikvanemaga laste perede toimetulekut ja tõsta üksikvanema lapse toetuse suurus võrdseks lapsetoetuse suurusega pere esimese ja iga järgmise lapse kohta. See tähendab, et lisaks tavalisele lapsetoetusele makstakse üksikvanemaga lapsele veel üks lapsetoetus lapse kohta (100 €+100 €= 200 €). Üksikvanema lapse toetus peaks tulevikus siis sarnaselt lapsetoetuse suuruse kasvamisega tõusma. Eelnõu viib kõik lapsetoetused võrdsele tasemele.
+
+=== parental_cap  [family/econ-]  Vanemahüvitise ülempiiri ei oleks tohtinud alandada.
+    INFO: 2024. aasta seadusega alandati alates 2026. aastast vanemahüvitise ülempiir kolmekordselt keskmiselt tulult kahekordsele. Samas paketis tõusis retseptiravimite omaosalus.
+  - FIN 2024-11-20 #507 52-23 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Perehüvitiste seaduse ja teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Perehüvitiste seaduse muudatustega vähendatakse alates 1. jaanuarist 2026 vanemahüvitise ülempiiri senise kolmekordse üle-eelmise kalendriaasta keskmise sotsiaalmaksuga maksustatava tulu asemel kahekordsele (2024. aastal oli ülempiir 4733,53 eurot). Samuti ühtlustatakse vanemahüvitise määramise põhimõtteid ja kehtestatakse ülempiir ka ema vanemahüvitisele. Samal ajal kaotatakse vanemahüvitise vähendamise nõue töise tulu teenimise korral. Ravikindlustuse seaduse muudatustega nähakse ette ravikindlustatud isiku retsepti omaosaluse alusmäära suurenemine 2,50-lt eurolt 3,5 eurole alates 1. jaanuarist 2025. Alates 1. aprillist 2025 suureneb ambulatoorse eriarstiabi visiiditasu 5-lt eurolt 20 euroni ja haigla voodipäevatasu suureneb 2,5-lt eurolt 5-le eurole. Erand kõrgemast visiiditasust nähakse ette haavatavamatele elanike rühmadele (toimetulekutoetuse saajad, vähenenud töövõimega inimesed, alla 19-aastased lapsed, lapseootel naised, üle 63-aastased, töötud), kellel jääb visiiditasuks 5 eurot. Korduvvastuvõttude vajaduse korral, kui ambulatoorse eriarstiabi osutaja jätab kindlustatud isiku jälgimisele või ravile, tohib edaspidi visiiditasu maksmist nõuda isikult kord aastas. Sarnased õigused ja piirangud visiiditasude nõudmisel hakkavad edaspidi kehtima ka tervishoiutöötajaga võrdsustatud isikule (füsioterapeut, kliiniline psühholoog ja logopeed), kes osutab iseseisvalt ambulatoorset tervishoiuteenust pere- või eriarstiabi osutaja saatekirja alusel. Lisaks kehtestatakse alates 1. jaanuarist 2026 ajutise töövõimetuse hüvitisele samadel alustel ülempiir nagu vanemahüvitisel. Inimesele makstava ühe kalendripäeva ajutise töövõimetuse hüvitise ülempiiriks on kindlustusjuhtumi alguspäeva kalendriaastast arvestades üle-eelmise kalendriaasta Eesti keskmise sotsiaalmaksuga maksustatava ühe kalendrikuu tulu kahekordne suurus jagatud 30-ga. Töötervishoiu ja tööohutuse seaduse ja sotsiaalmaksuseaduse muudatused võimaldavad tööandjatel ja FIE-del sotsiaalmaksuvabalt kompenseerida töötajatele ajutise töövõimetuse hüvitise ülempiiri ja saamata jäänud töötasu vahe. Sotsiaalmaksuseaduse muudatuste kohaselt lõpetatakse alates 1. jaanuarist 2026 riigipoolse sotsiaalmaksu maksmine kindlustatud isiku mittetöötava abikaasa või registreeritud elukaaslase eest, kes kasvatab ühte või kahte 3–8-aastast last või kolme kuni kuut last, kellest ükski pole noorem kui 8-aastane. Tervisekassa seaduse muudatuste kohaselt tunnistatakse kehtetuks säte, mis lubas majandusaastas eelmiste perioodide jaotamata kasumit kasutusele võtta kuni 30 protsendi ulatuses, kuid mitte rohkem kui 7 protsenti eelmisel kalendriaastal Tervisekassa eelarves ettenähtud tervishoiuteenuste kuludest. Piirangu kaotamine võimaldab edaspidi Tervisekassa nõukogul otsustada puudujäägi katmine jaotamata tulemist suuremas mahus. Jaotamata tulemi kasutuselevõtu otsustab jätkuvalt Tervisekassa nõukogu juhatuse ettepanekul. Tervisekassale kehtestatakse tagasinõudeõigus ka ravikindlustusega hõlmamata isiku tervishoiukulutustele. Tervisekassa seaduse muudatused jõustuvad üldises korras. Lisaks pikendatakse alates 1. jaanuarist 2025 perehüvitiste määramise, puude raskusastme tuvastamise ja riikliku pensioni määramise menetlustähtaegu 30 tööpäevani.
+
+=== family_tax_free  [family/None]  Lastega peredele peaks olema lisamaksuvaba tulu iga lapse eest.
+    INFO: 2023. aasta maksumuudatustega kaotati laste eest saadav täiendav maksuvaba tulu. Opositsioon on teinud ettepanekuid see taastada või luua peredele maksusoodustuste pakett.
+  - FIN 2023-10-12 #59 8-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele algatada tulumaksuseaduse muutmise eelnõu, et kehtestada täiendav maksuvaba tulu alates esimesest lapsest"
+    BY: Isamaa fraktsioon
+    INTRO: Ettepaneku algatada tulumaksuseaduse muutmise eelnöu, et kehtestada täiendav maksuvaba tulu alates pere esimesest lapsest.
+  - FIN 2023-10-25 #66 23-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele loobuda plaanist kaotada täiendav maksuvaba tulu laste eest"
+    BY: Isamaa fraktsioon
+    INTRO: Ettepaneku tegemine Vabariigi Valitsusele loobuda plaanist kaotada täiendav maksuvaba tulu laste eest.
+  - FIN 2026-04-15 #820 20-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele töötada välja peredele suunatud maksusoodustuste pakett"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõu näeb ette anda valitsusele ülesanne töötada välja terviklik ja peresõbralik maksusoodustuste pakett, mis parandab perede, eeskätt lastega perede, majanduslikku toimetulekut, suurendab kindlustunnet ning toetab pikaajalisi ühiskondlikke eesmärke, sealhulgas Eesti demograafilise olukorra parandamist, sündimust, töö- ja pereelu ühitamist ning eluaseme kättesaadavust.
+
+=== free_kindergarten  [family/econ-]  Lasteaiakoht peaks olema lapsevanematele tasuta.
+    INFO: SDE eelnõu oleks kaotanud lasteaia kohatasu, mida praegu maksavad vanemad omavalitsusele. Eelnõu lükati tagasi.
+  - REJ 2025-12-01 #675 39-25 agree=against | status: TAGASI_LYKATUD
+    TITLE: Alusharidusseaduse muutmise seadus
+    BY: Sotsiaaldemokraatliku Erakonna fraktsioon, Jaak Aab, Ester Karuse, Tanel Kiik, Andre Hanimägi, Züleyxa Izmailova
+    INTRO: Eelnõu näeb ette tagada igale lapsele tasuta lasteaiakoht. Eelnõuga kaotatakse lapsevanemate jaoks kohustus tasuda lasteaia kohatasu.
+
+=== pensioner_support  [social/econ-]  Üksi elavaid pensionäre tuleks rohkem toetada.
+    INFO: 2024. aastal lõpetati üksi elava pensionäri toetuse maksmine ööpäevaringsel hooldusel olevatele pensionäridele. Opositsioon on teinud ettepanekuid toetust suurendada.
+  - FIN 2023-10-11 #143 11-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele töötada välja meetmed üksi elavate pensionäride toetamise suurendamiseks"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse ettepanek Vabariigi Valitsusele töötada välja meetmed uksi elavate pensionäride toetamise suurendamiseks.
+  - FIN 2024-11-20 #508 52-21 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Sotsiaalhoolekande seaduse muutmise seadus (pensionäritoetus)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu kohaselt lõpetatakse üksi elava pensionäri toetuse maksmine ööpäevaringset üldhooldusteenust, ööpäevaringset erihooldusteenust ning kogukonnas elamise teenust ehk ööpäevaringne hooldusteenus saavatele vanaduspensionäridele. Sotsiaalhoolekande seaduse kohaselt makstakse üksi elava pensionäri vanaduspensioniealisele üksi elavale pensionärile, kelle sissetulek jääb alla pensionäritoetuse maksmise määra (2024. aastal 853 eurot). Ööpäevaringset üldhooldusteenust saavate inimeste huvid on pärast hooldereformi paremini kaitstud, sest inimeste omaosalus teenuse rahastamisel on tänu avaliku sektori suuremale rahalisele panusele vähenenud. Alates 1. juulist 2023 katab ööpäevaringse üldhooldusteenuse hoolduskulu osaliselt või täielikult inimese rahvastikuregistrijärgne kohalik omavalitsus. Pensionär peab endiselt ise tasuma oma toidu- ja majutuskulud ning muud isiklikud kulud. Ka ööpäevaringset erihooldusteenust ja kogukonnas elamise teenust saavad isikud tasuvad majutus- ja toitlustuskulude eest ning hooldusega seotud teenusekulude eest tasub riik. Pensionäritoetuse maksmise määra ja pensionäritoetuse suuruse kehtestab Riigikogu igaks eelarveaastaks riigieelarvega. Toetuse määra arvestamisel võetakse aluseks täisarvuni ümardatud keskmise vanaduspensioni 1,2-kordne suurus, mille Statistikaamet on avaldanud eelarveaastale eelnenud aasta teise kvartali kohta. Eelmiste aastate üksi elava pensionäri toetuse maksmise alusel tehtud prognooside kohaselt saab orienteeruvalt 7% pensionäritoetuse saajatest ööpäevaringset hooldusteenust. 2025. aastal on eeldatavalt hooldekodudes ligikaudu 6700 pensionäri, kellele enam pensionäritoetust ei maksta.
+
+=== pension_bonus  [social/econ-]  Pensionäridele tuleks maksta igal aastal ühekordset lisapensioni.
+    INFO: Opositsioon tegi 2025. aastal valitsusele ettepaneku töötada välja iga-aastase ühekordse pensionilisa maksmise kord. Ettepanek ei saanud toetust.
+  - FIN 2025-11-03 #678 22-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele töötada välja pensionäridele täiendava iga-aastase ühekordse pensionilisa maksmise kord"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse ettepanek töötada välja pensionäridele täiendava iga-aastase ühekordse pensionilisa maksmise kord ja määrata iga-aastase ühekordse pensionilisa suuruseks sada eurot
+
+=== school_lunch  [education/econ-]  Riik peaks koolilõuna toetust kahekordistama (2 eurot päevas õpilase kohta).
+    INFO: Riigi koolilõuna toetus on 1 euro päevas õpilase kohta ja pole muutunud aastast 2018. Keskerakond on esitanud kolm eelnõu selle tõstmiseks 2 eurole; kõik lükati tagasi.
+  - REJ 2023-09-20 #22 43-15 agree=against | status: TAGASI_LYKATUD
+    TITLE: Põhikooli- ja gümnaasiumiseaduse ning kutseõppeasutuse seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga sätestatakse koolilõuna toetusele alammäär ehk koolilõuna miinimummaksumuseks määratakse kaks eurot ööpäevas õpilase kohta. Eelnõu näeb ette, et tervisliku ja mitmekülgse koolilõuna jaoks eraldab riik igal aastal riigieelarvest raha koolilõuna toetuse alammäära ulatuses õpilase kohta. Seletuskirjas märgitakse, et hetkel kehtiva korra järgi kulub riigil ühe lapse koolilõuna peale üks euro päevas, millele lisandub omavalitsuse ja mõnel juhul ka lapsevanemate panus. Viimane riigipoolne koolitoidu toetuse tõstmine toimus viis aastat tagasi ehk aastal 2018, kui toetust tõsteti 0.78 eurolt 1 euro peale päevas õpilase kohta.
+  - REJ 2024-09-19 #404 36-7 agree=against | status: TAGASI_LYKATUD
+    TITLE: Põhikooli- ja gümnaasiumiseaduse ning kutseõppeasutuse seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga sätestatakse koolilõuna toetusele alammäär ehk koolilõuna miinimummaksumuseks määratakse 2 eurot ööpäevas õpilase kohta. Praegu eraldab riik koolilõuna jaoks 1 euro õpilase kohta ja see on muutumatu olnud aastast 2018.
+  - REJ 2025-09-17 #620 33-10 agree=against | status: TAGASI_LYKATUD
+    TITLE: Põhikooli- ja gümnaasiumiseaduse ning Kutseõppeasutuse seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõu näeb ette tõsta koolilõuna toetuse riiklikku alammäära, milleks oleks 2 eurot koolipäevas ühe õpilase kohta. Praegu panustab riik koolilõunasse ühe euroga päevas. See summa pole muutunud seitse aastat, täpsemalt aastast 2018.
+
+=== compulsory_learning  [education/None]  Kõik noored peaksid olema kohustatud õppima kuni 18-aastaseks saamiseni.
+    INFO: 2024. aasta seadusega asendati koolikohustus õppimiskohustusega kuni 18. eluaastani: pärast põhikooli tuleb jätkata õpinguid gümnaasiumis, kutsekoolis või ettevalmistavas õppes.
+  - FIN 2024-12-04 #447 52-21 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Eesti Vabariigi haridusseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (õppimiskohustuse kehtestamine)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu näeb ette asendada koolikohustuse mõiste õppimiskohustusega, mis algab 7. eluaastaga ja kestab 18-aastaseks saamiseni. Õppimiskohustuse ea tõstmine tähendab kohustust jätkata õpinguid ka pärast põhihariduse omandamist. Praegu kehtib koolikohustus kuni põhihariduse omandamiseni või 17nda eluaastani. Täpsustatakse riigi ja kohaliku omavalitsuse, samuti vanemate rolli õppimiskohustuse täitmisel. Näiteks peab riik tagama kohad ettevalmistavas õppes neile noortele, kes kas keeleoskuse või muude õpilünkade tõttu pole valmis jätkama õppimist kesk- või kutseharidusõppes. Kohalikul omavalitsusel tuleb tuvastada noored, kes õppimiskohustust ei täida, uurida selle põhjuseid ning leida sobivad lahendused. Kui kooli rakendatav tugi ei ole piisav, tuleb koolil pöörduda samuti kohaliku pmvalitsuse poole. Lapsevanema ülesanne on õppimiskohustuse täitmise tagamine ja lapse põhihariduse järgse õpitee kavandamise protsessis osalemine. Eelnõu järgi tehakse muudatusi kutseharidussüsteemis eelkõige õppe paindlikkuse suurendamiseks, näiteks kasvab kutsekeskharidusõppes üldharidusõpingute osakaal ning valikuvõimaluste tegemine õpingute vältel. Paindlike õpiteede rakendumiseks luuakse selgem alus ka üldharidusõpingutesse mitteformaalõppe lõimimiseks, mis võimaldab õppesse siduda nt üksikuid kutse- või kõrgharidusmooduleid. Kooli pidaja otsusel saab kutseõppeasutuses edaspidi viia läbi üldharidusõpet lisaks mittestatsionaarsele õppevormile ka statsionaarses õppevormis (nn hariduskeskus). Eelnõuga piiratakse täiskasvanute tasuta korduvõpet kutseõppe tasemeõppes sarnaselt kõrgharidusõppega, näiteks ei saa inimene enam tasuta õppida kui ta juba on vastu võetud tasuta kutseõppe või kõrgharidusõppe kohale või eelneva viie aasta jooksul lõpetanud tasuta kutseõppe. Eelnõu rakendamise kogumõju riigieelarvele 2028. aastaks on 6,2 mln eurot (sh 3 mln ettevalmistava õppe rakendamiseks 600 õpilasele ning 3,2 mln 3200 kutsekeskhariduse õpilase jätkamiseks 4. aastal) ning alates 2029. aastast 12,7 mln eurot (sh 3 mln ettevalmistava õppe kulu ning 9,7 mln kutsekeskhariduse 4.aastase õppe jaoks). Sellest summast lisavajadus riigieelarvest 2028. aastal on 3,2 mln eurot ning 2029. aastast 9,7 mln eurot. Lisavajaduse tingib ühe õppeaasta lisandumine kutsekeskharidusõppesse, mis täna on valdavalt 3-aastane. Kulu pole progresseeruv ehk jääb järgnevatel aastatel samasse suurusjärku. Õppimiskohustuse rakendamiseks kavandatakse vahendid valdavas osas ka ESF+ meetme vahenditest kokku 4 162 316 euro ulatuses. KOVidele kulusid muudatustega otseselt ei kaasne. KOVid saavad taotleda toetust Majandus- ja Kommunikatsiooniministeeriumi meetmest, mille eesmärk on suurendada mittetöötavate 16–29-aastaste noorte tööalast konkurentsivõimet ja nad tööle aidata või haridussüsteemi lõimida. Eelnõu kohaselt jõustub seadus 2025. aasta 1. septembril ehk õppimiskohustusega seonduvad muudatused hakkavad kehtima kõigile 2026. aastal põhikooli lõpetajatele.
+
+=== english_universities  [education/migration+]  Eesti ülikoolides tuleks ingliskeelset õpet ja välistudengite arvu vähendada.
+    INFO: EKRE eelnõud oleksid vähendanud võõrkeelset õpet magistri- ja doktoriõppes ning piiranud välistudengite ja nende pereliikmete Eestisse tulekut. Eelnõud lükati tagasi.
+  - REJ 2023-06-05 #3 48-17 agree=against | status: TAGASI_LYKATUD
+    TITLE: Välismaalaste seaduse ja kõrgharidusseaduse muutmise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Välismaalaste seaduse ja kõrgharidusseaduse muutmise seaduse eelnõu on välja töötatud, et vältida Eesti kujunemist odava tööjõu sissevoolu maaks, kuna see pärsib tehnoloogilist arengut ning surub alla Eesti töötajate palgataset. Teiseks eesmärgiks on Eesti ülikoolide ingliskeelestumise peatamine Eesti maksumaksja kulul ja ülikoolide õppekvaliteedi toetamine, samuti välistamine, et ülikoolid muutuksid nn migratsioonipumbaks ehk hüppelauaks, mille kaudu kolmandate riikide kodanikud saavad võimaluse tulla Euroopa Liitu. Kolmandaks eesmärgiks on täita Eesti põhiseadust, mille kohaselt on Eesti Vabariik loodud selleks, et tagada eesti rahvuse, keele ja kultuuri säilimine läbi aegade. Põhiseaduse täitmist ohustab suuremahuline immigratsioon, mille mõistlik reguleerimine ongi eelnõu peamiseks eesmärgiks.
+  - REJ 2023-09-20 #9 56-20 agree=against | status: TAGASI_LYKATUD
+    TITLE: Kõrgharidusseaduse muutmise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõu muudatustega nähakse ette peatada ingliskeelestumise Eesti avalik-õiguslikes ülikoolides ja riigi rakenduskõrgkoolides. Esimesel astmel õppijate puhul jääb võõrkeelte osakaal samaks, teisel ja kolmandal õppeastmel tuleb aga võõrkeeles õppijate osakaalu järk-järgult vähendada. Eelnõus on selleks seatud erinevad üleminekuajad. Eelnõuga soovitakse parandada vähemalt osaliselt õppekvaliteeti ning ülikoolide lõpetanute vastavust Eesti tööturu nõudmistele. Eelnõu muudatused ei takista välismaa tippõppejõudude kasutamist Eesti ülikoolides, kuna keeleseaduse kohaselt loetakse haridus omandatuks eesti keeles, kui vähemalt 60 protsenti õppetööst toimub eesti keeles.
+  - REJ 2024-02-07 #291 55-18 agree=against | status: TAGASI_LYKATUD
+    TITLE: Kõrgharidusseaduse muutmise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõuga soovitakse eemaldada kõrgharidusseadusest dogmaatilised kammitsad, mis suunavad ülikoole rohkem välistudengeid vastu võtma ja neile ning meile endile inglise keeles haridust andma. Käesoleva eelnõuga peatatakse ingliskeelestumine ning leevendatakse vähemalt osalt ka probleeme kõrghariduse kvaliteedi ning mittevastavusega Eesti vajadusele.
+
+=== same_sex_marriage  [values/values-]  Samasoolistel paaridel peaks olema õigus abielluda.
+    INFO: Abieluvõrdsuse seadus võeti vastu 2023. aasta juunis ja jõustus 2024. aasta alguses.
+  - FIN 2023-06-20 #207 55-34 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Perekonnaseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga kavandatakse perekonnaõigusest tuntud abielu institutsiooni sisu muutmist selliselt, et abielu saavad edaspidi sõlmida kaks täisealist füüsilist isikut, sõltumata nende soost. Abielu kõrval jääb isikutele alternatiivina alles ka võimalus sõlmida kooseluleping. Eelnõuga nähakse ette kooseluseaduse rakendamiseks vajalikud ja seni õiguskorras puuduvad sätted ning luuakse lihtsustatud kord kooselulepingult abielule üleminekuks. Eelnõuga täpsustatakse perekonnaseaduses ka põlvnemise regulatsiooni, seonduvalt samast soost paaride lapsendamisõigusega.
+  - REJ 2023-05-22 #207 27-53 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Perekonnaseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga kavandatakse perekonnaõigusest tuntud abielu institutsiooni sisu muutmist selliselt, et abielu saavad edaspidi sõlmida kaks täisealist füüsilist isikut, sõltumata nende soost. Abielu kõrval jääb isikutele alternatiivina alles ka võimalus sõlmida kooseluleping. Eelnõuga nähakse ette kooseluseaduse rakendamiseks vajalikud ja seni õiguskorras puuduvad sätted ning luuakse lihtsustatud kord kooselulepingult abielule üleminekuks. Eelnõuga täpsustatakse perekonnaseaduses ka põlvnemise regulatsiooni, seonduvalt samast soost paaride lapsendamisõigusega.
+
+=== abortion_funding  [values/values+]  Riik ei peaks rahastama omal soovil tehtavaid aborte.
+    INFO: Varro Vooglaiu eelnõu oleks keelanud omal soovil tehtud raseduse katkestamise riikliku rahastamise. Eelnõu lükati 2024. aastal tagasi.
+  - REJ 2024-11-11 #459 35-16 agree=against | status: TAGASI_LYKATUD
+    TITLE: Raseduse katkestamise ja steriliseerimise seaduse täiendamise seadus
+    BY: Varro Vooglaid
+    INTRO: Eelnõuga lisatakse seadusesse täiendav säte, et keelata omal soovil tehtud raseduste katkestamiste riiklik rahastamine.
+
+=== hate_speech  [values/values-]  Vaenu õhutamise eest peaks karistama senisest rangemalt.
+    INFO: Valitsuse 2023. aasta eelnõu oleks muutnud vaenu õhutamise kergemini karistatavaks ja lisanud vaenumotiivi raskendava asjaoluna. Opositsiooni katse eelnõu tagasi lükata ebaõnnestus, kuid seadust vastu ei võetud.
+  - REJ 2023-09-27 #232 31-53 agree=against | status: TAGASI_VOETUD
+    TITLE: Karistusseadustiku, kriminaalmenetluse seadustiku ja väärteomenetluse seadustiku muutmise seadus (vaenu õhutamine ja vaenumotiiviga kuriteod)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga täiendatakse karistusseadustiku (KarS) § 58 punktiga 14, mis sätestab karistust raskendava asjaoluna süüteo toimepanemise isiku suhtes tulenevalt tema rahvuse, rassi, nahavärvi, soo, puude, keele, päritolu, usutunnistuse, seksuaalse sättumuse, poliitiliste veendumuste või varalise või sotsiaalse seisundi tunnusest. Samuti muudetakse KarS § 151 (vaenu õhutamine), kus nähakse ette, et kuriteona on karistatav avalik õhutamine vihkamisele, vägivallale või diskrimineerimisele isikute rühma või rühma liikme vastu rahvuse, rassi, nahavärvi, soo, puude, keele, päritolu, usutunnistuse, seksuaalse sättumuse, poliitiliste veendumuste või varalise või sotsiaalse seisundi tunnuse alusel viisil, mis annab aluse karta õhutusele järgnevat vägivallategu või ühiskonna turvalisuse olulist ohtu sattumist. Ühtlasi on eelnõu eesmärgiks viia Eesti karistusõigus kooskõlla Euroopa Liidu õigusest (eeskätt 2008. aasta raamotsusega nr 2008/913/JSK, mille ülevõtmise tähtaeg oli 2010. aastal) tulenevate ja muude rahvusvaheliste kohustustega vaenu õhutamise ja vaenumotiivil toime pandud süütegude karistamise osas.
+
+=== consent_law  [values/values-]  Seksuaalvahekord ilma vastastikuse nõusolekuta peaks olema käsitletud vägistamisena.
+    INFO: 2026. aastal muudeti karistusseadustikku nii, et vägistamise tunnuseks on nõusoleku puudumine, mitte vägivald või abitusseisund.
+  - FIN 2026-06-10 #727 69-8 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Karistusseadustiku muutmise seadus (nõusolekupõhine seksuaalvägivalla käsitlus)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu eesmärk on minna seksuaalkuritegude puhul üle nõusolekupõhisele käsitlusele ning viia karistusseadustiku sätted vastavusse Istanbuli konventsiooniga. Seksuaalvägivalda käsitlevat regulatsiooni muudetakse nii, et nõusolekuta seksuaaltegevus on karistatav.
+  - REJ 2025-12-02 #727 13-47 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Karistusseadustiku muutmise seadus (nõusolekupõhine seksuaalvägivalla käsitlus)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu eesmärk on minna seksuaalkuritegude puhul üle nõusolekupõhisele käsitlusele ning viia karistusseadustiku sätted vastavusse Istanbuli konventsiooniga. Seksuaalvägivalda käsitlevat regulatsiooni muudetakse nii, et nõusolekuta seksuaaltegevus on karistatav.
+
+=== surrogacy_ban  [values/values+]  Asendusemadus peaks olema keelatud, ka siis, kui seda tehakse välismaal.
+    INFO: EKRE eelnõu oleks keelanud nii riigisisese kui piiriülese asendusemaduse, pannes vastutuse tellijale ja vahendajale. Eelnõu lükati 2026. aastal tagasi.
+  - REJ 2026-02-11 #762 46-13 agree=against | status: TAGASI_LYKATUD
+    TITLE: Piiriülese asendusemaduse keelustamise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõu eesmärk on keelustada Eestis nii riigisisene kui piiriülene asendusemadus, määratleda õiguslik raamistik olukordades, kus Eesti kodanikud või elanikud osalevad asendusemaduse protsessis välismaal. Eelnõu ei kriminaliseeri last ega asendusema, vaid keskendub tellija ja vahendaja vastutusele.
+
+=== flag_law  [values/values+]  Riigiasutuste hoonetel tohiks heisata ainult Eesti lippu, mitte näiteks vikerkaarelippu.
+    INFO: EKRE eelnõu oleks lubanud riigi- ja omavalitsusasutuste hoonetel heisata ainult Eesti lippu (välja arvatud protokollilistel puhkudel) ja keelanud „ideoloogilisi sõnumeid kandvad“ lipud. Eelnõu lükati tagasi.
+  - REJ 2026-01-14 #747 51-9 agree=against | status: TAGASI_LYKATUD
+    TITLE: Eesti lipu seaduse täiendamise seadus
+    BY: Varro Vooglaid, Anti Poolamets, Mart Helme, Helle-Moonika Helme, Martin Helme, Rene Kokk, Rain Epler, Evelin Poolamets
+    INTRO: Eelnõuga soovitakse tagada Eesti lipu eristaatust läbi selle ainukasutuse riigi ja ülejäänud avaliku sektori hoonetel, sealhulgas riigiasutuste, valitsusasutuste, avalik-õiguslike juriidiliste isikute ja kohalike omavalitsuste hoonetel, ning välistada ideoloogilisi sõnumeid kandvate lippude heiskamine lisaks ka Eesti Vabariigi diplomaatiliste välisesinduste hoonetel. Eelnõu piirab teiste riikide või rahvusvaheliste organisatsioonide lippude heiskamist riigi ja muu avaliku sektori hoonetel ainult protokolliliste eesmärkidega, nagu välisriikide ametlike esindajate visiidid või rahvusvaheliste organisatsioonide vastuvõtud.
+
+=== gender_balance  [values/values-]  Riigi ja avalike asutuste juhtorganites peaks mõlema soo esindatus olema kohustuslik.
+    INFO: SDE eelnõud oleksid muutnud mõlema soo esindatuse riigi ja omavalitsuste esinduskogudes ning ERR-i nõukogus kohustuslikuks. Esimene lükati tagasi, ERR-i nõukogu kohta käiv võeti 2026. aastal vastu.
+  - REJ 2026-04-08 #807 28-11 agree=against | status: TAGASI_LYKATUD
+    TITLE: Soolise võrdõiguslikkuse seaduse muutmise seadus
+    BY: Sotsiaaldemokraatliku Erakonna fraktsioon, Andre Hanimägi, Tanel Kiik, Züleyxa Izmailova
+    INTRO: Eelnõuga muudetakse soolise võrdõiguslikkuse seadust. Muudatuse kohaselt jäetakse seadusest välja tekstiosa „võimaluse korral”, et tagada riigi ja kohaliku omavalitsuse esinduskogudes mõlema soo esindatus edaspidi selgelt ja üheselt kohustuslikuna. Seletuskirjas märgitakse, et muudatusega muutub nõue selgemaks ja siduvamaks ning seda ei saa tõlgendada vabatahtliku ega tingimuslikuna. Eesmärk on rõhutada, et nimetatud kohustust tuleb täita järjepidevalt ja süsteemselt, mitte üksnes siis, kui see on mugav või lihtne.
+  - FIN 2026-06-17 #819 60-25 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Eesti Rahvusringhäälingu seaduse muutmise seadus
+    BY: Sotsiaaldemokraatliku Erakonna fraktsioon, Jaak Aab, Ester Karuse, Tanel Kiik, Andre Hanimägi, Züleyxa Izmailova
+    INTRO: Eelnõu eesmärk on tugevdada soolise võrdõiguslikkuse põhimõtte rakendamist Rahvusringhäälingu kõrgeimas juhtorganis ning vältida praegu ja tulevikus olukordi, kus nõukogu koosneks ainult ühest soost isikutest.
+
+=== voting_rights  [security/russia+]  Venemaa ja teiste kolmandate riikide kodanikel ei tohiks olla õigust kohalikel valimistel hääletada.
+    INFO: 2025. aasta põhiseaduse muudatusega kaotati kolmandate riikide kodanike hääleõigus kohalikel valimistel. Määratlemata kodakondsusega inimesed said üleminekuajaks hääleõiguse säilitada.
+  - FIN 2025-03-26 #536 93-7 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Eesti Vabariigi põhiseaduse muutmise seadus
+    BY: Liina Kersna, Timo Suslov, Signe Kivi, Raimond Kaljulaid, Tarmo Tamm, Mati Raidma, Igor Taro, Maria Jufereva-Skuratovski
+    INTRO: Eelnõu eesmärk on kehtestada kodakondsustsensus ehk näha ette, et kohaliku omavalitsuse volikogu valimistel on hääleõiguslikud selle omavalitsuse maa-alal püsivalt elavad Eesti kodanikud, kodakondsuseta isikud, Euroopa Liidu kodanikud ja Põhja-Atlandi Lepingu Organisatsiooni osalisriigi kodanikud, kes on vähemalt kuusteist aastat vanad. Seletuskirjas märgitakse, et põhiseaduslike väärtuste ja demokraatliku õigusruumi kaitsmiseks määratleme selgemalt, milliste riikide kodanikel ja Eestis püsivalt elavatel kodakondsuseta isikutel on õigus osaleda kohaliku omavalitsuse volikogu valimisel. Põhiseaduse muudatus annab hääleõiguse kohaliku omavalitsuse volikogu valimisel Eesti riigiga demokraatlikke väärtusi jagavatele ja kattuvaid julgeolekuhuve omavate riikide kodanikele ning Eestis elavatele kodakondsuseta isikutele, kellel ei ole ühegi teise riigiga lojaalsus- ega muid kohustusi. Eelnõu algatamise õiguslikuks aluseks on Eesti Vabariigi põhiseaduse § 161 lõige 1, mille kohaselt on õigus algatada põhiseaduse muutmist vähemalt viiendikul Riigikogu koosseisust. Põhiseaduse § 163 kohaselt saab põhiseadust muuta seadusega, mis on vastu võetud: 1) rahvahääletusel; 2) Riigikogu kahe järjestikuse koosseisu poolt; 3) Riigikogu poolt kiireloomulisena. Põhiseaduse muutmise seaduse eelnõu arutatakse Riigikogus kolmel lugemisel, kusjuures esimese ja teise lugemise vahel on vähemalt kolm kuud ning teise ja kolmanda lugemise vahel vähemalt üks kuu.
+  - REJ 2024-11-20 #536 7-79 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Eesti Vabariigi põhiseaduse muutmise seadus
+    BY: Liina Kersna, Timo Suslov, Signe Kivi, Raimond Kaljulaid, Tarmo Tamm, Mati Raidma, Igor Taro, Maria Jufereva-Skuratovski
+    INTRO: Eelnõu eesmärk on kehtestada kodakondsustsensus ehk näha ette, et kohaliku omavalitsuse volikogu valimistel on hääleõiguslikud selle omavalitsuse maa-alal püsivalt elavad Eesti kodanikud, kodakondsuseta isikud, Euroopa Liidu kodanikud ja Põhja-Atlandi Lepingu Organisatsiooni osalisriigi kodanikud, kes on vähemalt kuusteist aastat vanad. Seletuskirjas märgitakse, et põhiseaduslike väärtuste ja demokraatliku õigusruumi kaitsmiseks määratleme selgemalt, milliste riikide kodanikel ja Eestis püsivalt elavatel kodakondsuseta isikutel on õigus osaleda kohaliku omavalitsuse volikogu valimisel. Põhiseaduse muudatus annab hääleõiguse kohaliku omavalitsuse volikogu valimisel Eesti riigiga demokraatlikke väärtusi jagavatele ja kattuvaid julgeolekuhuve omavate riikide kodanikele ning Eestis elavatele kodakondsuseta isikutele, kellel ei ole ühegi teise riigiga lojaalsus- ega muid kohustusi. Eelnõu algatamise õiguslikuks aluseks on Eesti Vabariigi põhiseaduse § 161 lõige 1, mille kohaselt on õigus algatada põhiseaduse muutmist vähemalt viiendikul Riigikogu koosseisust. Põhiseaduse § 163 kohaselt saab põhiseadust muuta seadusega, mis on vastu võetud: 1) rahvahääletusel; 2) Riigikogu kahe järjestikuse koosseisu poolt; 3) Riigikogu poolt kiireloomulisena. Põhiseaduse muutmise seaduse eelnõu arutatakse Riigikogus kolmel lugemisel, kusjuures esimese ja teise lugemise vahel on vähemalt kolm kuud ning teise ja kolmanda lugemise vahel vähemalt üks kuu.
+  - REJ 2024-11-20 #527 54-24 agree=against | status: TAGASI_LYKATUD
+    TITLE: Eesti Vabariigi Põhiseaduse muutmise seadus
+    BY: Helir-Valdor Seeder, Mart Maastik, Tõnis Lukas, Andres Metsoja, Riina Solman, Jaanus Karilaid, Aivar Kokk, Urmas Reinsal
+    INTRO: Eelnõu eesmärk on tunnistada kehtetuks Eestis elavate kolmandate riikide kodanike ja kodakondsust mitte omavate isikute üldine hääletamisõigus kohalike omavalitsuste valimistel. Praeguse seaduse järgi võivad kohalike omavalitsuste volikogude valimistel osaleda ka välismaalased, kes elavad Eestis pikaajalise elaniku elamisloa või alalise elamisõiguse alusel ja kes on valimispäevaks saanud 16-aastaseks ning kelle püsiv elukoht, mille aadressiandmed on kantud Eesti rahvastikuregistrisse (edaspidi rahvastikuregister), asub vastavas vallas või linnas. Seletuskirjas märgitakse, et Eesti on seni olnud kohalike omavalitsuste volikogude valimiste küsimuses äärmiselt liberaalne ja võimaldanud hääleõigust ka kolmandate riikide kodanikele ning kodakondsuseta isikutele, sõltumata sellest, kas Eesti kodanikud saavad neis riikides hääletada. Venemaa Ukraina vastase agressioonisõja kontekstis on selline olukord Eestile julgeolekuohuks.
+
+=== church_law  [security/russia+]  Riik peaks saama nõuda, et Eesti kirikud katkestaksid sidemed Moskva patriarhaadiga.
+    INFO: Riigikogu kuulutas 2024. aastal Moskva patriarhaadi Venemaa agressiooni toetavaks institutsiooniks. 2025. aasta kirikute ja koguduste seaduse muudatus keelab Eesti kirikutel alluda välisriigi juhtimisele, kes ohustab julgeolekut. President jättis seaduse esimesel korral välja kuulutamata.
+  - FIN 2024-05-06 #420 75-8 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Riigikogu avaldus „Moskva patriarhaadi kuulutamisest Venemaa Föderatsiooni sõjalist agressiooni toetavaks institutsiooniks"
+    BY: Mario Kadastik, Kalle Laanet, Mati Raidma, Kalev Stoicescu, Jaanus Karilaid, Mart Maastik, Urmas Reinsalu, Annely Akkerm
+    INTRO: (none)
+  - FIN 2025-05-06 #544 64-6 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Kohaliku omavalitsuse volikogu valimise seaduse ning kirikute ja koguduste seaduse muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on muuta kohalikel valimistel valimisringkondade moodustamise tähtaegasid hilisemaks, et juhul kui Riigikogu võtab vastu Eesti Vabariigi Põhiseaduse muutmise eelnõu, siis saaks valimisringkonnad moodustada pärast põhiseaduse muudatuse jõustumist.
+  - FIN 2025-06-18 #570 68-17 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Kirikute ja koguduste seaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga täpsustatakse ja täiendatakse KiKoS regulatsioone arvestades usuliste ühenduste mitmekesistumist ning tänaseks oluliselt muutunud julgeolekuolukorda maailmas. Senine seaduse terviktekst on vastu võetud 2002. aastal. Eelnõu abil soovitakse välistada usuorganisatsiooni ärakasutamist vaenu või vägivalla õhutamiseks mõne teise riigi, rahvuse, usu või kultuuri- või väärtusruumi vastu. Eesti riik seisab usuvabaduse eest ja igaühel on vabadus valida, kas ja millist religiooni ta järgib. Usu-, veendumus- ja ühinemisvabaduse austamise kõrval peab riik aga arvestama ka väljakutsetega, mis ohustavad riigi julgeolekut ning ühiskonna turvalisust. Seetõttu sõnastatakse eelnõus normid, mis piiravad Eestis terroristlike või ekstremistlike ideoloogiate levikut usuühenduste kaudu. Eelnõuga täpsustatakse usulise ühenduse ja usuühingu tegevusele seatud nõudeid ning välistatakse juhindumine välisriigis asuvast märkimisväärse mõjuga isikust või ühendusest, kui see kujutab ohtu Eesti riigi julgeolekule, põhiseaduslikule või avalikule korrale, toetab sõjalist agressiooni või kutsub üles sõjale, terrorikuriteole või muul viisil relvajõu õigusvastasele kasutamisele või vägivallale. Eelnõu järgi täpsustatakse ka nõudeid usulise ühenduse põhikirjale. Muudatused on planeeritud jõustuma üldises korras. Rakendussättega antakse usulistele ühendustele ja usuühingutele kahekuuline tähtaeg põhikirja, juhatuse koosseisu ja tegevuse seadusega kooskõlla viimiseks.
+
+=== close_border  [security/russia+]  Eesti peaks Venemaa piiri ületuspunktid täielikult sulgema.
+    INFO: Isamaa ja EKRE on teinud ettepaneku sulgeda Eesti–Venemaa ajutine kontrolljoon täielikult, nagu on teinud Soome. Koalitsioon on ettepanekud tagasi lükanud.
+  - FIN 2025-03-20 #562 14-61 agree=for | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele sulgeda Eesti Vabariigi ja Vene Föderatsiooni ajutine kontrolljoon“
+    BY: Isamaa fraktsioon
+    INTRO: Riigipiiri seadus annab Vabariigi Valitsusele õiguse peatada riigi julgeoleku huvides riigipiiri ületamine. Eelnõuga tehaksegi ettepanek sulgeda Eesti Vabariigi ja Vene Föderatsiooni ajutine kontrolljoon. Arvestades julgeolekuolukorda ning toimunud rünnakuid ja prognoositavat ohtu, oleks asjakohane valitsusel langetada lühikese etteteatamisajaga otsus Eesti-Vene maismaapiiri sulgemise kohta. Sel otsusel oleks kaal vastusammuna Venemaa kasvavatele vaenulikele tegevustele.
+  - FIN 2025-11-11 #722 20-47 agree=for | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele sulgeda Eesti Vabariigi ja Vene Föderatsiooni ajutine kontrolljoon“
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on kohustada Vabariigi Valitsust hindama ja rakendama meetmeid, mis tagaksid Eesti elanike ja riigi julgeoleku. Kontrolljoone sulgemine on üks võimalus vähendada riske, vältida ettenägematuid vahejuhtumeid ja tugevdada ajutise kontrolljoone kaitset.
+
+=== revoke_citizenship  [security/russia+]  Venemaa agressioonisõja avalikelt toetajatelt peaks saama ära võtta Eesti kodakondsuse ja elamisloa.
+    INFO: Isamaa eelnõud oleksid lubanud võtta kodakondsuse ja tühistada elamisloa inimestelt, kes avalikult toetavad Venemaa sõda Ukraina vastu. Eelnõud lükati tagasi.
+  - REJ 2023-10-11 #45 36-2 agree=against | status: TAGASI_LYKATUD
+    TITLE: Välismaalaste seaduse muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on luua õiguslik alus Venemaa Ukraina vastase agressioonisõja avalike toetajate elamislubade tühistamiseks ning välistada sellistele inimestele ka uute elamislubade ja viisade andmine.
+  - REJ 2023-11-15 #136 49-17 agree=against | status: TAGASI_LYKATUD
+    TITLE: Kodakondsuse seaduse muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on sätestada võimalus võtta ära Eesti kodakondsus isikutelt, kes avalikult toetavad Vene Föderatsiooni agressioonisõda Ukraina vastu. Käesoleva eelnõu seadusena vastuvõtmiseks on vaja Riigikogu koosseisu häälteenamust.
+
+=== ukraine_support  [security/russia+]  Eesti peaks Ukrainat rahaliselt toetama ka siis, kui see koormab Eesti eelarvet.
+    INFO: 2023. aastal otsustas Riigikogu katta Ukrainale antud laenu intressikulud ja anda riigigarantii Euroopa Investeerimispangale Ukraina ülesehitamiseks.
+  - FIN 2023-12-20 #258 73-10 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Riigikogu otsus „Ukraina laenu intressikulude katmine"
+    BY: Vabariigi Valitsus
+    INTRO: Ukraina laenu intressikulude katmise otsusega võtab Eesti kohustuse tasuda aastatel 2024-2027 Euroopa Liidu eelarvesse Euroopa Liidu poolt Ukrainale antud laenu intressimaksed maksimaalselt 5 890 628 euro ulatuses. ELi vastava määrusega loodi rahastamisvahend Ukraina toetamiseks 2023. aastal (MFA+). Selleks, et muuta laenud Ukraina jaoks soodsamaks, otsustasid ELi liikmesriigid laenude intressikulude katmise kuni aastani 2027, tasudes need sihtotstarbelise tuluna ELi eelarvesse. Selleks sõlmitakse iga liikmesriigiga eraldi leping, kus liikmesriigid osalevad vastavalt nende osakaalule ELi kogurahvatulus. Intressimaksete tasumine liikmesriikide poolt võimaldab Ukrainal keerulisel ajal vähendada koormust riigieelarvele andes võimaluse riigi majandust toetada.
+  - FIN 2023-12-20 #336 68-9 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Riigikogu otsus „Riigigarantii andmine Euroopa Investeerimispangale Ukraina ülesehitamise toetamiseks"
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga tehakse ettepanek toetada Euroopa Investeerimispanga (EIB) poolt Ukraina toetamiseks loodud fondi (EU4U) 10 miljoni euro suuruse riigigarantiiga. Garantii andmine toetuse asemel võimaldab hajutada kulusid tulevikku, olles samal ajal solidaarne teiste riikidega Ukraina toetamisel. Garantii suurus on samas suurusjärgus Läti ja Leedu planeeritava osalusega EU4U fondis. Koostöös teiste ELi liikmesriikidega aitab Eesti kaasa Ukraina makromajandusliku stabiilsuse taastamisele ning riigi kohese vastupanu- ja taastumisvõime tugevdamisele. See aitab tagada Ukraina valitsemissektori võla jätkusuutlikkust ja riigi võimet täita oma finantskohustusi. EIB kaudu tegutsemine on tõhusam, et saavutada abi piisavalt suur mõjuala ja tulemuslikkus, samuti aitab see vältida Ukraina ametiasutuste halduskoormuse suurendamist. Euroopa Liidu eelarve tagatised, millega ka EIB tegevusi Ukrainas on varem toetatud, on 2023. aastaks ammendunud. Loodud fondi kogutava rahaga saab EIB jätkata oma tegevust Ukrainas, mida hetkel EIB-l oma jõul pole võimalik teha. Fondi saavad panustada ELi liikmesriigid, Euroopa Komisjon, huvitatud riigid ja partnerid. Lisaks laenuressursile on fondis kavandatud 100 miljonit eurot tehnilise abiga seotud tegevusteks.
+
+=== bronze_soldier  [security/russia+]  Pronkssõduri kuju tuleks avalikust ruumist eemaldada.
+    INFO: EKRE tegi 2024. aastal valitsusele ettepaneku eemaldada Tallinna sõjaväekalmistul asuv Pronkssõduri kuju avalikust ruumist. Ettepanek lükati tagasi.
+  - FIN 2024-01-16 #104 14-54 agree=for | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele eemaldada nn. Pronkssõduri kuju avalikust ruumist"
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Soovitakse valitsuse otsust, et kõik okupatsioonivõimude punamonumendid, sh. Pronkssõdur, tuleb tervel Eesti territooriumil koheselt maha võtta. Otsus tuleb viivitamatult ellu viia.
+
+=== reservist_guns  [security/None]  Reservväelased peaksid hoidma relva ja laskemoona kodus.
+    INFO: EKRE tegi 2024. aastal ettepaneku kohustada reservväelasi hoidma tulirelva koos laskemoonaga alaliselt kodus, et kiirendada mobilisatsiooni. Ettepanek ei saanud toetust.
+  - FIN 2024-06-03 #331 13-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele kohustada kõiki reservväelasi hoidma kodus alaliselt tulirelvi koos arvestatava laskemoona kogusega ning anda reservväelastele selleks ka vajadusel finantsabi“
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõu seletuskirjas põhjendatakse ettepanekut, et võttes arvesse hiljutist terrorirünnakut Iisraelis rahumeelsete kodanike vastu, mille esmase tõrjumisega said Iisraeli kodanikud hakkama tänu sellele, et nad omasid kodus kaitsevahendeid, ja arvestades ka meie agressiivset idanaabrit ja tema vallutustegevust Ukrainas, peame vältimatult vajalikuks tõsta esmast Eesti Vabariigi kaitsevõimet nii diversioonijõukude kui viienda kolonni väljaastumiste vastu ja näeme seda ühe osana nn laiapindsest riigikaitsest
+
+=== georgia  [foreign/russia+]  Eesti peaks avalikult hukka mõistma Gruusia valitsuse demokraatiavastased sammud.
+    INFO: Riigikogu võttis 2024. aastal vastu avalduse, mis mõistis hukka Gruusia „välisagentide“ seaduse ja toetas Gruusia euroatlantilist kurssi.
+  - FIN 2024-06-11 #449 57-13 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Riigikogu avaldus „Demokraatia kriisist Gruusias"
+    BY: Kalle Laanet, Anti Haugas, Katrin Kuusemäe, Valdo Randpere, Tanel Kiik, Igor Taro, Toomas Kivimägi, Mati Raidma, Jürgen 
+    INTRO: Eelnõuga mõistetakse hukka Gruusia valitsuse ja võimuerakonna läbi viidud demokraatiavastased sammud, mis Gruusia rahva selge enamuse tahte vastaselt seavad kahtluse alla Gruusia euroatlantilise kursi. Saadikud osutavad eelnõus, et vaatamata laialdastele protestidele, Euroopa Liidu ja Gruusia liitlaste üleskutsetele ja Gruusia presidendi vetole võttis Gruusia parlament 28. mail valitsuspartei Gruusia Unistus häältega vastu välismõju läbipaistvuse seaduse, mis on ajendatud Venemaa Föderatsiooni niinimetatud välisagentide seadusest, mida Putini režiim kasutab kodanikuühiskonna, ajakirjanduse ja poliitilise opositsiooni represseerimiseks. Seletuskirja kohaselt on EL, Euroopa Nõukogu Veneetsia komisjon ja Gruusia kodanikuühiskond kuulutanud seaduse Euroopa Inimõiguste Konventsiooni ning ÜRO kodaniku- ja poliitiliste õiguste rahvusvahelise paktiga vastuolus olevaks, kuna rikub õigusriigi, seaduslikkuse ja proportsionaalsuse, samuti diskrimineerimise keelu põhimõtteid. Eelnõu kohaselt mõistab Riigikogu hukka Gruusia valitsuse ja parlamendienamuse tegevuse välismõju läbipaistvuse seaduse vastuvõtmisel ja ELiga kokkulepitu hülgamise ning kutsub Gruusia parlamenti ja valitsust välismõju läbipaistvuse seaduse viivitamatult tühistama. Samuti kutsub Riigikogu eelnõu kohaselt Gruusia valitsust üles loobuma vägivallast meeleavaldajate, kodanikuühiskonna ja opositsioonipoliitikute vastu, läbi viima seaduslikku uurimist rahulike protestijate kallal vägivalda tarvitanud ametivõimude ja isikute suhtes, kinni pidama lubadusest edendada õigusriiklust ja kaitsta inimõigusi ning ellu viima reforme, mida nõuab Gruusia kodanike valdav enamus ja mis on ELiga liitumise eeltingimuseks.
+
+=== jerusalem_embassy  [foreign/None]  Eesti saatkond Iisraelis tuleks viia Tel Avivist Jeruusalemma.
+    INFO: EKRE tegi 2024. aastal valitsusele ettepaneku viia saatkond Jeruusalemma. Ettepanek ei saanud toetust.
+  - FIN 2024-09-23 #325 14-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele viia Eesti Vabariigi suursaatkond lisraelis Tel Avivist Jeruusalemma"
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: (none)
+
+=== swedish_prisoners  [justice/migration-]  Eesti võiks rentida vanglakohti Rootsile.
+    INFO: Eesti ja Rootsi lepingu järgi saab Rootsi kohtus süüdi mõistetud vange hoida Tartu vanglas. Valitsuse sõnul toob see tulu ja hoiab vangla töös; vastaste sõnul on see julgeolekurisk.
+  - FIN 2026-06-10 #682 52-42 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Eesti Vabariigi ja Rootsi Kuningriigi vahelise Eesti Vabariigis Rootsi Kuningriigi vanglakaristuste täideviimise kokkuleppe ratifitseerimise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Ratifitseerimise seaduse eesmärk on ratifitseerida Eesti Vabariigi ja Rootsi Kuningriigi vaheline leping mille eesmärgiks on õigusliku aluse loomine välisriigi vangide üleandmiseks ja nende karistuse täideviimiseks Eestis. Kokkuleppes sätestatakse poolte õigused ja kohustused, reguleeritakse praktilisi aspekte nt vangla tingimused, kulude jaotus ja järelevalve.
+  - FIN 2026-06-10 #773 52-35 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Karistusseadustiku, kriminaalmenetluse seadustiku ja vangistusseaduse täiendamise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Muudatuste eesmärk on võimaldada vastava välislepingu olemasolu korral viia Eesti vanglates täide välisriigi kohtus mõistetud vanglakaristusi. Vanglarendi eesmärk on Tartu Vangla pindade sihtotstarbelises kasutuses hoidmine ja vangla personali hõivatuna hoidmine. Lisaks on muudatuse laiemaks eesmärgiks vähendada riigi kulusid, suurendada tulusid ning aidata sellega kaasa riigirahanduse jätkusuutlikkuse tagamisele.
+
+=== foreign_labour  [migration/migration-]  Tööjõupuudusega valdkondades tuleks välistööjõu palkamist lihtsustada.
+    INFO: 2024. aastal lihtsustati kõrgelt kvalifitseeritud välistöötajate tulekut (ELi sinine kaart). 2026. aastal kaotati tööjõupuudusega aladel sisserände piirarv ja töötukassa loa nõue.
+  - FIN 2024-03-20 #349 53-8 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Välismaalaste seaduse muutmise seadus (Euroopa Liidu sinine kaart)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga muudetakse välismaalaste seadust ja viiakse see ELi direktiiviga kooskõlla. Eelnõu eesmärk on soodustada kolmandate riikide kodanike tööle asumist kõrget kvalifikatsiooni nõudvatel töökohtadel. Liikmesriigid võivad säilitada kõrgelt kvalifitseeritud töötajaid käsitlevad siseriiklikud kavad paralleelselt ELi sinise kaardi süsteemiga. Samas lisavad uued reeglid mitu sätet, millega tagatakse, et ELi sinise kaardi omanikud ja nende pereliikmed ei satuks riiklike lubade omanikest ebasoodsamasse olukorda. Seaduse muutmisega täpsustatakse muu hulgas kõrgema kutsekvalifikatsiooni mõistet ja haridusnõudeid, millele peab Euroopa Liidu sinise kaardi valdaja haridus vastama. Samuti reguleeritakse kõrgema tasandi kutseoskusi, mida peetakse sinise kaardi taotlemisel samaväärseks kõrghariduskvalifikatsiooni kinnitavate teadmiste, oskuste ja pädevusega. Sinise kaardi taotlemiseks peab tööleping edaspidi olema sõlmitud vähemalt kuueks kuuks senise ühe aasta asemel. Direktiiviga viiakse kooskõlla sinise kaardi valdajale lubatud töötuks olemise aeg. Praegu võib sinise kaardi valdaja selle kehtivusajal olla töötu ühel korral kuni kolm kuud, edaspidi võib ta sinise kaardi kehtivusajal olla töötu kokku kuni kolm kuud, kui tal on sinine kaart olnud alla kahe aasta või kokku kuni kuus kuud, kui tal on sinine kaart olnud vähemalt kaks aastat. Samuti täpsustatakse ELi sinise kaardi omanike liikuvustingimusi ja muudetakse soodsamaks pere taasühinemine.
+  - FIN 2026-05-04 #785 45-31 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Välismaalaste seaduse muutmise seadus (tööjõupuudusega tegevusalade erisus)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu muudatused näevad ette leevendada kvalifitseeritud tööjõu puudust, mis piirab Eesti ettevõtete konkurentsivõimet ja pidurdab majanduskasvu. OSKA prognooside kohaselt jääb Eestis igal aastal puudu ligikaudu 1400 tippspetsialisti ja 700 oskustöötajat, kelle vajadust ei kata Eesti haridussüsteemi lõpetajad. Olulisema muudatusega asendatakse senine lühiajalise töötamise erisus tööjõupuudusega tegevusalade erisusega. Tööjõupuudusega tegevusaladel võimaldatakse tähtajalist elamisluba töötamiseks soodsamatel tingimustel. Seaduse jõustudes ei hakata nendel tegevusaladel kohaldama piirarvu ja eraldi ei ole vaja taotleda Eesti Töötukassa luba. Palgakriteeriumiks määratakse 80% Eesti keskmisest brutokuupalgast, mis vastab paremini oskustöötajate tegelikule palgatasemele ja välistab odava tööjõu sissetoomise. Tööjõupuudusega tegevusalade loetelu koostatakse selgete kriteeriumide alusel, milles arvestatakse: OSKA tööjõuvajaduse prognoosi; tegevusala ekspordi osatähtsust ja keskmist töötasu. Praegu on erisus eelkõige suunatud töötleva tööstuse ning veonduse ja laonduse sektoritele. Loetelu kehtestab valitsus kuni viieks aastaks. Tööjõupuudusega tegevusaladel töötamiseks antavatele elamislubadele kehtestatakse aastane mahupiirang, mis sõltub majanduskeskkonnast: majanduskasvu tingimustes kuni 0,2% alalisest elanikkonnast (u 2600 luba); muudes tingimustes kuni 0,1% alalisest elanikkonnast (u 1300 luba). Majanduskasvu hindamisel lähtutakse rahandusministeeriumi jooksva aasta SKP reaalkasvu prognoosist, mis peegeldab paremini tegelikku majandusolukorda. Hinnanguliselt toob seaduse muudatus lisamaksutulu perioodil 2026–2029 aastatel orienteeruvalt 14–27 miljonit eurot aastas. Kumulatiivne maksutulu võib ulatuda 37–65 miljoni euroni aastas, kui enamik välistöötajaid jääb Eestisse pikemaks ajaks.
+  - FIN 2026-05-04 #786 41-25 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Välismaalaste seaduse ja sellega seonduvalt teiste seaduste muutmise seadus (ühtne luba)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu eesmärk on võtta Eesti õigusesse üle ELi vastav direktiiv ehk nn ühtse loa direktiiv, mis reguleerib kolmandate riikide kodanike elamis- ja töötamisõigust ning tagab välistöötajate võrdse kohtlemise. Muudatused on plaanitud jõustuma 22. mail 2026, mis on direktiivi ülevõtmise tähtaeg. Edaspidi võib töötamiseks antud tähtajalise elamisloa kehtivusajal vahetada tööandjat ilma uut elamisluba taotlemata. Piisab, kui uus tööandja registreerib töökohavahetuse politsei- ja piirivalveametis, kes teeb otsuse kuni 30 päeva jooksul. Uue tööandja juures töötamisel kehtivad tavapärased töötamise nõuded, näiteks palgakriteerium ja töötukassa luba, et vältida korra väärkasutust. Muudatus vähendab oluliselt halduskoormust ja kiirendab tööandja vahetamist. Töötamiseks antud elamisloa alusel võib välistöötaja edaspidi olla tööta senise 90 päeva asemel kuni 3 või 6 kuud, sõltuvalt elamisloa kestusest: alla 2 aasta kehtinud elamisloa puhul kuni 3 kuud; vähemalt 2 aastat kehtinud elamisloa puhul kuni 6 kuud. Erandjuhtudel võib töötaolek kesta kuni 9 kuud. Lisaks laieneb töötaoleku lubatav alus ka muudele töölepingu lõppemise põhjustele, sh töötaja enda algatusel. Kui töötaolek kestab üle 3 kuu, peab välismaalane tõendama piisavate rahaliste vahendite olemasolu Eestis elamiseks. Pikaajalise viisaga töötamisel Eestis viibivatel inimestel tekib õigus mitmetele sotsiaalkindlustushüvitistele, näiteks vanemahüvitis, töövõime- ja pensionihüvitised. See tekib eeldusel et üldised kvalifitseerumistingimused on täidetud. Õigus kehtib ainult neile, kes reaalselt Eestis töötavad ja kellel on vastav viisa. Peretoetused välistöötajatele ei laiene. Välismaalaste tööle võtmise seadusrikkumiste arv on viimastel aastatel kasvanud. Kui 2021. aastal registreeriti 380 vastutusele võtmist, millest vaid ühel juhul karistati juriidilist isikut, siis 2024. aastal tuvastati juba 524 rikkumist ning juriidilisi isikuid võeti vastutusele 38 korral. Kehtivad trahvimäärad pärinevad 2010. aastast ja on ajale jalgu jäänud ega täida karistusõiguslikku eesmärki. Mõne rikkumise eest on juriidilise isiku maksimaalne trahv 3200 eurot, mis ei ole paljudele ettevõtetele tegelik heidutus. Seoses sellega tõstetakse juriidiliste isikute trahvimäärasid, seades maksimaalseks trahviks oluliste rikkumiste korral 100 000 eurot. Eesmärk on suurendada sanktsioonide mõjusust ja ennetada rikkumisi.
+
+=== eu_asylum  [migration/migration-]  Eesti peaks rakendama ELi ühist rände- ja varjupaigareformi.
+    INFO: ELi rände- ja varjupaigapakt toob kaasa kiirema varjupaigamenetluse välispiiril ja liikmesriikide solidaarsusmehhanismi. Eesti võttis selle üle 2026. aastal.
+  - FIN 2026-05-18 #831 53-20 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Välismaalasele rahvusvahelise kaitse andmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Seadust muudetakse, et võtta Eesti õigusesse üle Euroopa Liidu rahvusvahelise kaitse- ja rändehalduse reform ehk ELi ühise varjupaigasüsteemi uuendatud õigusaktid. Reformi põhieesmärgid on kindlamalt kaitstud ELi välispiir, kiirem rahvusvahelise kaitse ja tagasisaatmise menetlus, liikmesriikide vahel toimiv ja tasakaalustatud solidaarsusmehhanism. Muudatuste suure mahu tõttu on koostatud uus välismaalasele rahvusvahelise kaitse andmise seaduse terviktekst ning kehtiv seadus tunnistatakse kehtetuks. Eelnõu jõustumisel muutub rahvusvahelise kaitse menetlus Eestis kiiremaks, õiglasemaks ja läbipaistvamaks. Samal ajal muutub ELi varjupaigasüsteemi kuritarvitamine oluliselt raskemaks. Eelnõu seadusena jõustumisel paraneb kontroll sisserände üle ning ebaseaduslik sisenemine ELi välispiirilt ja loata liikumine Schengeni alal muutub keerulisemaks. Piirimenetluse rakendamine lubab teha otsuseid juba piiril, taotlejal ei teki menetluse ajal Eestis viibimise õigust ning kaitse andmata jätmise korral on võimalik inimene kiiresti tagasi saata. Menetlused muutuvad ELis ühtsemaks. Liikmesriigid hakkavad vastastikku tunnustama üksteise toiminguid, mis välistab olukorra, kus isik, kellele on näiteks Saksamaal kaitse andmisest keeldutud, saab uue menetluse Eestis. Samuti luuakse ELi-ülene rändeinfosüsteem (Eurodac), mille kaudu kogutakse ja vahetatakse rohkem andmeid. Varjupaigataotlejate kohustused täpsustuvad ning nende täitmata jätmisel on tagajärjed. Näiteks on võimalik piirata liikumisvabadust (sh kohustus elada kindlaksmääratud kohas või regulaarselt registreeruda), mis on Eestis juba kasutusel ja muutub nüüd ELi-üleselt ühtsemaks. See vähendab loata liikumist liikmesriikide vahel. Taotlejate õigused on samal ajal paremini tagatud. Taotlejatel tekib õigus tasuta õigusabile juba menetluse algul, mis aitab kaitsta nende huve ja võib vähendada hilisemaid kohtuvaidlusi. Lisaks käivitub solidaarsusmehhanism, mille kaudu liikmesriigid saavad rändesurve korral üksteist toetada. See tähendab kas rahalist panust, ekspertide ja tehnika lähetamist või vajadusel inimeste ümberpaigutamist. Eesti saab igakordselt otsustada, millisel viisil panustada. Juba varasemalt on valitsus võtnud vastu seisukoha, et Eestisse inimesi ümber ei paigutata.
+
+=== citizenship_language  [migration/migration+]  Eesti kodakondsuse saamiseks peaks nõudma eesti keele oskust vähemalt B2 tasemel.
+    INFO: Praegu on naturalisatsiooni keelenõue B1. Isamaa eelnõud oleksid tõstnud selle B2-le (teises eelnõus koos riigi poolt hüvitatava keeleõppega). Eelnõud lükati tagasi.
+  - REJ 2023-10-12 #56 33-2 agree=against | status: TAGASI_LYKATUD
+    TITLE: Kodakondsuse seaduse muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on sätestada naturalisatsiooni korras Eesti kodakondsuse taotlejatele esitatav eesti keele oskuse nõue vähemalt B-2 tasemel.
+  - REJ 2025-11-13 #715 40-9 agree=against | status: TAGASI_LYKATUD
+    TITLE: Kodakondsuse seaduse muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on sätestada naturalisatsiooni korras Eesti kodakondsuse taotlejatele esitatav eesti keele oskuse nõue vähemalt B-2 tasemel ja samas tagada riigi poolt kodakondsuse taotlejatele ka eesti keele õppe kulude hüvitamine ka B-2 tasemel.
+
+=== citizenship_birth  [migration/migration-]  Eestis sündinud ja siin elavate vanematega lapsed peaksid saama Eesti kodakondsuse, kui neil muud kodakondsust pole.
+    INFO: Valitsuse 2026. aasta eelnõu järgi saaks Eestis sündiv kodakondsuseta laps Eesti kodakondsuse; samas karmistatakse muid kodakondsuse andmise ja äravõtmise reegleid. Isamaa ja EKRE ettepanek eelnõu tagasi lükata ei läinud läbi.
+  - REJ 2026-09-15 #932 22-61 agree=against | status: I_LUGEMINE_LOPETATUD
+    TITLE: Kodakondsuse seaduse muutmise seaduse ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga lahendatavad probleemid on, et Eestis sündiv kodakondsuseta laps, kes kehtiva regulatsiooni kohaselt jääb kodakondsuseta, saab edaspidi Eesti kodakondsuse. Samuti tagatakse muudatustega, et Eesti kodakondsuse taotlejatel on tegelik ja vahetu side Eesti riigiga, mis aitab paremini veenduda, et Eesti kodakondsuse taotlejad täidavad Eesti Vabariigi seadusi ja järgivad põhiseaduslikku korda. Samuti on vajalik luua Eesti kodakondsuse äravõtmise ja kaotanuks lugemise sätete õigusselgus. Eeltoodust tulenevalt on eelnõu eesmärk võimaldada igal Eestis sündival ja vanematega siin elaval lapsel omandada Eesti kodakondsus. Muudatus puudutab neid Eestis sündivaid kodakondsuseta lapsi, kelle vähemalt üks kodakondsuseta vanem on lapse sündimise ajaks elanud Eestis seaduslikult vähemalt viis aastat ja teine kodakondsuseta vanem elab samuti Eestis elamisloa alusel. Samuti tagada, et Eesti kodakondsuse taotlejatel oleks tegelik ja vahetu side Eesti riigiga, ning veenduda, et nad täidavad Eesti Vabariigi seadusi ja järgivad põhiseaduslikku korda.
+
+=== citizenship_crime  [migration/migration+]  Korduvalt kuritegude eest karistatud inimestele ei tohiks anda Eesti kodakondsust.
+    INFO: Isamaa eelnõu oleks keelanud kodakondsuse andmise ja taastamise inimestele, keda on korduvalt karistatud tahtlike kuritegude eest. Eelnõu lükati tagasi.
+  - REJ 2024-12-05 #522 45-9 agree=against | status: TAGASI_LYKATUD
+    TITLE: Kodakondsuse seaduse muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu eesmärk on välistada Eestis kodakondsuse andmine ja taastamine isikutele, keda on kriminaalkorras korduvalt karistatud tahtlike kuritegude eest.
+
+=== taxi_language  [language/migration+]  Takso- ja kullerijuhtidelt tuleks nõuda eesti keele oskust.
+    INFO: Isamaa eelnõud oleksid kehtestanud keelenõuded platvormitöötajatele ja taksojuhtidele ning tugevdanud eesti keele kasutamist avalikus ruumis. Eelnõud lükati tagasi.
+  - REJ 2023-09-20 #20 50-10 agree=against | status: TAGASI_LYKATUD
+    TITLE: Keeleseaduse ja ühistranspordiseaduse muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõu muudatusettepanekud on keelevaldkonna õigusraamistiku ajakohastamiseks, et tugevdada eesti keele staatust riigikeelena ning eesti keele positsiooni ja nähtavust avalikus ruumis. Muudatuste eesmärk on tagada, et eesti keel oleks ühiskonnas peamine teabe- ja suhtluskeel. Olulisemad muudatused puudutavad avalik-õiguslike juriidiliste isikute eestikeelset asjaajamist, võõrkeelsete kaubamärkide, audioreklaami ning riigi ja kohaliku omavalitsuse asutuste veebiaadresside keelsust, samuti platvormitööd tegevate isikute keelenõudeid. Ühistranspordiseaduse muudatuse sisuks on taksojuhile nõutaval tasemel riigikeele oskuse nõude sätestamine teenindajakaardi saamise eeldusena.
+  - REJ 2024-05-14 #397 39-15 agree=against | status: TAGASI_LYKATUD
+    TITLE: Keeleseaduse ja ühistranspordiseaduse muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõuga soovitakse ajakohastada keelevaldkonna õigusraamistikku. Olulisemad muudatused puudutavad avalik-õiguslike juriidiliste isikute eestikeelset asjaajamist, võõrkeelsete kaubamärkide, audioreklaami ning riigi ja kohaliku omavalitsuse asutuste veebiaadresside keelsust, samuti platvormitööd tegevate isikute keelenõudeid. Ühistranspordiseaduse muudatuse sisuks on taksojuhile nõutaval tasemel riigikeele oskuse nõude sätestamine teenindajakaardi saamise eeldusena.
+  - REJ 2025-11-19 #723 45-18 agree=against | status: TAGASI_LYKATUD
+    TITLE: Keeleseaduse ja ühistranspordiseaduse muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõuga tehakse muudatusettepanekud keelevaldkonna õigusraamistiku ajakohastamiseks, et tugevdada eesti keele staatust riigikeelena ning eesti keele positsiooni ja nähtavust teeninduses. Muudatuste eesmärk on tagada, et eesti keel oleks ühiskonnas peamine teabe- ja suhtluskeel. Olulisemad muudatused puudutavad platvormitööd tegevatele isikutele keelenõuete kehtestamist. Ühistranspordiseaduse muudatuse sisuks on taksojuhile nõutaval tasemel riigikeele oskuse nõude sätestamine teenindajakaardi saamise eeldusena.
+
+=== language_fines  [language/migration+]  Keeleseaduse rikkumise eest peaksid trahvid olema suuremad.
+    INFO: EKRE eelnõud oleksid tõstnud keeleseaduse rikkumise trahve ja lisanud uusi mõjutusvahendeid. Eelnõud lükati tagasi.
+  - REJ 2023-09-13 #1 10-48 agree=against | status: I_LUGEMINE_LOPETATUD
+    TITLE: Keeleseaduse muutmise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõuga tõstetakse keeleseaduse rikkumisega seotud trahvimäärasid ning täiendatakse seadust uute mõjutusvahenditega. Eelnõu ei sisalda uusi, vähetuntud ega võõrkeelseid termineid. Eelnõu ei ole seotud Euroopa Liidu õigusega.
+  - REJ 2024-01-24 #161 42-20 agree=against | status: TAGASI_LYKATUD
+    TITLE: Keeleseaduse muutmise seadus
+    BY: Henn Põlluaas, Helle-Moonika Helme
+    INTRO: Käesoleva eelnõuga tõstetakse keeleseaduse rikkumisega seotud trahvimäärasid ning täiendatakse seadust uute mõjutusvahenditega. Seaduse vastuvõtmiseks on vajalik Riigikogu lihthäälteenamus.
+
+=== russian_websites  [language/migration+]  Riigiasutuste kodulehtedel ei peaks olema venekeelseid versioone.
+    INFO: EKRE tegi 2024. aastal ettepaneku kaotada ministeeriumide ja teiste valitsusasutuste kodulehtede venekeelsed versioonid. Ettepanek ei saanud toetust.
+  - FIN 2024-04-10 #365 13-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele likvideerida ministeeriumide ja teiste valitsusasutuste kodulehtede venekeelsed versioonid“
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele kohustuseks likvideerida ministeeriumide ja teiste valitsusasutuste kodulehtede venekeelsed versioonid. Eestis on kodulehtede venekeelsed versioonid Vabariigi Valitsusel, kõigil üheteistkümnel ministeeriumil ja rohkem kui pooltel teistel valitsusasutustel. Seletuskirjas märgitakse, et riigikeele mittevaldamine tähendab ka Eesti avalikust teaberuumist eemalolekut. Seetõttu ei muutu ka muukeelse elanikkonna poliitilised hoiakud. Seega tuleb riigikeele oskuse parandamiseks ette võtta senisest tõhusamaid meetmeid: Eesti avalik ruum tuleb muuta eestikeelseks. Ilma selleta ei parane riigikeele oskus ja Eesti ühiskond ei muutu eestikeelseks.
+
+=== nuclear  [energy/None]  Eesti peaks rajama tuumajaama.
+    INFO: Riigikogu toetas 2024. aastal tuumaenergia kasutuselevõtu ettevalmistamist ja võttis 2026. aastal vastu tuumaenergia ja -ohutuse seaduse, mis loob õigusliku aluse tuumajaama rajamiseks.
+  - FIN 2024-06-12 #431 41-25 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Riigikogu otsus „Tuumaenergia Eestis kasutuselevõtu toetamine"
+    BY: Mario Kadastik, Eerik-Niiles Kross, Urve Tiidus, Andres Sutt, Eero Merilind, Õnne Pillak, Mait Klaassen, Valdo Randpere,
+    INTRO: Otsuse eelnõu võimaldab alustada Eestis tuumaenergia kasutuselevõtu ettevalmistamist ning selle jaoks sobiva õigusraamistiku loomist. Eelnõu kohaselt langetab Riigikogu põhimõttelise otsuse, kas lubada Eestis tuumaenergiat toota või mitte. Eelnõu põhineb eeskätt tuumaenergia töörühma aastatel 2021–2023 tehtud analüüsil, mille järelduseks on, et tuumaenergia kasutuselevõtt Eestis on teostatav. Eelnõu esitanud Riigikogu liikmed toetavad tuumaenergia kasutuselevõtu ettevalmistamist ning selle jaoks sobiva õigusraamistiku loomist. See hõlmab tuumaenergia ja -ohutuse seaduse eelnõu väljatöötamist ning vajadusel kehtivate õigusaktide muutmist ja täiendamist, tuumaenergia ohutut kasutamist reguleeriva asutuse loomist ning valdkondlike pädevuste arendamist.
+  - FIN 2026-06-17 #856 63-10 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Tuumaenergia ja -ohutuse seadus
+    BY: Vabariigi Valitsus
+    INTRO: Seaduse väljatöötamise eesmärk on luua Eestis terviklik õiguslik raamistik tuumaenergia rahumeelseks kasutamiseks ning tagada kõrge ohutustase kogu tuumaenergia kasutamise protsessi vältel. Eelnõu reguleerib tuumakäitiste kogu elukaart alates planeerimisest ja ehitamisest kuni käitamise, kasutusest kõrvaldamise ning tuumajäätmete lõppladustamiseni, samuti tuumamaterjali käitlemist ja transporti. Eelnõu seab piirangu tehnoloogia valikule, lubades kasutada vaid juba praktikas tõestatud lahendusi. Eelnõuga kehtestatakse tuumaohutusloa süsteem, riiklik järelevalve ning tarbijakaitse ja tehnilise järelevalve ameti roll sõltumatu regulaatorina. Eelnõus kehtestatakse ka põhimõte, et tuumajaama rajaja ja käitaja kannab täielikku vastutust rajatise ohutuse ning selle elukaare lõpus tekkivate kulude eest. Tuumajaama kasutusest kõrvaldamiseks luuakse riiklik dekomissioneerimisfond, kuhu käitaja kogub jaama tööajal raha jaama lammutamiseks ja jäätmete lõppladustamiseks. Eelnõu sätestab ka tuumajulgeoleku, füüsilise kaitse, hädaolukordadeks valmisoleku ning rahvusvaheliste kontrollimeetmete rakendamise põhimõtted. Lisaks reguleeritakse tuumajäätmete ja kasutatud tuumkütuse käitlemist, lõppladustamist ning nende kulude katmiseks vajalikke finantsmehhanisme. Eelnõuga täidetakse senised õiguslikud lüngad ning viiakse Eesti regulatsioon vastavusse ELi õiguse ja IAEA standarditega.
+
+=== renewables  [energy/climate-]  Riik peaks kiirendama tuuleparkide ja muu taastuvenergia rajamist.
+    INFO: Mitme seadusega on lühendatud taastuvenergia rajamise loamenetlusi ja võetud üle ELi taastuvenergia direktiiv. EKRE tegi ettepaneku peatada kõik tuuleparkide planeeringud.
+  - FIN 2024-05-28 #308 55-18 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Ehitusseadustiku ja teiste seaduste muutmise seadus (taastuvenergia kasutuselevõtu kiirendamine)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga luuakse uue loa liigina meretuulepargi hoonestusluba. Muudatustega koondatakse seni kolme erineva loamenetluse (hoonestusluba, vee erikasutuse keskkonnaluba ehk veeluba ja ehitusluba) nõuded üheks meretuulepargi hoonestusloa taotlemiseks. Kolme senise loamenetluse liitmisel tekkiv meretuulepargi hoonestusloa taotlemine on mahukam kui seni iga menetlus eraldi, ent see on kiirem, kuna dokumentide esitamist ja eri toiminguid on kokkuvõttes vähem. Meretuulepargi hoonestusloa saamine annab õiguse alustada tuulepargi ehitusega ja selleks vajaliku vee erikasutusega. Edaspidi väljastatakse vaid üks haldusakt, mis vähendab ka kohtuvaidluste arvu. Taastuvenergia projektid mõjutavad keskkonda ja seetõttu on projektide läbi töötamisel oluline roll keskkonnamõju hindamisel (KMH). Eelnõu järgi viiakse mitu seni üksteisele järgnenud KMH tegevust samaaegseks, mis vähendab nendele kuluvat aega. Samuti luuakse eelnõuga erisus ELi otsekohalduva taastuvenergia arendamise kiirendamise määrusega ettenähtud tuule- või päikeseparkide ajakohastamise projektide kiireks KMH-ks. Vajalikku tegevusluba on siis võimalik väljastada kuue ning teatud juhtudel kolme kuuga. Eelnõuga võetakse Eesti õigusesse üle ka Euroopa Parlamendi ja nõukogu direktiiv, et tõhustada üleeuroopalise transpordivõrgu (TEN-T) väljaarendamist. Direktiivi eesmärk on kiirendada liikmesriikide teede põhivõrgukoridoride projektide loamenetlust. Selleks luuakse ühtse ehitusloa menetluse õigusraamistik, mis vähendab halduskulusid ja hoogustab EL-i jaoks strateegiliselt tähtsate ühenduste ehitamist. Direktiiv annab diskretsiooni ühe konkreetse pädeva asutuse määramiseks. Direktiivi rakendamisega Eestile täiendavat mõju pole, sest sisuliselt on nõuded juba Eesti õiguses olemas, seadusesse viiakse normitehniline viide.
+  - FIN 2025-06-18 #541 46-12 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Planeerimisseaduse ja teiste seaduste muutmise seadus (taastuvenergia kasutuselevõtu kiirendamine)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõu muudatused käsitlevad sätteid, mille eesmärk on soodustada erinevate meetmete kaudu taastuvenergia kasutuselevõttu. Muudatusega reguleeritakse riigi eriplaneeringu menetluse muudatuste rakendumist pooleliolevatele menetlustele. Muudatus mõjutab peamiselt riigi eriplaneeringu koostamise korraldajaid. Eelnõu muudatuste eesmärk on täpsustada tuuleenergiast elektrienergia tootmise tasu maksmise sätteid, et tagada õigusselgus ning tasu õiglases määras maksmine ja jaotamine elanikele ning anda kohalikele omavalitsustele (KOVidele) suurem paindlikkus tasu maksmise üksikasjade üle otsustamisel. Selleks täpsustatakse tuuleenergiast elektrienergia tootmise tasu maksmise algust, milleks on tuuleelektrijaama ehitamise ja tuuleenergiast elektrienergia tootmise alustamise aeg. Tuuleenergiast elektrienergia tootmise tasule kehtestatakse vahemaksuperiood. Vahemaksuperiood on ajavahemik, mil tuuleelektrijaam juba toodab tuuleenergiast elektrienergiat, kuid tuuleelektrijaamal ei ole veel kasutusluba. Uue tasuperioodi jooksul makstakse tasu 70% tuuleenergiast elektrienergia tootmise tasust. Muudatustega täpsustatakse KOVi poolt elanikele makstava tasu sätteid, arvestades praktikas tekkinud küsimusi. Eelnõuga seotakse KOVi määra kehtestamine lahti eelarveaasta algusest. Edaspidi jõustub KOVi määr kuus kuud pärast vastuvõtmist. Muudatustega täpsustatakse ka elukohaga seotud tuuleenergiast elektrienergia tootmise tasu maksmise aluseid. Eelnõu muudatuste eesmärk on hõlbustada riigi eriplaneeringute ja tuuleparki kavandavate kohaliku omavalitsuse eriplaneeringute menetlemist ning tagada selle protsessi õigusselgus. Selleks täpsustatakse kehtivaid riigi eriplaneeringu ja tuuleparki kavandava kohaliku omavalitsuse eriplaneeringu koostamise rahastamise üleandmise sätteid ning riigi eriplaneeringu ja kohaliku omavalitsuse eriplaneeringu koostamise menetlusnorme. Samuti muudetakse riigi eriplaneeringu, sh asukoha eelvaliku lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi koostööd ning kaasamist puudutavaid menetlusnorme.
+  - FIN 2026-02-25 #697 50-25 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Atmosfääriõhu kaitse seaduse ja teiste seaduste muutmise seadus (taastuvenergia direktiivi muudatuste ülevõtmine)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga võetakse Eesti õigusesse üle EL taastuvenergia vastava direktiivi sätted. Eesmärk on suurendada taastuvenergia osakaalu, parandada energiatõhusust ja tagada energiajulgeolek. Muudatused puudutavad taastuvenergiajaamade ja taristu rajamist, loamenetluste lihtsustamist, päikeseenergia- ja soojuspumpade paigaldust, biometaani kasutamist ning biomassi säästlikkuse nõudeid. Seadus aitab täita Eesti ja EL energia- ning kliimaeesmärke.
+  - FIN 2025-04-09 #569 11-3 agree=against NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele peatada ajutiselt kõigi tuuleparkidega seoses algatatud planeeringute menetlemine, edasilükkava tähtajaga kuni ajakohastatud infraheli mõõtmiste metoodika ja selle helirõhutasemete piirväärtuste kehtestamiseni“
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele ettepanek peatada ajutiselt seoses kõigi tuuleparkidega algatatud planeeringute menetlemine edasilükkava tähtajaga kuni ajakohastatud infraheli mõõtmiste metoodika ja selle helirõhutasemete piirväärtuste kehtestamiseni.
+
+=== oil_shale  [energy/climate+]  Eesti peaks jätkama põlevkivi kaevandamist ja kasutamist energeetikas.
+    INFO: 2024. aastal peatati uute põlevkivi kaevandamislubade menetlused kuni 2026. aastani. Isamaa tegi 2023. aastal ettepaneku loobuda plaanist mitte avada uusi kaevandusi.
+  - FIN 2023-10-11 #50 8-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele analüüsida täiendavalt põlevkivi väärindamise ja kasutamise võimalusi"
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõuga soovitakse teha Vabariigi Valitsusele ettepanekud, et loobuda plaanist mitte avada uusi põlevkivikaevandusi ning analüüsida täiendavalt põlevkivi väärindamise ja kasutamise võimalusi ning langetada otsused pärast analüüsi valmimist.
+  - FIN 2024-12-18 #435 55-21 agree=against | status: UUESTI_ARUTAMINE
+    TITLE: Maapõueseaduse täiendamise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga sätestatakse põlevkivi kaevandamiseks antavate keskkonnalubade menetluste tähtajalise peatumise regulatsioon. Muudatuse kohaselt peatuvad kuni 2026. aasta 1. jaanuarini põlevkivi kaevandamisloa andmise või muutmise, sealhulgas mäeeraldise laiendamise taotluse menetlused ning tagastatakse seaduse jõustumisest kuni 2026. aasta 1. jaanuarini esitatud kaevandamise loa saamiseks või loa muutmiseks, sealhulgas mäeeraldise laiendamiseks esitatud taotlused. Kehtestatakse erand enne eelnõu jõustumist mäeeraldise laiendamiseks esitatud põlevkivi kaevandamise loa muutmise taotluste suhtes, kui taotlus on esitatud mäeeraldisega piirnevale alale ja loa kehtivusaega ei pikendata. Lisaks on erandiga lubatud kaevandamisloa muutmise taotlused, mille rahuldamisel ei suurendata muudetava kaevandamisloaga kaevandada lubatud põlevkivivaru kogust ega pikendata loa kehtivusaega. Kehtestatakse erand loa kehtivusaja pikendamisele, kui eesmärgiks on korrastamistööde lõpetamine. Lubade menetlemise peatumisega peatub ka juba algatatud keskkonnamõju hindamine. Erandi kehtestamine mäeeraldise laiendamise taotlustele on põhjendatud, kuna sellisel juhul ei avata uusi kaevandusi ja kasutatakse ära mäeeraldisega piirneva ala maavaravaru, mille hilisem kaevandamine oleks perspektiivitu ja tõenäoliselt ka majanduslikult mittetasuv. Loa kehtivusaja pikendamine korrastamise eesmärgil kuni kaheks aastaks on vajalik seetõttu, et võimaldab korrastamise nõuetekohast läbiviimist, sealhulgas vähendab riski, et korrastamiskohustus jääb riigi kanda.
+
+=== polluter_pays  [energy/climate-]  Saastetasud ja veoautode teekasutustasu peaksid tõusma, et suunata puhtama tehnoloogia poole.
+    INFO: 2023. aastal tõsteti järk-järgult saastetasusid ning seoti veoautode teekasutustasu heitgaasiklassiga („saastaja maksab“).
+  - FIN 2023-12-06 #300 57-32 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Keskkonnatasude seaduse, metsaseaduse ja tööstusheite seaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga ajakohastatakse saastetasumäärad. Uued saastetasumäärad kehtestatakse saasteainete väljutamise korral välisõhku, veekogusse, põhjavette ja pinnasesse ning ohtlike jäätmete ja põlevkivijäätmete kõrvaldamisel. Saastetasumäärad kehtestatakse 2024. kuni 2027. aasta kohta nii, et need igal aastal järk-järgult tõusevad. Saasteainete tasumäärade iga-aastase tõusu suurus lähtub saasteainete keskkonnamõjust ja ohtlikkusest ning vajadusest vähendada nende jõudmist keskkonda. Kallimad saastetasud aitavad kaasa rohepöörde elluviimisele, motiveerides ettevõtteid kasutama näiteks uuemaid tehnoloogiaid ja leevendusmeetmeid hea keskkonnaseisundi tagamiseks. Tasumäärade ette vaatav kehtestamine annab ettevõtjatele stabiilsuse ja investeerimiskindluse, mis on oluline investeerimisotsuste tegemisel. Samas aitab tasude järkjärguline muutmine kaasa sujuvamale üleminekule kõrgematele tasumääradele. Samuti muudetakse eelnõuga põlevkivi kaevandamisõiguse tasu ülemmäära. Eelnõuga lisatakse keskkonnatasude seadusesse uue tasuliigina raadamisõiguse tasu. Eesmärgiks piirata metsamaade pindala vähenemist ning rakendada printsiipi keskkonna saastaja või loodusvara kasutaja maksab. Metsamaa raadamist tuleb pikaajalisi elurikkuse ja kliimaeesmärke silmas pidades pidurdada, et vähendada maakasutussektoris süsinikuheitmeid, säilitada seotud süsiniku varu metsamaal, hoida alal metsadega seotud ökosüsteemiteenused ning suurendada asendusefekti mõju. Lisaks tõstetakse kalapüügiõiguse tasu piirmäärasid, mis vastaksid tänasele ootusele ressursi kasutamise õiglasel hinnastamisel. Praegused kalapüügitasu piirmäärad kehtivad aastast 2006, mil seadus sellisel kujul kehtestati. Teiseks eesmärgiks on läbi mõistliku tasu rakendamise vältida olukorda, kus püügivõimalusi hoitakse nö igaks juhuks, mistõttu sektorisse tulijatel ei ole võimalik püügivõimalusi saada või on sisenemisbarjäär ebamõistlikult kõrge.
+  - FIN 2023-12-04 #302 51-33 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Liiklusseaduse ja autoveoseaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga muudetakse seadusega kehtestatud veoauto teekasutustasu määrasid, mille eesmärgiks on veoautode energiatõhususe parandamine ning negatiivse keskkonnamõju vähendamine, rakendades rohkem „saastaja maksab“ printsiipi viisil, mis ei halvenda ebamõistlikult ettevõtjate konkurentsivõimet ja elanike toimetulekut. Eelnõu on seotud ELi vastava direktiivi Eesti õigusesse ülevõtmisega asjakohases ulatuses. Teekasutustasu määr sõltub veoauto ja selle haagise täismassist, EURO-heitgaasiklassist ja telgede arvust. Eelnõuga kavandatud päevane teekasutustasu määr jääb vahemikku 4-40 eurot (kehtiv päeva määr 9-12 eurot) ning aastane teekasutustasu määr vahemikku 200-2000 eurot (kehtiv aasta määr 500-1300 eurot). Teekasutustasu määrade diferentseerimisel, kus saastavamad ja raskemad veokid maksavad proportsionaalselt rohkem kui vähem saastavamad sõidukid, vähenevad Eestis sõitvate veoautode CO2 heitkogused eeldatavalt u 2,41 kt võrra esimesel aastal võrreldes stsenaariumiga, kui teekasutustasude suurused jääksid kehtivale tasemele. Lisaks muudetakse sätestatud trahviühikuid isikutele, kes lubavad teisi sõitma või juhivad ise veoautot teekasutustasu tasumata või kui teekasutustasu on tasutud väikesemas määras. Uued trahvimäärad on kooskõlas karistusseadustikuga sätestatud ulatuses ning piisavalt motiveerivad, et vältida teekasutustasu maksmata jätmist. Trahvide tõstmist puudutavad muudatused tulenevad riigisisesest vajadusest ja ei ole seotud direktiivi ülevõtmisega. Täiendavalt võetakse eelnõuga Eesti õigusesse üle ELi direktiivi reisijate- või kaubaveol kasutatavate teatavate maanteesõidukite juhtide alus- ja jätkuõppe kohta (kodifitseeritud) reisijaid vedavate juhtide vanust ja väljaõpet puudutavad sätted. Eelnõuga tehtav autoveoseaduse muudatus on seotud ELi direktiivi ülevõtmisega.
+
+=== climate_law  [energy/climate-]  Eesti vajab kliimaseadust, mis seab heitkoguste vähendamise eesmärgid.
+    INFO: Kliimakindla majanduse seaduse eelnõu seab suuna fossiilkütustest sõltuvuse vähendamiseks ja kliimaneutraalsuse poole. Opositsiooni ettepanek see esimesel lugemisel tagasi lükata ei läinud läbi.
+  - REJ 2026-06-09 #928 19-47 agree=against | status: I_LUGEMINE_LOPETATUD
+    TITLE: Kliimakindla majanduse seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõus on antud suund Eesti järk-järguliseks sõltuvuse vähendamiseks imporditavatest fossiilkütustest. Eelnõu tugevdab majanduse ja ühiskonna vastupanuvõimet kliimamuutustele. Selleks luuakse selge raamistik, mis suunab majanduse arengut puhta energia kasutuselevõtu, ressursitõhususe ja kliimaneutraalsuse poole. Eelnõu toetab ettevõtete konkurentsivõimet, soodustades innovatsiooni ja vähese heitega tehnoloogiate arengut. Olulisel kohal on kohalike ressursside suurem väärindamine ja ringmajanduse põhimõtete rakendamine, mis aitavad vähendada kulusid ja sõltuvust välistest sisenditest. Samuti parandab keskkonnahoidliku arengu suund ettevõtete ligipääsu rahastusele ning tugevdab nende positsiooni rahvusvahelistel turgudel. Kokkuvõttes aitab eelnõu kaasa majanduse pikaajalisele stabiilsusele, strateegilisele iseseisvusele ja inimeste heaolu kasvule. Seaduse väljatöötamisel on otsitud tasakaalu erinevate põhiseaduslike väärtuste vahel, kuivõrd ühelgi põhiõigusel, huvil ega eesmärgil ei ole automaatset esikohta teiste ees. See tähendab, et kliimakindla majanduse seaduse põhimõtete rakendamisel tuleb kaaluda ka teisi huvisid ja eesmärke, sh riigikaitselisi. Eelnõuga defineeritakse kliimaga seotud mõisted ja sätestatakse kliimaeesmärgid ning põhimõtted, mis toetavad kasvuhoonegaaside heite vähendamist ja kliimamuutuste mõjuga kohanemist.
+
+=== ets_reform  [energy/climate+]  ELi heitkogustega kauplemise süsteemi (ETS) tuleks leevendada, et hoida energiahinnad madalamad.
+    INFO: ETS paneb ettevõtted maksma süsinikuheite eest. 2025. aastal laiendati seda meretranspordile. Opositsioon on teinud ettepanekuid süsteemi reformida või selle riiklik jõustamine lõpetada.
+  - FIN 2025-09-17 #667 49-22 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Atmosfääriõhu kaitse seaduse ja teiste seaduste muutmise seadus (kasvuhoonegaaside heitkogustega kauplemise süsteemi direktiivi muudatuste osaline ülevõtmine)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga ajakohastatakse heitkoguse ühikutega kauplemise süsteemi (ELi HKS), millega lisatakse süsteemi meretransport, samuti tasuta heitkoguse ühikute kaotamine lennunduses ning moderniseerimis- ja innovatsioonifondide rahastuse suurendamine. Muudatustel on oluline majanduslik ja keskkonnamõju. Ettevõtete kulud võivad muudatustega suureneda, kuid samal ajal tekivad uued võimalused investeerida rohetehnoloogiatesse ning vähendada heitkoguseid. ELi HKSi laienemisel merendussektorile suureneb kohaldusalasse kuuluvate ettevõtete haldus- ja finantskoormus seoses lubatud heitkoguse ühikute soetamisega. Paiksete käitiste ja õhusõiduki käitajate halduskoormus seoses eelnõuga oluliselt ei muutu. Keskkonnaametile lisanduvad uued ülesanded heitkoguse seirel ja kontrollimisel.
+  - FIN 2026-05-13 #858 15-41 agree=for | status: TAGASI_LYKATUD
+    TITLE: Riigikogu avaldus „Euroopa Liidu konkurentsivõime tugevdamisest ning heitkogustega kauplemise süsteemi (ETS) reformimise vajadusest"
+    BY: Lauri Laats, Helir-Valdor Seeder, Aleksei Jevgrafov, Peeter Ernits, Priit Sibul, Urmas Reinsalu, Jaanus Karilaid, Andrei
+    INTRO: Avaldusega teeb Riigikogu Euroopa Komisjonile ning liikmesriikide parlamentidele ettepaneku algatada heitkogustega kauplemise süsteemi põhjalik reform, sealhulgas kaaluda senisest prognoositavama ja mõõdukama CO₂ hinnastamise mudeli kujundamist ning hinnata ETS 2 süsteemi otstarbekust ja mõju. Eesmärk on tagada, et Euroopa Liidu kliima- ja energiapoliitika toetaks tasakaalustatult nii keskkonnaeesmärkide saavutamist kui ka Euroopa tööstuse konkurentsivõimet, energiajulgeolekut ja inimeste toimetulekut.
+  - REJ 2026-06-04 #839 34-15 agree=against | status: TAGASI_LYKATUD
+    TITLE: Atmosfääriõhu kaitse seaduse muutmise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõu näeb ette lõpetada ELi heitkogustega kauplemise süsteemi riiklik jõustamine. Seletuskirjas märgitakse, et Euroopa Liidu rohepööre, mis on algusest peale olnud majanduslikult hukutav ning keskkonnakaitse seisukohast küsitav ideoloogiline ja enesehävituslik poliitika, on jõudnud tupikusse. See poliitika on põhjustanud tootmiskulude ja energiahindade järsu tõusu, ettevõtete sulgemise, töökohtade kadumise ning tööstuse massilise väljarände. Tulemuseks on Eesti ja kogu Euroopa konkurentsivõime järsk langus, mis ohustab meie majanduse jätkusuutlikkust, investeeringuid ja inimeste elatustaset.
+
+=== rail_baltic  [energy/climate+]  Rail Balticu ehitamine tuleks lõpetada.
+    INFO: Rail Baltic on Tallinnast Leedu-Poola piirini kulgev raudtee, mida rahastab suures osas EL. EKRE on teinud ettepaneku projektist loobuda.
+  - FIN 2025-09-24 #650 15-0 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele loobuda Rail Balticu projekti elluviimisest Eestis ja astuda välja kõikidest projektiga seonduvatest rahvusvahelistest lepingutest“
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele ettepanek loobuda Rail Balticu projekti elluviimisest Eestis ja astuda välja kõikidest projektiga seonduvatest rahvusvahelistest lepingutest.
+  - FIN 2026-03-25 #806 14-1 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele loobuda Rail Balticu projekti elluviimisest Eestis ja astuda välja kõikidest projektiga seonduvatest rahvusvahelistest lepingutest“
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõuga tehakse valitsusele ülesandeks loobuda Rail Balticu projekti elluviimisest Eestis ja astuda välja kõikidest projektiga seonduvatest rahvusvahelistest lepingutest. Seletuskirjas põhjendatakse, et Rail Balticu projekt on muutunud märkimisväärselt kallimaks võrreldes algsete prognoosidega, suurendades sellega põhjendamatult Eesti maksumaksjate kanda jäävat koormust. Samuti on ilmne, et projekt ei valmi õigeks tähtajaks ning on ilmne, et ta ei tasu isegi sotsiaalmajanduslikku aspekti arvestades ennast kunagi ära. Lisaks tuleb arvestada üha selgemaks muutuvat asjaolu, et Rail Balticu kaudu ei pruugi kunagi tekkida algselt lubatud kujul otseühendust Lääne-Euroopa raudteevõrgustikuga. Ilma kindla ühenduseta Euroopaga muutub projekt regionaalseks taristuks, mis ei tasu ennast strateegiliselt ega majanduslikult ära. Tänases olukorras ei ole põhjendatud jätkata sedavõrd kuluka ettevõtmisega, mille elluviimine on majanduslikus vaates ebamõistlikult riskantne.
+
+=== e_voting  [democracy/None]  E-hääletamine tuleks peatada.
+    INFO: Eestis saab valimistel hääletada internetis. EKRE on teinud ettepanekuid e-hääletamine lõpetada; 2024. aastal muudeti e-hääletamise regulatsiooni ja lubati kasutada Smart-ID-d.
+  - REJ 2023-09-20 #21 41-15 agree=against | status: TAGASI_LYKATUD
+    TITLE: Riigikogu valimise seaduse, kohaliku omavalitsuse volikogu valimise seaduse ja Euroopa Parlamendi valimise seaduse muutmise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõuga tunnistatakse kehtetuks eelnimetatud institutsioonide valimistel e-hääletamise võimalus. Ehk lõpetatakse Eestis e-valimised. Seletuskirjas märgitakse, et eelnõu lähtub eesmärgist tagada valimiste usaldusväärsus ja vastavus Eesti Vabariigi põhiseadusele.
+  - REJ 2023-12-20 #86 50-15 agree=against | status: TAGASI_LYKATUD
+    TITLE: Rahvahääletuse seaduse muutmise seadus
+    BY: Varro Vooglaid
+    INTRO: Rahvahääletuse seaduse muutmise seaduse eelnõuga tunnistatakse kehtetuks rahvahääletuste läbiviimisel e-hääletamise võimalus.
+  - FIN 2024-05-07 #344 57-27 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Riigikogu valimise seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga muudetakse elektroonilise hääletamise regulatsiooni. Korrastatakse õigusliku regulatsiooni, et tagada jätkuv avalikkuse usaldus valimistoimingute vastu. Eelnõuga luuakse õiguslik alus, et lisaks praegu kasutatavatele isikutuvastamise vahenditele saaks võtta kasutusele Smart-ID.
+  - FIN 2025-11-10 #679 25-1 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele töötada välja kiirkorras e-hääletamise peatamine"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse ettepanek peatada e-hääletamise läbiviimine Eesti Vabariigis kuni kontrollsüsteemide puuduste kõrvaldamiseni. Seletuskirjas viidatakse ODIHR (OSCE Demokraatlike Institutsioonide ja Inimõiguste Büroo) 2025. aasta õiguslikule hinnangule Eesti e-hääletamise kohta, mis annab põhjaliku ja kriitilise analüüsi meie internetipõhise valimissüsteemi kohta. Raportis tunnustatakse edusamme, kuid osutatakse ka tõsistele puudustele, mis ohustavad süsteemi usaldusväärsust, läbipaistvust ja valijate usaldust.
+
+=== compensation_mandates  [democracy/None]  Riigikogu valimistel peaksid kompensatsioonimandaadid saama enim hääli kogunud kandidaadid, mitte erakonna nimekirja järjekorras.
+    INFO: Praegu jagatakse kompensatsioonimandaadid erakonna üleriigilise nimekirja järjekorras. Keskerakonna eelnõu oleks reastanud kandidaadid saadud häälte järgi. Eelnõu lükati tagasi.
+  - REJ 2024-09-10 #412 50-10 agree=against | status: TAGASI_LYKATUD
+    TITLE: Riigikogu valimise seaduse muutmise seadus (kompensatsioonimandaadi saamine vastavalt kandidaadile antud häälte arvule)
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõu näeb ette kompensatsioonimandaatide süsteemi muutmise Riigikogu valimisel. Eesmärk on, et kompensatsioonimandaadi saaks kandidaat, kes saab rohkem hääli. Selleks reastatakse erakonna üleriigilises nimekirjas kandidaadid saadud häälte arvu alusel ning erakonnale kuuluvad kompensatsioonimandaadid lähevad kandidaatidele, kes on erakonna ümberreastatud üleriigilises nimekirjas eespool.
+
+=== voting_age_16  [democracy/values-]  Euroopa Parlamendi valimistel peaks saama hääletada alates 16. eluaastast.
+    INFO: Kohalikel valimistel saab Eestis hääletada alates 16. eluaastast. Riigikogu liikmete eelnõu oleks langetanud valimisea 16-le ka Euroopa Parlamendi valimistel. EKRE ettepanek see tagasi lükata ei läinud läbi.
+  - REJ 2024-05-29 #414 4-48 agree=against | status: SAADETUD_III_LUGEMISELE
+    TITLE: Euroopa Parlamendi valimise seaduse muutmise seadus (valimis- ja kandideerimisea langetamine)
+    BY: Enn Eesmaa, Irja Lutsar, Tanel Kiik, Kristo Enn Vaga, Raimond Kaljulaid, Annely Akkermann, Helmen Kütt, Igor Taro, Priit
+    INTRO: Eelnõuga langetatakse Euroopa Parlamendi valimistel hääletamisõiguse iga 16. eluaastale (kehtiva seaduse kohaselt on see 18) ja kandideerimisõiguse iga 18. eluaastale (kehtiva seaduse kohaselt on see 21).
+
+=== mp_pay_attendance  [democracy/None]  Riigikogu liikmete palk peaks sõltuma istungitel osalemisest.
+    INFO: Keskerakonna eelnõud oleksid sidunud Riigikogu liikmete palga ja hüvitised osalemisega täiskogu ja komisjonide istungitel. Eelnõud lükati tagasi.
+  - REJ 2024-12-10 #528 40-10 agree=against | status: TAGASI_LYKATUD
+    TITLE: Riigikogu liikme staatuse seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõu eesmärgiks on muuta Riigikogu liikmetele ametipalga maksmist sidudes parlamenditöös osalemine töötasu ja hüvitiste maksmisega.
+  - REJ 2026-03-11 #791 36-7 agree=against | status: TAGASI_LYKATUD
+    TITLE: Riigikogu liikme staatuse seaduse muutmise seadus
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõu eesmärgiks on muuta Riigikogu liikmetele ametipalga maksmist ja siduda see parlamenditöös osalemine töötasu ja hüvitiste maksmisega. Riigikogu liikmete töötasu ja hüvitised seatakse osaliselt sõltuvusse nende osalemisega täiskogu ning komisjonide istungitel.
+
+=== political_ads  [democracy/None]  Poliitreklaamile peaksid kehtima ranged märgistamise ja läbipaistvuse nõuded.
+    INFO: 2026. aasta seadusega võeti üle ELi poliitreklaami määrus: poliitreklaam peab kandma märgist ning selle tellija ja rahastaja peavad olema avalikud.
+  - FIN 2026-02-18 #696 42-26 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Reklaamiseaduse ja isikuandmete kaitse seaduse muutmise seadus
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga viiakse Eesti õigus vastavusse Euroopa Liidu poliitreklaami läbipaistvuse määrusega. Muudatuste eesmärk on tagada, et poliitreklaam oleks selgelt eristatav ning selle tellija, rahastaja ja avaldamise tingimused läbipaistvad. Poliitreklaami avaldamisele seatakse kaks suuremat nõuet. Poliitreklaam tuleb edaspidi avaldada koos poliitreklaamimärgisega ning sellise reklaami kohta tuleb koostada läbipaistvusteade. Poliitreklaami nõuetekohase märgistamise ja läbipaistvusteate olemasolu eest vastutab reklaami avaldaja. Poliitreklaamimärgis on osa konkreetsest reklaamist. Märgises antakse teada, et tegemist on poliitreklaamiga; kes on reklaami tellija; milliste valimiste, rahvahääletuse vm seadusandliku protsessiga on reklaam seotud; kas reklaami puhul on kasutatud suunamis- või reklaamiedastusmeetodeid; samuti viidatakse läbipaistvusteatele. Märgistused tuleb reklaamile lisada sõltumata andmekandjast, olgu tegu audiovisuaalse, trükimeedia-, interneti- või veebivälise reklaamiga. Poliitreklaami tellijad võivad olla kes tahes isikud või organisatsioonid, kes soovivad oma reklaamiga mõjutada poliitilisi otsustusprotsesse nii valimiste ajal kui ka valimistevahelisel ajal. Valimiste kontekstis on poliitreklaami tellijad näiteks erakonnad või nende liikmed, valimisliidud ja üksikkandidaadid. Eestis on 14 tegutsevat erakonda. 2023. aasta Riigikogu valimistel kandideeris kokku 968 kandidaati, neist 10 üksikkandidaati ja 9 erakonda. 2021. aasta kohaliku omavalitsuse valimistel kandideeris kokku 10 025 kandidaati, neist 43 üksikkandidaati, 136 valmisliitu ja 8 erakonda. 2024. aasta Euroopa Parlamendi valimistel kandideeris kokku 78 kandidaati, neist 5 üksikkandidaati ja 9 erakonda. Poliitreklaami tellijateks võivad olla aga ka paljud teised juriidilised või füüsilised isikud – see tuleneb poliitreklaami laiast mõistest, mis ei piiritle poliitreklaami ainult erakonnapoliitikaga või valimistega. Eelnõu puudutab nii reklaamiteenuse pakkujaid, meediaettevõtteid kui ka digiplatvorme. Lisaks hõlmab eelnõu välireklaami pakkujaid ja kohalikke omavalitsusi. Eelnõu näeb ette erinõuded internetipõhise poliitreklaami puhul, kui kasutatakse suunamis- ja edastusmeetodeid, mis põhinevad isikuandmete töötlemisel. Sellisel juhul tuleb teenusepakkujatel kehtestada sisestrateegiad ja pidada arvestust, et tagatud oleks nii isikuandmete kaitse kui läbipaistvuse nõuded. Muudatused tagavad poliitreklaami nõuetekohase läbipaistvuse ja aitavad ühtlustada selle reegleid kogu Euroopa Liidus.
+
+=== abolish_err  [media/econ+]  Rahvusringhääling (ERR) tuleks kaotada ja selle kanalid erastada.
+    INFO: EKRE eelnõu oleks likvideerinud ERR-i ja erastanud selle kanalid (v.a Klassikaraadio). Eelnõu lükati tagasi.
+  - REJ 2026-02-11 #758 46-9 agree=against | status: TAGASI_LYKATUD
+    TITLE: Eesti Rahvusringhäälingu seaduse kehtetuks tunnistamise seadus
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: Eelnõu näeb ette kaotada meediamaastikul maksumaksja rahaga ülal peetav meediakontsern ning luua rohkem eraõiguslikku avatud konkurentsi ning mitmekesisust avalikus infoväljas. Eelnõu tunnistab kehtetuks Eesti Rahvusringhäälingu seaduse ning likvideerib selle juriidilise isiku. Rakendussätetega määratakse ära, mis saab ERR-i portaalist, kanalitest ja arhiivist. Eelnõu paneb Riigikantseleile kohustuse erastada nii ERR-i portaal kui raadio- ja telekanalid. Erandiks on Klassikaraadio, mille tegevus antaks üle SA Eesti Kontserdile koos praegu ERR-i eelarves olevate vahenditega. Oluline osa Klassikaraadio poolt edastatavast sisust on juba täna tihedalt seotud Eesti Kontserdi toimimisega, nimetatud muudatus tõstab kanali kunstilist taset ning annab Eesti Kontserdile avaramad võimalused oma tegevust laiema publikuni viia. Ühtlasi oleks tagatud kõrgkultuuri avalikkusele pakkumine raadio vahendusel riikliku rahastuse toel. Teiseks erandiks on Vikerraadio kanal, mis antakse üle Riigikantseleile ning see hakkab kandma ohuteavituse edastamise kohustust. Tavaolukorras saab kanal jätkata meelelahutusliku sisu pakkumist, selleks antakse kanali eelarvelised vahendid likvideeritavast ERR-ist üle Riigikantseleile. ERR-i mahukas arhiiv antakse samuti koos eelarveliste vahenditega üle Filmiarhiivile. See tagab, et ERR-i ulatuslik audio- ning videomaterjal oleks jätkuvalt kätte saadav ja kasutatav avalikkuse poolt. Kõik ülejäänud kanalid tuleb erastada, ostuhuvi puudumisel sulgeda.
+
+=== anpr_cameras  [justice/None]  Politsei peaks saama numbrituvastuskaamerate andmeid salvestada ja kasutada.
+    INFO: Pärast vaidlusi numbrituvastuskaamerate andmete kasutamise üle loodi 2025. aastal selleks seaduslik alus. Kriitikud muretsevad eraelu puutumatuse pärast.
+  - REJ 2025-06-18 #670 12-48 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Politsei ja piirivalve seaduse täiendamise seadus
+    BY: Peeter Tali, Ando Kiviberg, Anti Haugas, Mati Raidma
+    INTRO: Eelnõuga lisatakse politsei-ja piirivalve seadusesse (PPVS) uus säte, millega luuakse õiguslik alus politsei numbrituvastuskaameratega jäädvustatud andmete salvestamiseks ja kasutamiseks.
+  - FIN 2025-10-08 #670 49-16 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Politsei ja piirivalve seaduse täiendamise seadus
+    BY: Peeter Tali, Ando Kiviberg, Anti Haugas, Mati Raidma
+    INTRO: Eelnõuga lisatakse politsei-ja piirivalve seadusesse (PPVS) uus säte, millega luuakse õiguslik alus politsei numbrituvastuskaameratega jäädvustatud andmete salvestamiseks ja kasutamiseks.
+
+=== higher_fines  [justice/None]  Trahvid peaksid olema senisest suuremad.
+    INFO: 2024. aastal kahekordistati trahviühik 4 eurolt 8 eurole, mis tõstis rahatrahve.
+  - REJ 2024-04-30 #415 23-53 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Karistusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (trahviühiku suurendamine)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga muudetakse karistusseadustikus (edaspidi KarS) sätestatud rahatrahvi määramise aluseks oleva trahviühiku suurust ja tõstetakse see kahekordseks ehk neljalt eurolt kaheksale eurole. Ühtlasi muudetakse rahatrahvi suuruse arvutamine paindlikumaks, kaotatakse ära piirang, mille kohaselt on väärteo eest võimalik määrata rahatrahvi minimaalselt kolm trahviühikut ehk kehtiva määra kohaselt 12 eurot. Muudatuse tulemusena saab määrata väärteo toimepanemise eest rahatrahviks edaspidi ka ühe trahviühiku suuruse summa ehk kaheksa eurot. Alaealiste kohtlemiseks luuakse erand ja nendele määratavate rahatrahvide arvutamisel tuleb lähtuda poolest seaduses sätestatud rahatrahvi suurusest. Kui seadus näeb suurima lubatud karistusena ette rahatrahvi kuni 300 trahviühikut, siis alaealisele on sama rikkumise eest võimalik määrata vaid kuni 150 trahviühiku suurune rahatrahv. Rahatrahvi suurendamise tõttu muudetakse ka väärteomenetluse seadustikku (edaspidi VTMS). Lubatud sõidukiiruse ületamise eest määratava hoiatustrahvi arvutamise aluseks olevaks summaks sätestatakse liiklusseaduses (edaspidi ka LS) senise viie euro asemel seitse eurot. Selle muudatuse tõttu suurendatakse ka kirjalikus hoiatamismenetluses lubatavat maksimaalset hoiatustrahvi.
+  - FIN 2024-06-12 #415 58-24 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Karistusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (trahviühiku suurendamine)
+    BY: Vabariigi Valitsus
+    INTRO: Eelnõuga muudetakse karistusseadustikus (edaspidi KarS) sätestatud rahatrahvi määramise aluseks oleva trahviühiku suurust ja tõstetakse see kahekordseks ehk neljalt eurolt kaheksale eurole. Ühtlasi muudetakse rahatrahvi suuruse arvutamine paindlikumaks, kaotatakse ära piirang, mille kohaselt on väärteo eest võimalik määrata rahatrahvi minimaalselt kolm trahviühikut ehk kehtiva määra kohaselt 12 eurot. Muudatuse tulemusena saab määrata väärteo toimepanemise eest rahatrahviks edaspidi ka ühe trahviühiku suuruse summa ehk kaheksa eurot. Alaealiste kohtlemiseks luuakse erand ja nendele määratavate rahatrahvide arvutamisel tuleb lähtuda poolest seaduses sätestatud rahatrahvi suurusest. Kui seadus näeb suurima lubatud karistusena ette rahatrahvi kuni 300 trahviühikut, siis alaealisele on sama rikkumise eest võimalik määrata vaid kuni 150 trahviühiku suurune rahatrahv. Rahatrahvi suurendamise tõttu muudetakse ka väärteomenetluse seadustikku (edaspidi VTMS). Lubatud sõidukiiruse ületamise eest määratava hoiatustrahvi arvutamise aluseks olevaks summaks sätestatakse liiklusseaduses (edaspidi ka LS) senise viie euro asemel seitse eurot. Selle muudatuse tõttu suurendatakse ka kirjalikus hoiatamismenetluses lubatavat maksimaalset hoiatustrahvi.
+
+=== speed_camera_signs  [justice/None]  Kiiruskaamerate ees peaks alati olema hoiatusmärk.
+    INFO: 2026. aasta seadusega muudeti kohustuslikuks märk automaatse liiklusjärelevalve ala ees, et varjatud kiirusmõõtmist ei tehtaks.
+  - FIN 2026-06-17 #835 57-12 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Liiklusseaduse täiendamise seadus
+    BY: Valdo Randpere, Madis Timpson, Marek Reinaas
+    INTRO: Eelnõuga kehtestatakse kohustuslik osutusmärk automaatse liiklusjärelevalve süsteemi kasutamise ala ees. Praegu puudub seadusest tulenev ühtne ja siduv kohustus teavitada liiklejaid automaatse liiklusjärelevalve süsteemi kasutamisega toimuvast kiirusemõõtmisest. See on viinud olukordadeni, kus kiirusemõõtmist tehakse varjatult, mis kahjustab õiglustunnet ja vähendab usaldust õiguskaitse vastu. Eelnõu eesmärk on tagada liiklusjärelevalve läbipaistvus, ennetav iseloom ja õiguspärasus. Kiirusemõõtmise peamine eesmärk ei ole karistamine, vaid liiklusohutuse parandamine ja õiguskuuleka käitumise soodustamine.
+
+=== surveillance_judge  [justice/None]  Jälitustoimingust teavitamata jätmise üle peaks otsustama kohtunik, mitte prokurör.
+    INFO: Isamaa eelnõu oleks andnud õiguse lubada jälitustoimingust teavitamata jätmist prokurörilt eeluurimiskohtunikule, et paremini kaitsta põhiõigusi. Eelnõu lükati tagasi.
+  - REJ 2025-12-03 #731 49-27 agree=against | status: TAGASI_LYKATUD
+    TITLE: Kriminaalmenetluse seadustiku muutmise seadus
+    BY: Isamaa fraktsioon
+    INTRO: Eelnõuga muudetakse kriminaalmenetluse seadustiku sätet, mis käsitleb jälitustoimingust teavitamist. Pakutud muudatuste kohaselt hakkaks jälitustoimingute mitte avalikustamise lubasid prokuröri asemel väljastama eeluurimiskohtunik. Eelnõu eesmärgiks on isikute põhiõiguste parem tagamine.
+
+=== tallinn_hospital  [health/econ-]  Riik peaks rahastama uue Tallinna Haigla rajamist.
+    INFO: Tallinna linn on kavandanud uut suurhaiglat. Keskerakond on teinud valitsusele ettepanekuid projekti toetada ja kaasrahastada; ettepanekud lükati tagasi.
+  - FIN 2023-09-28 #53 17-47 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele töötada välja tegevuskava Tallinna Haigla rajamiseks"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse Vabariigi Valitsusele ettepanek töötada välja tegevuskava Tallinna Haigla rajamiseks.
+  - FIN 2025-01-15 #498 13-1 agree=for NVA | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele eraldada vahendid Tallinna Haigla kaasfinantseerimiseks"
+    BY: Eesti Keskerakonna fraktsioon
+    INTRO: Eelnõuga tehakse ettepanek eraldada vahendid Tallinna Haigla kaasfinantseerimiseks. Seletuskirjas märgitakse, et Eesti vajab kaasaegse ruumilahendusega Tallinna Haiglat, mis arvestab tänapäevase nakkuskontrolli vajadusi, lisab haiglavoodeid, suurendab tervishoiusüsteemi võimekust kriisiolukordades, võimaldab meie piiratud meditsiinipersonali paremat koostööd ja parandab patsientidele raviteenuste kättesaadavust.
+
+=== school_vaccination  [health/None]  Koolis vaktsineerimiseks ei peaks lapsevanem enam kirjalikku nõusolekut andma (keeldumise võimalus jääb).
+    INFO: 2026. aasta nakkushaiguste seadusega kaotati kirjaliku nõusoleku nõue koolis vaktsineerimisel; vanemad saavad endiselt keelduda.
+  - REJ 2026-05-06 #889 9-43 agree=against | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Nakkushaiguste ennetamise ja tõrje seadus
+    BY: Vabariigi Valitsus
+    INTRO: Seadust muudetakse, et parandada nakkushaiguste ennetamist ning muuta tõhusamaks võitlust haiguspuhangutega ja tervisekriiside lahendamist. Eelnõuga muudetakse laste koolides vaktsineerimise korraldust. Lapse vaktsineerimisega nõustavad vanemad ei pea edaspidi esitama kooliõele kirjalikku nõusolekut. Need lapsevanemad, kes ei soovi last vaktsineerida, saavad sellest jätkuvalt keelduda. Muudatus vähendab tarbetut bürokraatiat, kuna kaotatakse toitlustusasutustes tervisetõendi nõue. Praegu nõutud tervisetõendid on olemuselt formaalsed ja ei pruugi vastata reaalsele olukorrale ega pakkuda kaitset. Samas jääb tööandja kohustuseks nakkustekitajate leviku vältimine ning riskirühmade kaitse töökohal. Lisaks täiendatakse infektsioonikontrolli nõudeid ja eeskirju hoolde- ja erihooldekodudes, et välistada nakkushaiguste levik. Eelnõu näeb ette asutuste vahelise juhtimismudeli ja ülesanded nakkushaiguse leviku peatamiseks. Muudatuse kohaselt võib rangeid piiranguid rakendada üksnes eriti ohtliku nakkushaiguse korral.
+  - FIN 2026-06-17 #889 51-6 agree=for | status: AVALDATUD_RIIGITEATAJAS
+    TITLE: Nakkushaiguste ennetamise ja tõrje seadus
+    BY: Vabariigi Valitsus
+    INTRO: Seadust muudetakse, et parandada nakkushaiguste ennetamist ning muuta tõhusamaks võitlust haiguspuhangutega ja tervisekriiside lahendamist. Eelnõuga muudetakse laste koolides vaktsineerimise korraldust. Lapse vaktsineerimisega nõustavad vanemad ei pea edaspidi esitama kooliõele kirjalikku nõusolekut. Need lapsevanemad, kes ei soovi last vaktsineerida, saavad sellest jätkuvalt keelduda. Muudatus vähendab tarbetut bürokraatiat, kuna kaotatakse toitlustusasutustes tervisetõendi nõue. Praegu nõutud tervisetõendid on olemuselt formaalsed ja ei pruugi vastata reaalsele olukorrale ega pakkuda kaitset. Samas jääb tööandja kohustuseks nakkustekitajate leviku vältimine ning riskirühmade kaitse töökohal. Lisaks täiendatakse infektsioonikontrolli nõudeid ja eeskirju hoolde- ja erihooldekodudes, et välistada nakkushaiguste levik. Eelnõu näeb ette asutuste vahelise juhtimismudeli ja ülesanded nakkushaiguse leviku peatamiseks. Muudatuse kohaselt võib rangeid piiranguid rakendada üksnes eriti ohtliku nakkushaiguse korral.
+
+=== covid_inquiry  [health/values+]  Riigikogu peaks moodustama uurimiskomisjoni COVID-19 vaktsiinidega seotud otsuste uurimiseks.
+    INFO: EKRE tegi 2025. aastal ettepaneku moodustada uurimiskomisjon COVID-19 mRNA vaktsiinidega seotud asjaolude uurimiseks. Ettepanek lükati tagasi.
+  - REJ 2025-03-13 #557 40-10 agree=against | status: TAGASI_LYKATUD
+    TITLE: Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine COVID-19 modifitseeritud mRNA vaktsiinidega seonduvate ohtude hindamiseks"
+    BY: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    INTRO: (none)
+

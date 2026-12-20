@@ -1,0 +1,514 @@
+### 1. Tulumaksuseaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Rahanduskomisjon
+    15 337:REJ:2023-11-08  11-43  REF:0/25/0/10  E200:0/11/0/2  SDE:0/4/0/4  ISA:0/0/0/7  KESK:0/3/0/11  EKRE:10/0/0/4  IND:1/0/0/2
+    INTRO: Eelnõuga muudetakse füüsilise isiku maksustatavast tulust koolituskulude mahaarvamise tingimusi. Eelnõu pikendab noorte huviharidusega seotud kulude mahaarvamise õigust üle 18-aastaste õppijate puhul kuni põhikooli, gümnaasiumi või kutseõppe tasemeõppe lõppemiseni või õpilase kooli nimekirjast väljaarvamiseni. Lisaks pikendatakse eelnõuga Ukraina territoriaalse terviklikkuse ja suveräänsuse säilitamise eesmärgil ning sihtotstarbeliselt humanitaarabi andmiseks ja korraldamiseks tulumaksuvabade annetuste ja kingituste tegemise võimalust aasta võrra. Õigusselguse huvides täpsustatakse eelnõuga ka investeerimisriskiga elukindlustuslepingu alusel saadavatest väljamaksetest varem tasutud kindlustusmaksete mahaarvamise tingimusi.
+
+### 2. Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 341:REJ:2023-11-14  11-52  REF:0/31/0/4  E200:0/10/0/2  SDE:0/5/0/3  ISA:0/0/1/7  KESK:0/6/0/8  EKRE:10/0/0/3  IND:1/0/0/2
+    15 341:FIN:2023-12-19  65-10  REF:31/0/0/0  E200:12/0/0/0  SDE:7/0/0/0  ISA:3/0/0/2  KESK:10/0/0/0  EKRE:0/9/0/1  IND:2/1/0/0
+    INTRO: Eelnõuga luuakse uus andmestik põllumajanduslike tegevustega seotud andmete töötlemiseks, milleks saab olema põllumajandusandmete varamu. Põllumajandusandmete varamu on pilootprojektina kavandatud osa põllumajandustoetuste ja põllumassiivide registrist, mille vastutav töötleja on Põllumajanduse Registrite ja Informatsiooni Amet (PRIA). Põllumajandusandmete varamusse esitatakse andmed põllumajandusliku tegevuse kohta, mille esitamise kohustus kaasneb Euroopa Liidu ühise põllumajanduspoliitika (ÜPP) abinõus osalemisega. Samuti kantakse põllumajandusandmete varamusse vabatahtlikult esitatud andmed põllumajandusliku tegevuse kohta. Põllumajandusandmete varamu pidamiseks õigusliku aluse loomine seaduses on muu hulgas aluseks PRIA e-teenuse keskkonnas elektroonilise põlluraamatu (e-põlluraamat) teenuse pakkumiseks ja sellest andmete põllumajandusandmete varamusse jõudmiseks. See on vajalik põllumajanduspoliitika kujundamiseks, sh uute toetusmeetmete kavandamiseks, kestliku põllumajanduse soodustamiseks, riiklikuks statistikaks ja teadustööks. Lisaks uue andmestiku loomisele antakse valdkonna eest vastutavale ministrile õigus kehtestada määrusega toetuse vähendamise täpsemad tingimused ja kord. Kuna praeguse programmiperioodi puhul on Euroopa Liidu õigus toetuse vähendamisega seotu puhul väga üldine, võib tekkida vajadus luua ÜPP abinõude üleselt toetuse vähendamise ühtsed alused. Juhtivkomisjoniks määrati maaelukomisjon.
+
+### 3. Rahvusvahelise sanktsiooni seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 332:REJ:2023-11-15  11-57  REF:0/31/0/3  E200:0/11/0/1  SDE:0/6/0/2  ISA:0/0/0/6  KESK:0/8/0/5  EKRE:10/0/0/3  IND:1/1/0/1
+    INTRO: Eelnõuga täpsustatakse riigiasutuste vahelist pädevusjaotust rahvusvaheliste sanktsioonide rakendamisel. Pädevatele asutustele antakse sanktsioonide rakendamiseks ja järelevalveks selged õiguslikud alused. Eelnõuga luuakse riigisisene meede, et mõjutada ÜRO põhikirja artikli 2 lõikest 4 tulenevat relvastatud jõu kasutamise keeldu ja sõjapidamisnorme rikkunud riigi käitumist ja tegevust. Samuti isikuid hoiduma selliste õigusvastaste tegude otsesest või kaudsest toetamisest. Eelnõuga sätestatakse võimalus kasutada riigi poolt Eesti jurisdiktsiooni all olevat rahvusvahelise sanktsiooni subjekti vara (konkreetsel juhul Venemaa isikute vara) rahvusvahelise õiguse vastaselt tekitatud kahjude hüvitamise ettemaksuna, juhul, kui õigusvastaselt kahju tekitanud riik ei hüvita seda kahju kannatanud riigile ning, kui isiku seos riigi õigusvastaste tegudega on piisavalt tõendatud.
+
+### 4. Tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 257:REJ:2023-11-15  28-48  REF:0/30/0/4  E200:0/11/0/1  SDE:0/7/0/1  ISA:5/0/0/3  KESK:11/0/0/2  EKRE:11/0/0/2  IND:1/0/0/2
+    15 257:FIN:2024-05-15  52-24  REF:32/0/0/2  E200:9/0/0/2  SDE:7/0/0/1  ISA:0/6/0/2  KESK:0/6/0/0  EKRE:0/10/0/1  IND:4/2/1/3
+    INTRO: Eelnõuga võetakse riigisisesesse õigusesse üle Euroopa Parlamendi ja nõukogu direktiiv (EL) 2019/1937 liidu õiguse rikkumisest teavitavate isikute kaitse kohta (ELT L 305, 26.11.2019, lk 17–56) (teavitajate kaitse direktiiv), mille eesmärgiks on Euroopa Liidu (EL) õiguse rikkumisest teavitajate kaitse. Luuakse miinimumraamistik tööalase tegevusega teatavaks saadud Euroopa Liidu õigusest tulenevate nõuete rikkumisteadete vastuvõtmiseks, järelmeetmeete ja tagasiside andmiseks ning teavitaja kaitsmiseks. Eelnõuga luuakse tööalase tegevusega teatavaks saadud rikkumisest teavitaja kaitse tingimused ja ulatus, nähakse ette teavitaja kaitse isikuline ja sisuline kohaldamisala, kaitse saamise tingimused ja ulatus ning teavitamise viisid ja kanalid.
+
+### 5. Kohaliku omavalitsuse korralduse seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 137:REJ:2023-11-15  44-13  REF:21/0/0/14  E200:10/0/0/2  SDE:5/0/0/3  ISA:0/3/0/5  KESK:8/0/0/5  EKRE:0/8/0/5  IND:0/2/0/1
+    INTRO: Eelnõu eesmärk on tagada kohalike omavalitsuste volikogude ja valitsuste õigusaktide ja istungi protokollide vormistamine eesti keeles.
+
+### 6. Looduskaitseseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Rain Epler, Martin Helme, Helle-Moonika Helme
+    15 78:REJ:2023-11-15  51-14  REF:25/0/0/10  E200:11/0/0/1  SDE:8/0/0/0  ISA:0/2/0/6  KESK:7/0/1/5  EKRE:0/11/0/2  IND:0/1/0/2
+    INTRO: Eelnõuga muudetakse looduskaitseseaduse esimeses paragrahvis sõnastatud seaduse eesmärki selliselt, et inimene kui looduse osa ja looduslike protsesside mõjutajat ei käsitletaks loodusest eraldi ega kõrgemal seisvana.
+
+### 7. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kert Kingo, Arvo Aller, Martin Helme
+    15 73:REJ:2023-11-15  40-12  REF:21/0/0/14  E200:10/0/0/2  SDE:5/0/0/3  ISA:0/0/0/8  KESK:4/0/0/9  EKRE:0/11/0/2  IND:0/1/0/2
+    INTRO: Seaduse eesmärgiks on lõpetada põhjendamatu erisuse andmine juriidilisele isikule, kelle tegevus ei ole olnud vastavuses seaduses sätestatuga. Muudatusega eemaldatakse MTÜ Slava Ukraini tulumaksuseaduse § 61 lõikes 66 määratud juriidiliste isikute loetelust, kellele tehtud annetustelt ja kingitustelt residendist juriidiline isik ei maksa tulumaksu.
+
+### 8. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Arvo Aller, Rain Epler
+    15 79:REJ:2023-11-15  41-15  REF:24/0/0/11  E200:11/0/0/1  SDE:6/0/0/2  ISA:0/0/0/8  KESK:0/3/0/10  EKRE:0/11/0/2  IND:0/1/0/2
+    INTRO: Käesoleva eelnõuga kaasajastatakse käibemaksuseadust, mis tagab mikro- ja väikeettevõtetel turul tegutsemise vabaduse ja õiguslikud raamid.
+
+### 9. Karistusseadustiku muutmise seadus
+    status: TAGASI_LYKATUD | by: Kalle Grünthal, Leo Kunnas
+    15 29:REJ:2023-11-15  43-13  REF:25/1/0/9  E200:10/0/0/2  SDE:7/0/0/1  ISA:0/0/0/8  KESK:1/0/0/12  EKRE:0/11/0/2  IND:0/1/0/2
+    INTRO: Algatuse eesmärgiks on ametialase lohakuse ja ametiseisundi kuritarvitamise koosseisude taastamine karistusseadustikus.
+
+### 10. Karistusseadustiku muutmise seadus
+    status: TAGASI_LYKATUD | by: Anti Poolamets, Ants Frosch
+    15 72:REJ:2023-11-15  38-12  REF:24/0/1/10  E200:8/0/0/4  SDE:5/0/0/3  ISA:0/0/0/8  KESK:1/0/0/12  EKRE:0/11/0/2  IND:0/1/0/2
+    INTRO: Eelnõu eesmärgiks on valimiste võltsimise eest karistuse karmistamine.
+
+### 11. Ravikindlustuse seaduse täiendamise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 294:FIN:2023-11-23  30-54  REF:0/33/0/3  E200:0/14/0/0  SDE:0/7/0/1  ISA:8/0/0/0  KESK:8/0/0/4  EKRE:12/0/0/2  IND:2/0/0/2
+    15 294:FIN:2023-11-23  54-30  REF:33/0/0/3  E200:14/0/0/0  SDE:7/0/0/1  ISA:0/8/0/0  KESK:0/8/0/4  EKRE:0/12/0/2  IND:0/2/0/2
+    INTRO: Ravikindlustuse seadust muudetakse, et lapsehoolduspuhkuselt tööle naasvale vanemale hüvitada haigus- ja hoolduspäevi vanema varasema sissetuleku, mitte töötasu miinimummäära alusel. Kui töövõimetuslehele jäämisele eelneval kalendriaastal oli vanem lapsega kodus ja tal puudus võimalus tulu teenida, siis kehtiva korra kohaselt arvutatakse haigus- ja hooldushüvitis töötasu alammääralt. Eelnõuga luuakse tervisekassale seaduslik alus maksta lapsevanemale või lapsendajale esimesel tööaastal pärast vanemapuhkust haigus- ja hooldushüvitist kas lähtuvalt lapsevanema enda eelmisel kalendriaastal sotsiaalmaksuga maksustatud tulust või talle vanemapuhkuse vältel makstud jagatava vanemahüvitise suurusest, võttes seejuures aluseks lapsevanema jaoks soodsama variandi. Muudatusega soovitakse anda väikelaste vanematele paremad sotsiaalsed garantiid nende endi või laste haiguse puhuks ja võimaldada neil paremini ühitada töö- ja pereelu. Juhtivkomisjoniks määrati sotsiaalkomisjon.
+
+### 12. Liiklusseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Mart Maastik
+    15 243:REJ:2023-12-13  60-12  REF:33/1/0/0  E200:13/0/0/1  SDE:6/0/0/2  ISA:0/5/0/1  KESK:7/0/0/5  EKRE:0/4/0/9  IND:1/2/0/1
+    INTRO: Eelnõu näeb ette võrdsustada mopeedidega need B-kategooria sõidukid, mille lubatud täismass on kuni 2 500 kg ja suurim füüsiliselt piiratud kiirus 45 kilomeetrit tunnis ning võimaldada selliste sõidukite juhtimist vähemalt 14-aastastel isikutel, kellele on antud AM-kategooria mootorsõiduki juhtimisõigus.
+
+### 13. Karistusseadustiku täiendamise seadus
+    status: TAGASI_LYKATUD | by: Varro Vooglaid
+    15 76:REJ:2023-12-13  59-16  REF:34/0/0/1  E200:14/0/0/0  SDE:5/0/0/3  ISA:0/2/0/4  KESK:4/0/0/8  EKRE:0/13/0/0  IND:2/1/0/1
+    INTRO: Eelnõu eesmärgiks on karistusseadustikku täiendava kuriteokoosseisu lisamine, et tagada ravimite manustamise vabatahtlikkus ja selle osana vaktsineerimisvabaduse põhimõte.
+
+### 14. Karistusseadustiku muutmise seadus
+    status: TAGASI_LYKATUD | by: Anti Poolamets, Helle-Moonika Helme, Varro Vooglaid
+    15 85:REJ:2023-12-13  57-13  REF:31/0/0/4  E200:13/0/0/1  SDE:4/0/0/4  ISA:0/0/0/6  KESK:8/0/0/4  EKRE:0/12/0/1  IND:1/1/0/2
+    INTRO: Algatuse eesmärgiks on surrogaatemaduse eest sanktsiooni karmistamine.
+
+### 15. Infoühiskonna teenuse seaduse ja karistusseadustiku muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 224:REJ:2023-12-13  12-54  REF:0/29/0/6  E200:0/12/0/2  SDE:1/5/0/2  ISA:0/0/0/6  KESK:0/6/0/6  EKRE:11/0/0/2  IND:0/2/0/2
+    INTRO: Tegemist on Riigikogus menetlusest välja langenud eelnõuga, mille valitsus uuesti algatab. Eelnõuga viiakse Eesti õigus vastavusse ELi 29. aprilli 2021. aasta määrusega, mis käsitleb võitlemist terroristliku veebisisu levitamisega (TCO määrus). Seletuskirjas märgitakse, et terroristliku veebisisu eemaldamine on Euroopa Liidu ja liikmesriikide jaoks oluline ülesanne, mida toetavad ka veebimajutusteenuse pakkujad, nagu Google, Meta Platforms, Twitter ja Youtube. Terroristliku veebisisu eemaldamine oleks veelgi tõhusam, kui seda oleks võimalik määratleda Euroopa Liidu tasandil ja ühtlustada selle käsitlemise ja eemaldamise reeglid nii veebimajutusteenuse pakkujate kui ka terrorismi vastu võitlevate ametkondade jaoks. TCO määruse põhieesmärk on parandada Euroopa Liidus koostööd veebimajutusteenuse pakkujatega, et tõhustada terroristliku veebisisu eemaldamist. Regulatsioon puudutab vaid avalikke veebilehti. Kohaldamisalasse kuuluvad sotsiaalmeedia, video, pildi ja audio jagamise teenused, mille puhul avaldab veebimajutusteenuse pakkuja kasutaja soovil veebisisu, mis on avalikult kättesaadav ja millele ei ole juurdepääsupiiranguid, näiteks parooli või krüpteeringut. Veebimajutusteenuse pakkujad on kohustatud võtma vajalikke meetmeid, et tõkestada terroristliku veebisisu levikut, ja sellise sisu esinemise korral eemaldama selle või blokeerima sellele juurdepääsu. Eelnõuga reguleeritakse infoühiskonna teenuse seaduses TCO määruses sätestatud avalikult kättesaadava terroristliku veebisisu levitamise vastaste meetmete üle järelevalve teostamise pädevust. Lisaks TCO määrusest tulenevale muudatusele muudetakse karistusseadustikku selliselt, et üleskutse panna toime terrorikuritegu ei pea alati olema avalik.
+
+### 16. Tsiviilkohtumenetluse seadustiku ja teiste seaduste muutmise seadus (kollektiivse esindushagi menetluse loomine)
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 334:REJ:2023-12-13  11-54  REF:0/30/0/5  E200:0/12/0/2  SDE:0/7/0/1  ISA:0/0/0/6  KESK:1/3/0/8  EKRE:10/0/0/3  IND:0/2/0/2
+    INTRO: Eelnõuga tehakse tsiviilkohtumenetluse seadustikku, Finantsinspektsiooni seadusesse, isikuandmete kaitse seadusesse, riigilõivuseadusesse, tarbijakaitseseadusesse, tsiviilseadustiku üldosa seadusesse ning võlaõigusseaduse, tsiviilseadustiku üldosa seaduse ja rahvusvahelise eraõiguse seaduse rakendamise seadusesse muudatused seoses ELi direktiivi, mis käsitleb tarbijate kollektiivsete huvide kaitsmise esindushagisid ja millega tunnistatakse kehtetuks varasema direktiivi ülevõtmine. Direktiivi ja seega ka eelnõu üldine eesmärk on suurendada tarbijate usaldust, edendada ausat konkurentsi ja luua siseturul tegutsevatele ettevõtjatele võrdsemad võimalused. Eelnõuga luuakse kollektiivse esindushagi menetlus, mida on võimalik kasutada juhtudel, kui ettevõtja poolne õigusnormide rikkumine on kahjustanud või võib kahjustada tarbijate või andmesubjektide kollektiivseid huve. Näiteks võib kollektiivse esindushagi menetlus olla otstarbekas olukordades, kus paljudele tarbijatele individuaalselt ettevõtja sama rikkumise tulemusena tekkinud kahju on piisavalt väike, et üksiktarbijal puuduks huvi iseseisvalt oma nõude kohtumenetluses maksmapanemiseks. Menetlus kujundatakse selliselt, et esindushagi lahendamisel kindlaksmääratud õiguskaitsevahendi kohta tehtud kohtulahendi täitmiseks ei pea tarbija ise algatama täitemenetlust, vaid seda teeb pädev üksus, kes esitas kohtule kollektiivse esindushagi. Direktiiv on üles ehitatud Eesti jaoks uudsele kontseptsioonile, mille kohaselt on kohtumenetluses menetlustoimingute tegemise pädevusega menetlusosaliseks pädevad üksused ja mitte kahju kannatanud tarbijad. Riigisiseste kollektiivsete esindushagide esitamise õigus antakse Tarbijakaitse ja Tehnilise Järelevalve Ametile, Finantsinspektsioonile, Andmekaitse Inspektsioonile ning Majandus- ja Kommunikatsiooniministeeriumi poolt peetavasse nimekirja kantud pädevatele üksustele, samuti kohtu poolt ad hoc korras menetlusse lubatavatele pädevatele üksustele. Piiriülese kollektiivse esindushagi saab esitada üksnes selline pädev üksus, mis on eelnevalt nimetatud Euroopa Liidu liikmesriigi poolt ja kantud pädevate üksuste nimekirja, mille teeb kättesaadavaks Euroopa Komisjon.
+
+### 17. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Evelin Poolamets, Arvo Aller, Martin Helme
+    15 80:REJ:2023-12-14  45-21  REF:26/0/0/5  E200:11/0/0/2  SDE:7/0/0/0  ISA:0/2/0/3  KESK:0/6/0/3  EKRE:0/12/0/1  IND:1/1/0/1
+    INTRO: Eelnõuga muudetakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seadust, et vähendada elanike maksukoormust. Eelnõuga langetatakse diislikütuse aktsiisi. Energia jaehinna alla surumine aitab kaasa elanike toimetuleku ning ostujõu säilimisele, hoiab meie ettevõtete konkurentsivõimet ning vähendab tööpuuduse kasvu.
+
+### 18. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Henn Põlluaas, Anti Poolamets
+    15 84:REJ:2023-12-14  47-21  REF:29/0/0/4  E200:12/0/0/2  SDE:5/0/0/2  ISA:0/1/0/4  KESK:0/8/0/2  EKRE:0/11/0/2  IND:1/1/0/1
+    INTRO: Eelnõuga langetatakse pliivaba bensiini aktsiisi. Energia jaehinna alla surumine aitab kaasa elanike toimetuleku ning ostujõu säilimisele, hoiab meie ettevõtete konkurentsivõimet ning vähendab tööpuuduse kasvu.
+
+### 19. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kert Kingo, Rene Kokk
+    15 83:REJ:2023-12-14  48-19  REF:29/0/0/4  E200:13/0/0/1  SDE:5/0/0/2  ISA:0/1/0/4  KESK:0/7/0/3  EKRE:0/11/0/2  IND:1/0/0/2
+    INTRO: Eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena suurendatakse töötaja isikliku sõiduauto hüvitise maksuvaba piirmäära.
+
+### 20. Riigivaraseaduse ja maakatastriseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 327:REJ:2024-01-09  46-17  REF:26/0/0/4  E200:8/1/0/1  SDE:8/0/0/0  ISA:0/5/0/1  KESK:0/4/0/0  EKRE:0/3/0/3  IND:4/4/0/1
+    INTRO: Eelnõuga reguleeritakse riigi poolt riigikaitsemaa võõrandamise erisusi. Selleks nähakse ette, et kui riik võõrandab avalikul enampakkumisel kinnisasja, mille koosseisu kuulub katastriüksus sihtotstarbega riigikaitsemaa, siis muutub võõrandamisele järgnevast päevast kehtetuks selle katastriüksuse kohta kehtestatud detailplaneering ning katastriüksus muutub sihtotstarbeta maaks, et uus omanik saaks taotleda katastriüksusele asjakohase sihtotstarbe määramist. Lisaks nähakse ette, et juhul kui riigikaitsemaa sihtotstarbega katastriüksusel asub ehitis, mille kasutamise otstarbeks on sisekaitse- või kaitseväerajatis, siis muutub see kasutamise otstarve kehtetuks kinnisasja võõrandamisele järgnevast päevast.
+
+### 21. Euroopa Rekonstruktsiooni- ja Arengupanga asutamislepingu artikli 1 ja artikli 12 lõike 1 muudatuste heakskiitmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 352:REJ:2024-01-10  13-55  REF:0/30/0/2  E200:0/12/0/0  SDE:1/4/0/2  ISA:0/0/0/6  KESK:1/5/0/0  EKRE:10/0/0/1  IND:1/4/0/3
+    15 352:FIN:2024-02-21  60-14  REF:27/0/0/0  E200:12/0/0/0  SDE:6/0/0/0  ISA:5/0/0/0  KESK:5/0/0/0  EKRE:0/13/0/1  IND:5/1/0/3
+    INTRO: Seaduse muutmisega kiidetakse heaks Euroopa Rekonstruktsiooni- ja Arengupanga asutamislepingu muudatused, mis puudutavad panga tegevuspiirkonna laiendamist ja kapitalipiirangu kaotamist. Esimese muudatuse eesmärk on laieneda piiratud ulatuses ja järk-järgult panga tegevusmandaati Sahara-taguse Aafrika riikidesse ja Iraaki. Muudatus võimaldab neil riikidel panga liikmeks astuda, struktuursete ja majandusreformide elluviimiseks laenu võtta ning panga töös osaleda. Teise muudatusega soovitakse kaotada panga asutamislepingu järgne kapitali piirang panga tavategevuse korral.
+
+### 22. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Helle-Moonika Helme, Martin Helme, Siim Pohlak
+    15 87:REJ:2024-01-10  44-14  REF:28/0/0/5  E200:11/0/0/1  SDE:5/0/0/2  ISA:0/0/0/7  KESK:0/5/0/1  EKRE:0/8/0/3  IND:0/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse käibemaksuseaduse 01.08.2022 jõustunud redaktsiooni. Muudatuse tulemusena väheneb üldine käibemaksu määr. Seaduse eesmärk on vähendada maksukoormust ning leevendada inflatsiooni negatiivset mõju Eesti elanike ostujõule.
+
+### 23. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kert Kingo, Leo Kunnas
+    15 108:REJ:2024-01-10  43-15  REF:27/1/0/5  E200:10/0/0/2  SDE:6/0/0/1  ISA:0/0/0/7  KESK:0/4/0/2  EKRE:0/9/0/2  IND:0/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse käibemaksuseaduse 01.08.2022 jõustunud redaktsiooni. Muudatuse tulemusena väheneb üldine käibemaksu määr.
+
+### 24. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Leo Kunnas, Alar Laneman
+    15 132:REJ:2024-01-10  44-14  REF:28/0/0/5  E200:11/0/0/1  SDE:5/0/0/2  ISA:0/0/0/7  KESK:0/3/0/3  EKRE:0/10/0/1  IND:0/1/0/7
+    INTRO: Seaduse eesmärk on vähendada maksukoormust ning leevendada inflatsiooni negatiivset mõju Eesti elanike ostujõule.
+
+### 25. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kert Kingo, Arvo Aller, Rain Epler
+    15 149:REJ:2024-01-10  43-17  REF:27/0/0/6  E200:9/0/0/3  SDE:7/0/0/1  ISA:0/0/0/7  KESK:0/5/0/2  EKRE:0/11/0/1  IND:0/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse käibemaksuseaduse 01.08.2022 jõustunud redaktsiooni. Muudatuse tulemusena väheneb üldine käibemaksu määr.
+
+### 26. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Henn Põlluaas, Kert Kingo, Rain Epler
+    15 169:REJ:2024-01-10  41-12  REF:25/0/0/8  E200:9/0/0/3  SDE:7/0/0/1  ISA:0/0/0/7  KESK:0/2/0/5  EKRE:0/9/0/3  IND:0/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse käibemaksuseaduse 01.08.2022 jõustunud redaktsiooni (RT I, 04.06.2022, 12). Muudatuse tulemusena väheneb üldine käibemaksu määr.
+
+### 27. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Leo Kunnas, Siim Pohlak, Anti Poolamets
+    15 184:REJ:2024-01-10  41-13  REF:26/0/0/7  E200:9/0/0/3  SDE:6/0/0/2  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/12/0/0  IND:0/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse käibemaksuseaduse 01.08.2022 jõustunud redaktsiooni (RT I, 04.06.2022, 12). Muudatuse tulemusena väheneb üldine käibemaksu määr.
+
+### 28. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Ants Frosch, Rain Epler
+    15 193:REJ:2024-01-10  39-13  REF:26/0/0/7  E200:9/0/0/4  SDE:4/0/0/4  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/12/0/0  IND:0/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse käibemaksuseaduse 01.08.2022 jõustunud redaktsiooni (RT I, 04.06.2022, 12). Muudatuse tulemusena väheneb üldine käibemaksu määr.
+
+### 29. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Jaak Valge, Kalle Grünthal, Varro Vooglaid
+    15 196:REJ:2024-01-10  39-13  REF:25/0/0/9  E200:9/0/0/4  SDE:5/0/0/3  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/12/0/0  IND:0/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse käibemaksuseaduse 01.08.2022 jõustunud redaktsiooni (RT I, 04.06.2022, 12). Muudatuse tulemusena väheneb üldine käibemaksu määr.
+
+### 30. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Helle-Moonika Helme, Mart Helme, Kalle Grünthal
+    15 220:REJ:2024-01-10  38-13  REF:25/0/0/9  E200:9/0/0/4  SDE:4/0/0/4  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/12/0/0  IND:0/1/0/7
+    INTRO: Eelnõuga muudetakse käibemaksuseaduse § 15 lõiget l ning vähendatakse käibemaksu standardmäära, mille suurus on praegu 20%. Teatud kaupadele ja teenustele kehtivaid vähendatud määrasid (9% ja 5%) eelnõuga ei muudeta.
+
+### 31. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme
+    15 236:REJ:2024-01-10  41-13  REF:26/0/0/8  E200:10/0/0/3  SDE:5/0/0/3  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/12/0/0  IND:0/1/0/7
+    INTRO: Muudetakse käibemaksuseaduse § 15 lõiget l ning vähendatakse käibemaksu standardmäära, mille suurus on praegu 20%. Teatud kaupadele ja teenustele kehtivaid vähendatud määrasid (9% ja 5%) eelnõuga ei muudeta.
+
+### 32. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme, Rain Epler
+    15 238:REJ:2024-01-10  38-11  REF:23/0/0/11  E200:10/0/0/3  SDE:5/0/0/3  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/10/0/2  IND:0/1/0/7
+    INTRO: Muudetakse käibemaksuseaduse §15 löiget l ning vähendatakse käibemaksu standardmäära, mille suurus on praegu 20%. Teatud kaupadele ja teenustele kehtivaid vähendatud määrasid (9% ja 5%) eelnõuga ei muudeta.
+
+### 33. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme, Mart Helme
+    15 239:REJ:2024-01-10  40-11  REF:23/0/0/11  E200:11/0/0/2  SDE:6/0/0/2  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/10/0/2  IND:0/1/0/7
+    INTRO: Muudetakse käibemaksuseaduse § 15 lõiget l ning vähendatakse käibemaksu standardmäära, mille suurus on praegu 20%. Teatud kaupadele ja teenustele kehtivaid vähendatud määrasid (9% ja 5%) eelnõuga ei muudeta.
+
+### 34. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Arvo Aller, Alar Laneman
+    15 245:REJ:2024-01-10  45-10  REF:28/0/0/6  E200:10/0/0/3  SDE:7/0/0/1  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/9/0/3  IND:0/1/0/8
+    INTRO: Muudetakse käibemaksuseaduse §15 lõiget l ning vähendatakse käibemaksu standardmäära, mille suurus on praegu 20%. Teatud kaupadele ja teenustele kehtivaid vähendatud määrasid (9% ja 5%) eelnõuga ei muudeta.
+
+### 35. Perekonnaseisutoimingute seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Varro Vooglaid
+    15 106:REJ:2024-01-11  46-20  REF:29/0/0/2  E200:13/0/0/1  SDE:3/1/0/3  ISA:0/2/0/3  KESK:0/4/0/3  EKRE:0/10/0/0  IND:1/3/0/3
+    INTRO: Eelnõuga soovitakse täiendada lapse andmete registreerimise korda olukorras, kui laps sünnib kodus või teel tervishoiuteenuse osutaja juurde. Sellistel juhtudel väljastab eelnõu kohaselt vastava tõendi perearst. Praegu kehtiva seaduse tingimustes on paljudel kordadel leidnud kodus või teel haiglasse lapse sünnitanud vanemad end olukorrast, kus ainus võimalus lapse sünni registreerimiseks on viia läbi DNA ekspertiis emaduse tõendamiseks ja taotleda sellele tuginedes lapse sünni registreerimist kohtu kaudu. Seejuures ei ole seaduses üldse ette nähtud emaduse tuvastamise menetlust ning eelnevalt osutatud vajadus tõendada emadust DNA testiga on lihtsalt kohtupraktikas kasutusele võetud moodus.
+
+### 36. Veeseaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 346:REJ:2024-01-16  12-63  REF:0/31/0/4  E200:0/13/0/0  SDE:0/7/0/0  ISA:0/0/0/8  KESK:0/5/0/2  EKRE:11/0/0/2  IND:1/7/0/2
+    INTRO: Eelnõuga muudetakse veeseadust, millesse lisatakse taaskasutusvee tootmise ja kasutamise võimaldamiseks vajalikud sätted. Defineeritakse mõisted „taaskasutusvesi“, „taaskasutusvee tootmine“ ja „taaskasutusvee kasutamine“. Taaskasutusvee tootmise suhtes rakendatakse vee erikasutuse keskkonnaloa kohustus ning taaskasutusvee kasutamiseks veekeskkonnariskiga tegevuse registreerimise kohustus. Luuakse vajalikud volitusnormid rakendusaktide kehtestamiseks.
+
+### 37. Prokuratuuriseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kert Kingo, Varro Vooglaid, Martin Helme
+    15 105:REJ:2024-01-16  54-15  REF:29/0/0/6  E200:11/0/0/2  SDE:5/0/0/2  ISA:0/0/0/8  KESK:6/0/0/1  EKRE:0/14/0/0  IND:3/1/0/6
+    INTRO: Algatuse eesmärgiks on luua võimalus Justiitsministeeriumil teostada prokuratuuri üle teenistuslikku järelevalvet ilma kitsendavate piiranguteta.
+
+### 38. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kert Kingo, Kalle Grünthal, Martin Helme
+    15 102:REJ:2024-01-17  55-18  REF:34/0/0/2  E200:12/1/0/1  SDE:7/0/0/0  ISA:0/0/0/7  KESK:0/5/0/2  EKRE:0/10/0/4  IND:2/2/0/5
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena väheneb füüsilise isiku ja mitteresidendi tulult makstava tulumaksu määr, mis praegu on 20%. Juriidilise isiku tulumaksu määra ei muudeta.
+
+### 39. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Helle-Moonika Helme, Varro Vooglaid
+    15 103:REJ:2024-01-17  45-19  REF:31/0/0/5  E200:7/0/0/7  SDE:5/0/0/2  ISA:0/0/0/7  KESK:0/5/0/2  EKRE:0/13/0/2  IND:2/1/0/6
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena väheneb füüsilise isiku ja mitteresidendi tulult makstava tulumaksu määr, mis praegu on 20%. Juriidilise isiku tulumaksu määra ei muudeta.
+
+### 40. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme, Kert Kingo, Helle-Moonika Helme
+    15 114:REJ:2024-01-17  44-16  REF:30/0/0/6  E200:7/0/0/7  SDE:5/0/0/2  ISA:0/0/0/7  KESK:0/2/0/5  EKRE:0/13/0/2  IND:2/1/0/6
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena väheneb füüsilise isiku ja mitteresidendi tulult makstava tulumaksu määr, mis praegu on 20%. Juriidilise isiku tulumaksu määra ei muudeta.
+
+### 41. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Henn Põlluaas, Kert Kingo, Rain Epler
+    15 115:REJ:2024-01-17  40-10  REF:28/0/0/8  E200:6/0/0/8  SDE:4/0/0/3  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/9/0/6  IND:2/1/0/6
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena väheneb füüsilise isiku ja mitteresidendi tulult makstava tulumaksu määr, mis praegu on 20%. Juriidilise isiku tulumaksu määra ei muudeta.
+
+### 42. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kert Kingo, Arvo Aller, Rain Epler
+    15 118:REJ:2024-01-17  34-11  REF:25/0/0/11  E200:4/0/0/10  SDE:3/0/0/4  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/10/0/5  IND:2/1/0/6
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena väheneb füüsilise isiku ja mitteresidendi tulult makstava tulumaksu määr, mis praegu on 20%. Juriidilise isiku tulumaksu määra ei muudeta.
+
+### 43. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Arvo Aller, Kert Kingo
+    15 122:REJ:2024-01-17  35-11  REF:25/0/0/11  E200:5/0/0/9  SDE:3/0/0/4  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/10/0/5  IND:2/1/0/6
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena väheneb füüsilise isiku ja mitteresidendi tulult makstava tulumaksu määr, mis praegu on 20%. Juriidilise isiku tulumaksu määra ei muudeta.
+
+### 44. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kert Kingo, Arvo Aller, Rain Epler
+    15 153:REJ:2024-01-17  39-10  REF:29/0/0/7  E200:5/0/0/9  SDE:2/0/0/5  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/10/0/5  IND:3/0/0/6
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena väheneb füüsilise isiku ja mitteresidendi tulult makstava tulumaksu määr, mis praegu on 20%. Juriidilise isiku tulumaksu määra ei muudeta.
+
+### 45. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Arvo Aller, Rene Kokk
+    15 249:REJ:2024-01-17  39-10  REF:26/0/0/10  E200:7/0/0/7  SDE:4/0/0/3  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/9/0/6  IND:2/1/0/6
+    INTRO: Eelnõu muudatuse tulemusena väheneb füüsilise isiku ja mitteresidendi tulult makstava tulumaksu määr, mis praegu on 20%. Juriidilise isiku tulumaksu määra ei muudeta.
+
+### 46. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 345:REJ:2024-01-23  39-13  REF:26/0/0/7  E200:8/0/0/5  SDE:4/0/0/3  ISA:0/4/0/3  KESK:0/7/0/0  EKRE:0/0/0/13  IND:1/2/0/6
+    INTRO: Eelnõuga sätestatakse, et tulumaksuga ei maksustata välislähetuses viibivale rahvusvaheliste vedude autojuhile makstavat päevaraha kuni 75 eurot päevas kogu välislähetuse aja kohta.
+
+### 47. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme, Kert Kingo, Leo Kunnas
+    15 111:REJ:2024-01-24  38-20  REF:26/0/0/5  E200:8/0/0/3  SDE:2/0/0/4  ISA:0/3/0/3  KESK:0/3/0/3  EKRE:0/13/0/2  IND:2/1/0/6
+    INTRO: Käesoleva eelnõuga muudetakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seadust, et vähendada elanike maksukoormust. Eelnõuga langetatakse pliibensiini aktsiisi.
+
+### 48. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kert Kingo, Rain Epler, Evelin Poolamets
+    15 119:REJ:2024-01-24  32-11  REF:23/0/0/8  E200:7/0/0/4  SDE:2/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/10/0/5  IND:0/1/0/8
+    INTRO: Käesoleva eelnõuga muudetakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seadust, et vähendada elanike maksukoormust. Eelnõuga langetatakse eriotstarbelise diislikütuse aktsiisi.
+
+### 49. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Siim Pohlak, Martin Helme, Evelin Poolamets, Leo Kunnas
+    15 123:REJ:2024-01-24  31-11  REF:22/0/0/9  E200:7/0/0/4  SDE:2/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/10/0/5  IND:0/1/0/8
+    INTRO: Käesoleva eelnõuga muudetakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seadust, et vähendada elanike maksukoormust. Eelnõuga langetatakse lennukibensiini aktsiisi.
+
+### 50. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Arvo Aller, Jaak Valge, Kert Kingo
+    15 126:REJ:2024-01-24  31-11  REF:22/0/0/9  E200:7/0/0/4  SDE:2/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/10/0/5  IND:0/1/0/8
+    INTRO: Käesoleva eelnõuga muudetakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seadust, et vähendada elanike maksukoormust. Eelnõuga langetatakse maagaasi soodusmäära aktsiisi.
+
+### 51. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme, Siim Pohlak, Helle-Moonika Helme
+    15 202:REJ:2024-01-24  29-11  REF:20/0/0/11  E200:6/0/0/5  SDE:3/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/10/0/5  IND:0/1/0/8
+    INTRO: Käesoleva eelnõuga muudetakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seadust, et vähendada elanike maksukoormust. Eelnõuga langetatakse kerge kütteõli aktsiisi.
+
+### 52. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme, Kert Kingo, Helle-Moonika Helme
+    15 117:REJ:2024-01-24  36-10  REF:24/0/0/7  E200:8/0/0/3  SDE:3/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/9/0/6  IND:1/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena suurendatakse töötaja isikliku sõiduauto hüvitise maksuvaba piirmäära.
+
+### 53. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Helle-Moonika Helme, Kert Kingo, Evelin Poolamets, Leo Kunnas
+    15 125:REJ:2024-01-24  35-10  REF:23/0/0/8  E200:8/0/0/3  SDE:3/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/10/0/5  IND:1/0/0/8
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena suurendatakse töötaja isikliku sõiduauto hüvitise maksuvaba piirmäära.
+
+### 54. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kalle Grünthal, Jaak Valge
+    15 179:REJ:2024-01-24  36-11  REF:24/0/0/7  E200:8/0/0/3  SDE:3/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/10/0/5  IND:1/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni (RT I, 17.03.2023, 77). Muudatuse tulemusena suurendatakse töötaja isikliku sõiduauto hüvitise maksuvaba piirmäära.
+
+### 55. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme, Kert Kingo, Helle-Moonika Helme, Arvo Aller
+    15 180:REJ:2024-01-24  37-10  REF:25/0/0/6  E200:8/0/0/3  SDE:3/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/9/0/6  IND:1/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni (RT I, 17.03.2023, 77). Muudatuse tulemusena suurendatakse töötaja isikliku sõiduauto hüvitise maksuvaba piirmäära.
+
+### 56. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme, Kert Kingo, Helle-Moonika Helme, Leo Kunnas
+    15 186:REJ:2024-01-24  37-10  REF:25/0/0/6  E200:8/0/0/3  SDE:3/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/9/0/6  IND:1/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni. Muudatuse tulemusena suurendatakse töötaja isikliku sõiduauto hüvitise maksuvaba piirmäära.
+
+### 57. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Ants Frosch, Leo Kunnas
+    15 197:REJ:2024-01-24  38-10  REF:25/0/0/6  E200:8/0/0/3  SDE:4/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/9/0/6  IND:1/1/0/7
+    INTRO: Käesoleva eelnõuga muudetakse tulumaksuseaduse 1. aprillil 2023.a. jõustunud redaktsiooni (RT I, 17.03.2023, 77). Muudatuse tulemusena suurendatakse töötaja isikliku sõiduauto hüvitise maksuvaba piirmäära.
+
+### 58. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Martin Helme, Kert Kingo, Helle-Moonika Helme
+    15 219:REJ:2024-01-24  38-10  REF:25/0/0/6  E200:8/0/0/3  SDE:4/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/9/0/6  IND:1/1/0/7
+    INTRO: Eelnõu näeb ette suurendada töötaja isikliku sõiduauto hüvitise maksuvaba piirmäära.
+
+### 59. Tulumaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Henn Põlluaas, Kert Kingo, Rain Epler
+    15 248:REJ:2024-01-24  40-10  REF:27/0/0/4  E200:8/0/0/3  SDE:4/0/0/4  ISA:0/0/0/6  KESK:0/0/0/6  EKRE:0/9/0/6  IND:1/1/0/7
+    INTRO: Eelnõu muudatuse tulemusena suurendatakse töötaja isikliku sõiduauto hüvitise maksuvaba piirmäära.
+
+### 60. Hädaolukorra seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Arvo Aller, Martin Helme
+    15 124:REJ:2024-01-25  44-14  REF:27/0/0/2  E200:8/0/0/3  SDE:7/0/0/2  ISA:0/1/0/2  KESK:0/3/0/3  EKRE:0/9/0/0  IND:2/1/0/2
+    INTRO: Käesoleva eelnõuga täiendatakse hädaolukorra seaduses loendit, kus sätestatakse toiduvaru moodustamise aluseid. Loendisse lisatakse toiduvaru moodustamine hädaolukorras toiduvaru tagamise institutsioon elutähtsa teenuse osutamiseks. Seaduse vastuvõtmiseks on vajalik Riigikogu koosseisu häälteenamus.
+
+### 61. Õppetoetuste ja õppelaenu seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 288:REJ:2024-02-07  51-18  REF:32/0/0/3  E200:6/0/0/4  SDE:4/0/0/2  ISA:0/3/0/4  KESK:6/0/0/0  EKRE:0/13/0/2  IND:3/2/0/4
+    INTRO: Eelnõus on laenu tagasimaksmise tähtaega pikendatud neljale või viiele aastale, tõstetud õppelaenu mahtu 10 miinimumpalgani ühes õppeaastas, sätestatud, et õppelaenu saavad ainult Eesti Vabariigi ja Eestis õppivate teiste Euroopa Liidu riikide kodanikud, diferentseeritud õppelaenu tagatised, nii, et Eestis õppivate Eesti Vabariigi kodanike puhul pole käendust ega tagatist vaja, ning sätestatud, et riik kustutab õppelaenust pool, kui laenusaaja loodud perekonnas on üks alaealine laps, ning kogu õppelaenu, kui laenusaaja loodud perekonnas on vähemalt kaks alaealist last.
+
+### 62. Teadus- ja arendustegevuse korralduse seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Jaak Valge, Anti Poolamets, Henn Põlluaas, Helle-Moonika Helme
+    15 192:REJ:2024-02-07  53-12  REF:32/0/0/3  E200:8/0/0/3  SDE:3/0/0/3  ISA:0/1/0/6  KESK:6/0/0/0  EKRE:0/10/0/5  IND:4/1/0/4
+    INTRO: Seaduse muutmise eesmärk on tagada rahvusteadustele piisav ja stabiilne riigieelarveline rahastus.
+
+### 63. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 286:REJ:2024-02-21  42-15  REF:27/0/0/3  E200:7/0/0/5  SDE:6/0/0/2  ISA:0/0/0/5  KESK:0/0/0/6  EKRE:0/14/0/1  IND:2/1/0/7
+    INTRO: Kehtivas seaduses on toiduainete (sh. kartul, puu- ja köögivili) käibemaksu määr 20%. Eelnõu näeb ette toiduainete hinnatõusu pidurdamiseks langetada käibemaksumäära 5%-le.
+
+### 64. Eesti Rahvusringhäälingu seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Kalle Grünthal, Alar Laneman
+    15 165:REJ:2024-02-21  41-14  REF:24/0/0/7  E200:9/0/0/3  SDE:5/0/0/3  ISA:0/0/0/5  KESK:0/0/0/6  EKRE:0/13/0/2  IND:3/1/0/6
+    INTRO: Eesti Rahvusringhäälingu seaduse muutmise seaduse eelnõu sihiks on vajadus, et Eesti Rahvusringhääling oma saadete ja programmide tootmisel ja edastamisel ei eiraks poliitilise tasakaalustatuse printsiipi, eelistades üht erakonda või poliitilist liikumist teisele. Samuti muudetakse eelnõuga sisekontrolli teostamist, et tagada seadusest tulenevate nõuete täitmine. Lisaks eelmärgitule viiakse Eesti Rahvusringhäälingu seadus kooskõlla ka Äriseadustikuga ja seda osas, mis puudutab nõukogu liikmete ning juhatuse liikmete õigusi, kohustusi ja vastutust. Eelnõus on muudatuste aluseks võetud kuni 31.12.2006 kehtinud Ringhäälinguseadus
+
+### 65. Kohaliku omavalitsuse volikogu valimise seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Henn Põlluaas, Helle-Moonika Helme, Mart Helme
+    15 166:REJ:2024-02-21  42-13  REF:24/0/0/7  E200:10/0/0/3  SDE:5/0/0/3  ISA:0/0/0/5  KESK:0/0/0/6  EKRE:0/12/0/3  IND:3/1/0/6
+    INTRO: Eelnõu eesmärgiks on kehtestada riigikeele staatust, tõsta eesti keele oskuse muukeelse elanikkonna seas ning muuta omavalitsuste volikogude töö eesti keelseks.
+
+### 66. Kohaliku omavalitsuse volikogu valimise seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 287:REJ:2024-02-22  45-11  REF:23/0/0/2  E200:10/0/0/4  SDE:5/0/0/3  ISA:0/0/0/3  KESK:2/0/0/1  EKRE:0/10/0/2  IND:5/1/0/2
+    INTRO: Eelnõuga muudetakse kohaliku omavalitsuse volikogu valimise seaduse regulatsiooni selliselt, et välistatakse valimisliitude osalemine kohalike omavalitsuste volikogude valimistel. Kohalikesse volikogudesse saavad kuuluda erakondade nimekirjades kandideerinud ning üksikkandidaadid.
+
+### 67. Energiamajanduse korralduse seaduse ja teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 356:REJ:2024-03-06  11-52  REF:0/25/0/0  E200:0/8/0/0  SDE:0/8/0/0  ISA:0/0/0/3  KESK:0/5/0/0  EKRE:10/2/0/0  IND:1/4/0/3
+    15 356:FIN:2024-06-12  61-19  REF:34/0/0/2  E200:11/0/0/0  SDE:7/0/0/1  ISA:0/6/0/1  KESK:1/3/0/2  EKRE:0/9/0/4  IND:8/1/0/3
+    INTRO: Eelnõuga võetakse üle ELi vastavast direktiivist tulenevad taastuvenergia edendamist soodustavad põhimõtted ja kohustused, mis aitavad saavutada Euroopa Liidu energiapoliitika eesmärki suurendada säästliku ja taastuva energia kasutamist. Muu hulgas seatakse direktiivis liikmesriikidele kohustuslikud ühtsed põhimõtted üld- ja alameesmärkide täitmiseks ja toetuste maksmiseks. Valdav osa direktiivist on üle võetud energiamajanduse korralduse seadusega 4. mail 2022. Euroopa Komisjoni põhjendatud arvamusele tuginedes sätestatakse eelnõus direktiivist tulenevad lisatingimused, mille alusel arvestatakse toodetud energia taastuvenergiaks ja makstakse toetusi. Lisaks tuuakse eelnõuga seadusesse täpsed terminid, mis tähistavad taastuvenergia tootmise, tarbimise või tarnimisega seotud mõisteid.
+
+### 68. Energiamajanduse korralduse seaduse, elektrituruseaduse ning keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 359:REJ:2024-03-06  14-59  REF:0/30/0/0  E200:0/11/0/1  SDE:0/7/0/1  ISA:0/1/0/3  KESK:0/5/0/1  EKRE:13/0/0/0  IND:1/5/0/4
+    15 359:FIN:2024-09-25  53-22  REF:32/0/0/2  E200:9/0/0/2  SDE:6/0/0/0  ISA:0/5/0/2  KESK:0/6/0/1  EKRE:0/7/0/1  IND:6/4/0/1
+    INTRO: Eelnõuga kehtestatakse raamistik taastuvenergia kasutuselevõtu kiirendamiseks. Täpsemalt sätestatakse Eesti õiguses Euroopa Liidu vastavast määrusest tulenev võimalus ülekaaluka avaliku huviga taastuvenergia projektide kiirendatud rajamiseks. Määratakse kriteeriumid, missugustel tingimustel saab ära jätta keskkonnamõju hindamist. Ühtlasi luuakse taastuvenergia projektidele leevenduse ja loodusväärtuste hüvitusmeetmete süsteem. Ülekaaluka avaliku huviga taastuvenergia projektideks loetakse riikliku energia- ja kliimakavaga 2030 määratud energiaallikate projektid, näiteks tuuleenergia, päikeseenergia, soojuspumpade ja biometaani tootmise projektid. Nimetatud projektide puhul on võimalik teha erandeid loodusdirektiivist, linnudirektiivist ja veepoliitika raamdirektiivist. Ülekaalukas avalik huvi on rakendatav ainult projektide planeerimise käigus ja tegevusloamenetluses. Ülekaaluka avaliku huviga taastuvenergia projekt peab asuma väljapool NATURA 2000 võrgustikku ega tohi kahjustada kaitsealuseid liike. Euroopa Komisjoni algatatud rikkumismenetluse lahendamiseks täpsustatakse seaduses keskkonnamõju hindamise programmi ja aruande avalikustamise teate sisu.
+
+### 69. Maksualase teabevahetuse seaduse, maksukorralduse seaduse ja tulumaksuseaduse täiendamise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 379:REJ:2024-03-06  13-46  REF:0/23/0/7  E200:0/12/0/0  SDE:0/6/0/2  ISA:0/0/0/4  KESK:0/1/0/5  EKRE:12/0/0/1  IND:1/4/0/5
+    INTRO: Eelnõuga võetakse üle ELi direktiiv, millega muudetakse kehtivat direktiivi (raamatupidamisdirektiivi muudatus), mis paneb hargmaistele kontsernidele kohustuse avalikustada makstud tulumaksusummad ning sellealast taustateavet riikide lõikes. Direktiivi ülevõtmistähtaeg oli 22. juuni 2023. Direktiiviga soovitakse hargmaiste kontsernide tegevust muuta läbipaistvamaks ja võidelda maksudest kõrvalehoidumise vastu globaalsel tasandil. Muudatus paneb teatud liiki suurkontsernidele kohustuse avalikustada tulumaksualast teavet eraldi aruandes. See puudutab Euroopas tegutsevaid hargmaiseid kontserne, kelle kogutulu kahel järjestikusel aruandeaastal ületab 750 miljonit eurot. Kuna Eestis on selliste ettevõtete arv väike ja nad juba esitavad samasisulist aruandlust maksu- ja tolliametile, siis tekitaks eraldi aruande loomine raamatupidamise seaduse kaudu siin sisuliselt topeltaruandluse. Seetõttu on otstarbekam lahendada direktiivi ülevõtmine maksuseadusandluse muudatuste kaudu, andes maksuhaldurile volitused neile juba laekunud aruannete avalikustamiseks veebis.
+
+### 70. Korrakaitseseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Helle-Moonika Helme, Henn Põlluaas
+    15 163:REJ:2024-03-06  40-10  REF:23/0/0/7  E200:7/0/0/5  SDE:6/0/0/2  ISA:0/0/0/4  KESK:1/0/0/5  EKRE:0/10/0/3  IND:3/0/0/7
+    INTRO: Eelnöu reguleerib Euroopas tõsiseks probleemiks kerkinud araabia kultuuridest pärinevate näokatete - burka ja niqab - kandmist. Eelnõu seletuskirjas on selgitatud, et burka on islamiriikides kasutatav naiste riideese, mis katab kogu keha pealaest jalatallani, jättes silmadele vaid kitsa vaatepilu. Niqab on tavaliselt ristkulikukujuline riie, mis on kinnitatud naiste pearäti külgedele ja katab näo nii, et vaid silmad jäävad nähtavale. Euroopat tabanud immigratsioonikriisi käigus on reljeefselt välja tulnud, et inimöiguste ja põhiseadusega tagatud üksikisikute õigused on sattunud kolmandatest maadest tulnud rahvusrühmade religioossete ja kultuuriliste erinevuste tõttu surve alla. Islamiusuliste kultuuritaust ja kombed ei tunnista sugudevahelist võrdõiguslikkust, nagu Eesti tavad, kultuur ja seadusandlus ette näevad. Naiste ahistamine burka ja niqabi kandmise sunni läbi ei sobi kokku Eesti kommete ega väärtussusteemiga.
+
+### 71. Kohaliku omavalitsuse volikogu valimise seaduse ja teiste seaduste muutmise seadus
+    status: TAGASI_LYKATUD | by: Henn Põlluaas, Helle-Moonika Helme, Mart Helme, Jaak Valge
+    15 246:REJ:2024-03-06  46-10  REF:25/0/0/5  E200:10/0/0/2  SDE:6/0/0/2  ISA:0/0/0/4  KESK:1/0/0/5  EKRE:0/10/0/3  IND:4/0/0/6
+    INTRO: Eelnõu näeb ette kehtestada Eestis mandaatide ühitamatuse põhimõte, mille kohaselt uus omandatud mandaat tühistab eelneva mandaadi ehk kui Riigikogu liige osutub valituks kohaliku omavalitsuse volikokku, siis tühistub Riigikogu mandaat ja vastupidi. Riigikogu liikmel on vastavalt eelnõule õigus valida, kumba mandaati ta kasutab.
+
+### 72. Kohaliku omavalitsuse volikogu valimise seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 290:REJ:2024-03-06  38-10  REF:22/0/0/8  E200:6/0/0/6  SDE:6/0/0/2  ISA:0/0/0/4  KESK:0/0/0/6  EKRE:0/10/0/3  IND:4/0/0/6
+    INTRO: Eelnõu eesmärk on piirata kohaliku omavalitsuse volikogu valimistel hääleõigust ainult Eesti kodanike ja Euroopa Liidu kodanikega. Kehtiv seadus võimaldab kohalikel valimistel hääletada ka neil alalistel elanikel, kes on mõne muu riigi kodanikud või kellel puudub üldse kodakondsus.
+
+### 73. Kohaliku omavalitsuse korralduse seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 289:REJ:2024-03-12  48-13  REF:31/0/0/1  E200:8/0/0/4  SDE:4/1/0/3  ISA:0/0/0/7  KESK:2/0/0/4  EKRE:0/11/0/0  IND:3/1/0/6
+    INTRO: Eelnõu võimaldab kohaliku omavalitsuse volikogudel korraldada siduvaid rahvahääletusi ja kehtestada võimalus kohalikel elanikel endil rahvaalgatuse korras rahvahääletusi esile kutsuda.
+
+### 74. Vabariigi Valitsuse seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 276:REJ:2024-03-12  51-11  REF:30/0/0/3  E200:8/0/0/4  SDE:7/0/0/1  ISA:0/0/0/7  KESK:1/0/0/5  EKRE:0/10/0/1  IND:5/1/0/5
+    INTRO: Eelnõuga muudetakse Vabariigi Valitsuse seadust selliselt, et on tagatud Vabariigi Valituse liikmete osas julgeolekukontroll kogu riigisaladuse loa kehtivuse perioodi jooksul.
+
+### 75. Atmosfääriõhu kaitse seaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Keskkonnakomisjon
+    15 393:REJ:2024-03-20  11-52  REF:0/29/0/2  E200:0/14/0/0  SDE:0/6/0/2  ISA:0/0/0/7  KESK:0/0/0/5  EKRE:11/0/0/1  IND:0/3/0/5
+    15 393:FIN:2026-03-25  47-17  REF:34/0/0/0  E200:10/0/0/0  SDE:0/0/0/4  ISA:0/5/0/1  KESK:0/0/0/6  EKRE:0/6/0/3  IND:3/6/0/7
+    INTRO: Eelnõu eesmärk on sätestada AÕKS-is müra sihtväärtuse osas õigusselgus ja kõrvaldada probleemid selle rakendamisel praktikas.
+
+### 76. Riigikogu valimise seaduse, kohaliku omavalitsuse volikogu valimise seaduse ja Euroopa Parlamendi valimise seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 292:REJ:2024-03-20  38-11  REF:22/0/0/9  E200:10/0/0/4  SDE:4/0/0/4  ISA:0/0/0/7  KESK:0/0/0/5  EKRE:0/11/0/2  IND:2/0/0/8
+    INTRO: Riigikogu valimise seaduse, kohaliku omavalitsuse volikogu valimise seaduse ja Euroopa Parlamendi valimise seaduse muutmise seaduse eelnõuga tunnistatakse kehtetuks eelnimetatud institutsioonide valimistel e-hääletamise võimalus. Ehk lõpetatakse Eestis e-valimised.
+
+### 77. Riigilõivuseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 417:REJ:2024-04-30  17-50  REF:0/29/0/3  E200:0/10/0/2  SDE:0/7/0/0  ISA:0/0/0/6  KESK:4/0/0/2  EKRE:10/0/0/4  IND:3/4/0/1
+    15 417:FIN:2024-06-12  53-22  REF:31/0/0/5  E200:10/0/0/1  SDE:6/0/0/2  ISA:0/6/0/1  KESK:0/4/0/2  EKRE:0/10/0/3  IND:6/2/0/4
+    INTRO: Eelnõuga viiakse kodakondsuse saamise, taastamise ja kodakondsusest vabastamise taotluste riigilõivumäärad, isikut tõendava dokumendi menetluste ja välismaalase staatuse menetluste riigilõivumäärad, rahvastiku toimingute riigilõivumäärad, RelvS-i ja turvategevuse seaduse (TurvaTS) alusel tehtavate toimingute riigilõivumäärad vastavusse kuludega. Riigilõivu määra kehtestamisel on üldpõhimõtteks, et riigilõiv kehtestatakse sellises määras, mis kataks vähemalt toiminguga kaasnevad kulud, kuid ei oleks samas liiga suur, ning et selle eesmärgiks ei saaks riigile iseseisva täiendava tuluallika loomine. Kavandatavate muudatuse aluseks on võetud kulupõhimõte. Siseministeeriumi valdkonna riigilõivud on muutumatuna püsinud samal tasemel aastaid ning need ei kata enam tehtavate toimingutega seotud kulusid.
+
+### 78. Tulumaksuseaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 416:REJ:2024-04-30  20-46  REF:0/28/0/4  E200:0/10/0/3  SDE:0/4/0/3  ISA:3/0/0/4  KESK:5/0/0/1  EKRE:10/0/0/4  IND:2/4/0/3
+    15 416:FIN:2024-06-04  47-22  REF:28/0/0/4  E200:11/0/0/1  SDE:5/0/0/2  ISA:0/6/0/0  KESK:0/6/0/0  EKRE:0/6/0/0  IND:3/4/0/1
+    INTRO: Muudatus mõjutab eeskätt pensionäre, kelle pension on võrdne Eesti keskmise pensioniga või on sellest kõrgem. Edaspidi toimuks pensioniealiste maksuvaba tulu tõstmine eraldi otsusena analoogiliselt üldise maksuvaba tulu tõusuga. Nii on võimalik paindlikult arvesse võtta ka riigi eelarvelisi võimalusi ja üldist maksu- ning majanduskeskkonda.
+
+### 79. Toiduseaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 378:FIN:2024-05-15  61-11  REF:31/0/0/3  E200:11/0/0/0  SDE:8/0/0/0  ISA:2/0/2/4  KESK:5/0/0/1  EKRE:0/10/0/1  IND:4/1/0/5
+    INTRO: (none)
+
+### 80. Lastekaitseseaduse ja teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 427:REJ:2024-05-29  11-50  REF:0/30/0/2  E200:0/9/0/3  SDE:0/6/0/1  ISA:0/0/0/7  KESK:3/0/0/2  EKRE:7/0/0/5  IND:1/5/0/3
+    15 427:FIN:2024-12-11  51-20  REF:30/0/0/3  E200:11/0/0/1  SDE:3/0/0/4  ISA:0/7/0/1  KESK:0/0/0/7  EKRE:0/9/0/0  IND:7/4/0/4
+    INTRO: Lastekaitseseadust muudetakse, et parandada abivajavate laste märkamist ja abistamist. Praegu peab iga inimene teavitama kohalikku omavalitsust abivajavast lapsest, kuid siiski jõuavad paljud juhtumid lastekaitse vaatevälja liiga hilja. Seetõttu suurendatakse lastega töötavate inimeste rolli abivajavate laste märkamisel. Eelnõus nimetatakse spetsialistid, näiteks õpetajad, treenerid, arstid, kellel on eriline hoolsuskohustus lapse abivajadust märgata ja sellest KOVi lastekaitsetöötajat teavitada. Lisaks täpsustatakse eelnõuga KOV-i ja sotsiaalkindlustusameti (SKA) õigust töödelda lastekaitseülesannete täitmisel isikuandmeid. Sotsiaalhoolekande seaduse muudatustega parandatakse tuge hooldus-, eestkoste- ja lapsendajaperedele, kes on võtnud enda perekonda kasvama teisest perest pärit lapse. Eelnõuga kehtestatakse perepõhise asendushoolduse tugiteenuste sisu, korraldus, maht ja rahastamine. Tugiteenuste eesmärk on pakkuda järjepidevat, täiendavat tuge vastutusrikka ülesande võtnud peredele ning kindlustada peres kasvavate laste heaolu. Eelnõuga luuakse võimalus edastada automaatselt infosüsteemide kaudu tervisevaldkonnast KOV-ile varakult info laste kohta, kes oma terviseseisundi tõttu vajavad püsivat tuge ja kelle andmed on kantud tervise infosüsteemi. Selliste terviseseisundite loetelu kehtestatakse määrusega, esialgse kokkuleppe kohaselt on need mõlema silma pimedus, vähidiagnoos, harvikhaigus, tserebraalparalüüs ja vaimne alaareng. Muudatuse eesmärk on lõimida lapsele ja perele pakutavad tervise- ja sotsiaalteenused, et kergendada lapsevanema koormust kasutades optimaalselt olemasolevaid andmeid. Lapsest info saamisel tekib KOV-il ja SKA-l kohustus proaktiivselt peresid aidata ning toetusmeetmeid pakkuda ilma, et lapsevanem või eestkostja peaks ise abi taotlema. Muudatusest puudutatud lapsi ja peresid on igal aastal kuni 100.
+
+### 81. Krüptovaraturu seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 398:FIN:2024-06-05  52-19  REF:29/0/0/3  E200:11/0/0/1  SDE:6/0/0/2  ISA:1/0/0/6  KESK:0/5/0/1  EKRE:0/13/0/1  IND:5/1/0/3
+    INTRO: Eelnõu kohaselt viiakse Finantsinspektsiooni järelevalve alla nii krüptovarateenuse osutajad kui ka krüptovara emitendid, kelleks on nii varapõhise tokeni emitendid, e-raha tokeni emitendid (nn stablecoin’ide emitendid) kui ka muu krüptovara emitendid (krüptovaraturu osalised).
+
+### 82. Liiklusseaduse ning politsei ja piirivalve seaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 429:FIN:2024-06-12  55-14  REF:31/0/0/5  E200:10/0/0/1  SDE:7/0/0/1  ISA:0/6/0/1  KESK:0/4/0/2  EKRE:0/2/0/11  IND:7/2/1/2
+    INTRO: Seadust muudetakse, et tõsta liiklusohutust, eelkõige vähemkaitstud liiklejate turvalisust, samuti luuakse selgemad reeglid elektritõukside kasutamisele. Eelnõu kohaselt sätestatakse elektritõukside parkimisreeglid. Tõukerattad tuleb edaspidi parkida paralleelselt kõnnitee ääre juurde võimalusel mitte kaugemale kui 20 cm. Teistele liiklejatele peab läbipääsualaks vabaks jääma vähemalt 1,5 meetri laiune teeosa. Kohalik omavalitsus saab õiguse piirata tõukside liikumiskiirust kohtades, kus see on vajalik, näiteks lasteaedade juures või tiheda liiklusega tänavatel. Ohutuse tõstmiseks tuleb mootorsõidukil hoida ratturist, tõukerattast või pisimopeedijuhist möödumisel 1,5 m laiust külgvahet. Liiklusohutuse tagamiseks kehtestatakse kergliikurijuhile, jalgratturile ja pisimopeedijuhile maksimaalne lubatud alkoholi piirmäär, milleks on 0,5 promilli ehk 0,25 milligrammi alkoholi ühes liitris väljahingatavas õhus. Siiamaani tuli politseil anda kontrollimisel subjektiivne hinnang, kas tegemist on joobeseisundiga või mitte. Selge piirmäär teeb edaspidi lihtsamaks avaliku korra hoidmise ning annab võimaluse ka igaühel endal hinnata oma seisundit. Muudatusi tehakse ka mootorsõidukite peatumisele kõnniteel, tulevikus tohib seda teha ainult lubava liiklusmärgi korral. Seni kehtis põhimõte, et kõnniteel võib kauba laadimiseks peatuda mootorsõidukiga ka juhul, kui selleks ei ole liikluskorralduslikult eeldusi loodud. Vastava liikluskorraldusvahendiga märgistatud kauba laadimise kohad peatumiseks ja parkimiseks saab korraldada kohalik omavalitsus, maa valdaja, ettevõte või näiteks korteriühistu. Parkimisrikkujate mõjutamiseks tõusevad ka peatumise ja parkimise nõuete rikkumisega seotud maksimaalsed trahvimäärad – üldmenetluses 40 eurolt 80 eurole ja kirjalikus hoiatusmenetluses 20 eurolt 40 eurole. Kui rikkumine on ohtlik teistele liiklejatele või häirib oluliselt liiklust, tõuseb lühimenetluses mõjutustrahvi määr 40 eurolt 60 euroni ning kirjalikus hoiatusmenetluses määratakse trahv suurusega 60 eurot. Lisaks tehakse eelnõuga muudatus, millega lõpetatakse automaatse liiklusjärelevalve süsteemi andmekogu ja selle andmed viiakse üle politsei andmekogusse POLIS. Seadus on plaanitud jõustuma üldises korras, välja arvatud muudatused, mis puudutavad mootorsõidukite kõnniteel peatumise keelamist ja 1,5-meetrise külgvahe hoidmist, on plaanitud jõustada alates 2025. aastast. Nii on aega liiklejatel nõuetega kohaneda; samuti jõuavad kohalikud omavalitsused, ettevõtted ja näiteks korterühistud korraldada peatumise kaupade laadimiseks ning riigiasutused vajalikku teavitust teha.
+
+### 83. Tulumaksuseaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 443:FIN:2024-07-29  55-10  REF:31/0/0/1  E200:10/0/0/0  SDE:7/0/0/0  ISA:0/3/0/4  KESK:0/4/0/0  EKRE:0/1/0/9  IND:7/2/0/5
+    INTRO: Eelnõuga muudetakse kohalike omavalitsuste üksustele (KOV) tulumaksu eraldamise põhimõtteid. Perioodil 2025–2027 suurendatakse järk-järgult residendist füüsilise isiku riiklikult pensionilt eraldatavat tulumaksu 2,5%-lt 10,23%-le ja vähendades samal ajal järk-järgult muust tulust tulumaksu 11,89%-lt 10,23%-le. Muudatusega kiireneb tulumaksu laekumise kasv KOVides, kus on eakate osakaal kõrge, ning aeglustub kasv KOVides, kus on kõrgem tööealiste osakaal ja palgatase. Muudatus on riigieelarve neutraalne ning KOVide tulubaas jääb kogusummas samaks.
+
+### 84. Finantsinspektsiooni seaduse ja teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 422:FIN:2024-09-18  65-13  REF:32/0/0/0  E200:11/0/0/1  SDE:5/0/0/1  ISA:4/0/0/2  KESK:4/0/0/3  EKRE:0/8/0/2  IND:9/5/0/1
+    INTRO: Eelnõu eesmärk on vähendada finantssektoris äritegevuse ja oluliste teenuste katkemise riski ning ohtu ettevõtte ja klientide teabe- ja finantsvarale, mida võivad põhjustada nii küberründed, tehnilised rikked kui ka muud operatiivsed vead. Samas peaks rünnete ja häirete esinemisel olema ettevõttel tegevusplaan, tagamaks, et teenuste osutamist on võimalik kiiresti jätkata. Selliste riskide maandamine tagab parema andmete kaitse, klientide usalduse ja äritegevuse järjepidevuse. Eelnõuga tagatakse kooskõla riigisisese finantssektori tegevust reguleeriva õiguse ja finantsasutustele kohalduvate Euroopa Liidu digitaalse tegevuskerksuse nõuete vahel.
+
+### 85. Raamatupidamise seaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 428:FIN:2024-09-18  62-12  REF:32/0/0/0  E200:11/0/0/1  SDE:5/0/0/1  ISA:0/0/0/6  KESK:5/0/0/2  EKRE:0/7/0/3  IND:9/5/0/1
+    INTRO: Eelnõuga standardiseeritakse ja lihtsustatakse raamatupidamise seaduse nõudeid e-arvete ringlusele ja vormistamisele. Avalikus sektoris on e-arvete esitamine Eestis olnud kohustuslik alates 2019. aastast, kuid e-arvete laiem levik erasektoris on pigem takerdunud. Eelnõu eesmärk on soodustada ühtse e-arvete Euroopa standardi rakendumist ja toetada digitaalse arveldamise täielikku kasutuselevõtmist avaliku sektori kõrval ka erasektoris. Eelnõu kohaselt muudetakse raamatupidamiskohustuslase äriregistris e-arve vastuvõtjana registreerimise korda. Kehtiva õiguse järgi algatab äriregistris registreerimise Eestis tegutsev e-arvete käitleja (sageli nimetatud ka ’e-arve operaator’), keda ettevõtja on selleks eelnevalt nende vahel sõlmitud lepingus volitanud. Pärast käitleja avaldust ja ettevõtjalt vastava kinnituse pärimist ning saamist registreerib äriregister ettevõtja e-arve vastuvõtjaks. Tulevikus ettevõte küll võib, kuid ei pruugi kasutada Eestis paikneva e-arvete operaatori teenuseid. Seetõttu on otstarbekas muuta registreerimine avatumaks ja võimaldada selle algatamist ka ettevõtja enese poolt. Kehtiv õigus sätestab paralleelselt kahe tehnilise standardi kasutamise: e-arve peab vastama kas Eesti standardile või Euroopa standardile. Eelnõuga nähakse ette, et edaspidi jääb kehtima ainult Euroopa standard. Seejuures jääb kehtima seaduses sätestatud tehingu- ja formaadivabaduse printsiip: algdokumendi vorming ja esitamise tingimused lepitakse reeglina kokku tehingupartnerite vahel. Kohustus Euroopa e-arve standardi kasutamiseks eksisteerib vaikimisi juhul kui ostja nõuab müüjalt e-arve esitamist ja pooled ei ole kokku leppinud teises formaadis. Eelnõuga ei keelata ühegi senise arveformaadi edasi kasutamist. E-arvete esituskohustuse ulatus on senises seaduses fikseeritud üldise kohustusena kõikidele raamatupidamiskohustuslastele – nad on kohustatud esitama e-arve, kui ostjaks on avaliku sektori üksus. Siinse muudatusega pööratakse regulatsioon senisega võrreldes vastupidiseks: määratletakse see mitte müüja kohustusena teatud ostjatele e-arvet esitada, vaid ostja õigusena müüjalt e-arvet nõuda. Antud õigus laieneb kõikidele raamatupidamiskohustuslastele, kes on end e-äriregistris e-arve vastuvõtjana registreerinud. Nende hulgas on ka kõik avaliku sektori raamatupidamiskohustuslased. Lisaks nähakse ette, et edaspidi tuleb konsolideerimisgrupi tegevusaruandes näidata konsolideerimisgrupi finantssuhtarvud (kehtiva õiguse järgi vaid emaettevõtja finantssuhtarvud). Konsolideerimisgrupi tegevusaruanne hõlmab kogu grupi tegevust ja seetõttu on ootuspärane sealt leida konsolideerimisgrupi finantssuhtarvud, mitte ainult konsolideeriva üksuse finantssuhtarvud. Uuesti kehtestatakse ka seaduse lisa 1 (bilansiskeem). Bilansiskeemi lisatakse „muude nõuete“ alla eraldi ka „laenunõuded“.
+
+### 86. Perehüvitiste seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    15 388:REJ:2024-09-19  43-10  REF:26/1/0/4  E200:6/0/0/3  SDE:5/0/0/2  ISA:0/2/0/5  KESK:0/6/0/0  IND:6/1/0/4
+    INTRO: Eelnõu näeb ette tõsta lastega perede paremaks toimetulekuks lapsetoetus pere esimese ja iga järgmise lapse kohta 150 eurole kuus.
+
+### 87. Hädaolukorra seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 426:FIN:2024-09-25  63-10  REF:34/0/0/0  E200:9/0/0/3  SDE:7/0/0/0  ISA:0/5/0/2  KESK:6/0/0/1  EKRE:0/4/0/4  IND:7/1/0/3
+    INTRO: Eelnõuga võetakse Eesti õigusesse üle nn CER direktiiv, mille eesmärk on tagada elutähtsa teenuse osutaja (ETO) toimepidevus. Seaduse muutmisega laieneb Eesti ühiskonna toimimise seisukohast elutähtsate teenuste osutajate ring ja suureneb nende teenuste kättesaadavus erinevat laadi kriisides. Kavandatud muudatustega lisandub praegu hädaolukorra seaduses sätestatud 14 teenusele seitse elutähtsat teenust: aeronavigatsiooni-, lennuväljade, sadamate ja avaliku raudtee teenused, samuti ravimite ja toiduga varustamine ning perearstiteenus. Pärast eelnõu seadusena jõustumist on elutähtsaid teenuseid kokku 23 ning elutähtsat teenust pakkuvate ettevõtete arv suureneb 315 ettevõtte võrra ehk 424ni. ETOde arv suureneb eelkõige kaugkütte- ja vee-ettevõtjate ning teede korrashoidjate arvelt, kuna edaspidi on hõlmatud kõik nimetatud ettevõtjad, mitte ainult need, kes tegutsevad vähemalt 10 000 elanikuga kohalikus omavalitsuses. Eelnõu järgi peab riik hakkama koostama üleriigilist riskianalüüsi ja elutähtsa teenuse osutajate toimepidevuse strateegiat ning kohalikud omavalitsused peavad koostama oma riskianalüüsid. Üleriigiline riskianalüüs peab sisaldama elutähtsate teenuste sektoripõhist vaadet ja selle aluseks on kohalike omavalitsuste riskianalüüsid. Lisaks tavapärastele loodusest ja inimesest tingitud riskidele peab üleriigiline riskianalüüs sisaldama ka sektori- ja piiriüleseid riske, mis võivad mõjutada elutähtsate teenuste osutamist, sealhulgas õnnetusi, looduskatastroofe, selliseid rahvatervise hädaolukordi nagu pandeemiad ja hübriidohud või muid, vaenulikest aktidest tingitud ohte, mh terroriakte, kuritegevuse sisseimbumist ja sabotaaži. Kohaliku omavalitsuse riskianalüüsis peab omavalitsus hindama riske endale ja KOV-i osutatavale või korraldatavale teenusele, samuti peab KOV hindama enda haavatavust ja valmisolekut riskidele reageerimiseks. Seaduseelnõuga täpsustatakse asutustevahelist ja rahvusvahelist koostööd. Eesti õigusesse ülevõetav CER direktiiv käsitleb energeetika-, transpordi-, pangandus-, finantsturutaristu- (nt börs), digitaristu-, tervishoiu-, veevarustuse ja kanalisatsiooni, keskvalitsuse, kosmose- ja toidusektorit. Uuendusena peavad liikmesriigid välja selgitama teenuseosutajad, kelle teenusel on Euroopa Liidus laiema mõju, mida hindab Euroopa Komisjon. Eelnõu teisel lugemisel nõustus Riigikogu juhtivkomisjoni muudatusettepanekuga ülevõetavat direktiivi Eesti jaoks laiendada ja määratleda elutähtsa teenusena ka avalik-õigusliku meediateenuse toimimine ning selleks vajaliku üleriigilise ringhäälinguvõrgu teenuse toimimise tagamine. Selleks lisati elutähtsa teenuse osutajate hulka Eesti Rahvusringhääling ja sideettevõtja AS Levira.
+
+### 88. Tulumaksuseaduse ja kaitseväeteenistuse seaduse muutmise seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 432:REJ:2024-09-25  50-15  REF:32/0/0/2  E200:9/0/0/3  SDE:5/0/0/3  ISA:0/3/0/4  KESK:0/6/0/1  EKRE:0/4/0/4  IND:4/2/0/5
+    INTRO: Eelnõuga muudetakse 20. juunil 2023. aastal vastu võetud tulumaksuseaduse ja kaitseväeteenistuse seaduse muutmise seaduse jõustumissätteid. Muudatuste sisuks on tulumaksuseaduse paragrahvi 23 lõigete 2-5 kehtetuks tunnistamise kaudu nende jõustumise tähtaja edasilükkamine 1. jaanuarini 2028.
+
+### 89. Vabariigi Valitsuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 505:REJ:2024-10-14  16-43  REF:0/25/0/3  E200:0/9/0/2  SDE:0/4/0/3  ISA:3/0/0/5  KESK:3/0/0/3  EKRE:8/0/0/0  IND:2/5/0/6
+    15 505:FIN:2024-12-11  57-24  REF:33/0/0/0  E200:11/0/0/0  SDE:5/0/0/1  ISA:0/6/0/1  KESK:0/6/0/1  EKRE:0/7/0/0  IND:8/5/0/0
+    INTRO: Valitsuse seaduse muudatusega saab justiitsministeeriumist justiits- ja digiministeerium. Ministeeriumile lähevad üle majandus- ja kommunikatsiooniministeeriumi digiarengu valdkonna ülesanded. Muudatustega liiguvad uue nimega justiits- ja digiministeeriumi valitsemisalasse digiühiskonnapoliitika, avalike e-teenuste, digiarengu ja küberturvalisuse, riigi infosüsteemide, kesksete võrgu- ja infosüsteemide ning side ja telekommunikatsiooniga seotud ülesanded. Samuti liiguvad majandus- ja kommunikatsiooniministeeriumi alt justiits- ja digiministeeriumi valitsemisalasse Riigi Infosüsteemi Amet, Riigi Info- ja Kommunikatsioonitehnoloogia Keskus, Riigi Infokommunikatsiooni Sihtasutus ja Eesti Interneti Sihtasutus. Ümber korraldatakse ka regionaal- ja põllumajandusministeeriumi ning majandus- ja kommunikatsiooniministeeriumi tegevust. Regionaal- ja põllumajandusministeeriumist liiguvad majandus- ja kommunikatsiooniministeeriumisse ligipääsetavuse edendamine ja koordineerimine, maakasutuspoliitika kavandamine ja elluviimine, ruumilise planeerimise korraldamine ning maa- ja ruumivaldkonna ülesannete täitmine. Maa-amet liigub regionaal- ja põllumajandusministeeriumi valitsemisalast majandus- ja kommunikatsiooniministeeriumi alla. Siseministeeriumi valitsemisala täieneb elanikkonna kaitse valdkonnaga. Eelnõu kohaselt muutuvad riigisekretäri ametikoha haridusnõuded. Riigisekretäriks sobivate inimeste ringi ei piirata üksnes inimestega, kellel on juriidiline kõrgharidus. Juriidilise kõrghariduse nõue kehtestati riigisekretärile 1995. aastal, kui riigisekretäri põhiülesanneteks oli õiguslik nõustamine, näiteks jälgimine, et õigusaktide eelnõud oleksid vastavuses põhiseaduse ja muude seadustega. 30 aastat hiljem on riigikantselei ülesanded oluliselt laiema ulatusega. Näiteks koordineerib riigikantselei kogu riigi strateegilist planeerimist ja ELi asjades Eesti seisukohtade kujundamist. Valitsust ja peaministrit teenindav asutus analüüsib riigi julgeolekuolukorda, planeerib riigikaitset, töötab välja riigi kriisireguleerimise poliitikat. Riigisekretär on tippjuht, kelle roll tänapäeval eeldab ulatuslikke teadmisi mitte ainult õigusalal, vaid ka Euroopa Liidu, halduse, juhtimise, poliitika vallas. Õigusalaste ülesannete täitmisel saab riigisekretär toetuda riigikantselei õigusekspertidele. Seadus on kavandatud jõustuma 2025. aasta 1. jaanuaril.
+
+### 90. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 510:REJ:2024-10-16  27-56  REF:0/31/0/0  E200:0/10/0/1  SDE:0/8/0/0  ISA:7/0/0/0  KESK:6/0/0/0  EKRE:8/0/0/0  IND:6/7/0/1
+    15 510:FIN:2024-12-11  57-27  REF:32/0/0/1  E200:12/0/0/0  SDE:6/0/0/0  ISA:0/7/0/1  KESK:0/6/0/1  EKRE:0/9/0/0  IND:7/5/0/1
+    INTRO: Eelnõuga tõstetakse aastatel 2025-2028 alkoholi, tubakatoodete ja bensiini aktsiise. Lisaks aktsiisiseaduses juba sätestatud alkoholi ja tubakatoodete aktsiisitõusudele 2025. ja 2026. aasta jaanuaris, nähakse eelnõuga ette täiendav aktsiisitõus 5 protsendi ulatuses 2025. aasta juulis ja 2026. aasta jaanuaris.
+
+### 91. Tsiviilkohtumenetluse seadustiku ja täitemenetluse seadustiku rakendamise seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Mart Maastik
+    15 439:REJ:2024-10-17  35-15  REF:21/1/0/2  E200:4/0/0/1  SDE:4/1/0/0  ISA:0/4/0/0  KESK:0/4/0/0  EKRE:0/1/0/0  IND:6/4/0/1
+    INTRO: Eelnõu eesmärk on anda isikutele uus võimalus teistmisavalduse esitamiseks. Kuni 1. jaanuarini 2006. kehtinud tsiviilkohtumenetluse seadustiku alusel keeldus Riigikohus teistmisavaldusele menetlusluba andmast seaduses vastava aluse puudumise tõttu, samas kui 1. jaanuaril 2006 jõustunud tsiviilkohtumenetluse seadustikus on seaduslik alus teistmisavalduse esitamiseks ette nähtud. Isikute erinev kohtlemine kuupäevast sõltuvalt ei ole põhjendatud.
+
+### 92. Raamatupidamise seaduse muutmise ja sellest tulenevalt teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 516:REJ:2024-10-22  22-44  REF:0/26/0/2  E200:0/9/0/3  SDE:0/5/0/3  ISA:6/0/0/1  KESK:2/0/0/4  EKRE:10/0/0/1  IND:4/4/0/8
+    15 516:FIN:2024-12-17  59-17  REF:33/0/0/0  E200:7/0/0/0  SDE:6/0/0/0  ISA:1/5/0/0  KESK:5/0/0/1  EKRE:0/7/0/0  IND:7/5/0/2
+    INTRO: Eelnõuga võetakse üle ELi kestlikkusaruandluse direktiiv 2022/2464. Samuti võetakse üle direktiiv 2023/2775, millega muudeti ettevõtjate suuruskriteeriume. Seoses sellega kohandatakse ka siseriiklikke nõudeid ettevõtjate majandusaasta aruannete koostamisel ja auditeerimisel. Kuna kestlikkusaruandluse kohustuse tekkimine ja ulatus on sõltuv ettevõtte suuruskategooriast, kehtestatakse uued suuruskategooriate lävendid direktiivi kohaselt kõrgeimal lubatud tasemel. Eelnõu eesmärk on hoida uutest nõuetest tingitud aruandluskoormuse kasv Eestis minimaalsena. Finantsturgudel on üha enam tunda, et probleemid jätkusuutlikkusega võivad seada ohtu ettevõtete finantstulemused. See on suurendanud vajadust saada turuosalistelt paremat ja standardiseeritumat teavet kestlikkuse küsimustele. Selleks võeti ELis vastu kestlikkusaruandluse direktiiv, mis arendab ka Eesti õigusruumis edasi varasemalt sätestatud ESG (ingl Environmental, Social, Governance) aruandluse nõudeid. Uuendatud nõuded seavad kõigile suurettevõtjatele ja börsil noteeritud ettevõtjatele kohustuse avaldada kestlikkusaruanne oma majandusaasta tegevusaruande koosseisus. Aruanne tuleb koostada vastavalt Euroopa Kestlikkusaruandluse standardile (ESRS, ehk European Sustainability Reporting Standard). Eestis hõlmab kestlikkusaruandluse kohustus hinnanguliselt 300 ettevõtet ja gruppi, ehk ligikaudu 1,4% Eestis tegutsevatest osaühingutest ja aktsiaseltsidest. Hinnanguliselt kolmandik neist saab kasutada konsolideerimise erandit, mis võimaldab kestlikkusaruannet mitte koostada, kui sama info on juba avaldatud emaettevõtja aruandes. Eelkõige luuakse eelnõuga reeglid kestlikkusaruande koostamiseks ning auditeerimiseks. Muudetakse mikro-, väike-, keskmise ja suurettevõtja suuruskriteeriume, et hoida kestlikkusaruandluse halduskoormuse kasvu Eestis minimaalsena. Ettevõtjate suuruskategooriad on edaspidi vormi-neutraalsed, st ühesugused reeglid kehtivad kõikidele raamatupidamiskohustuslastele, sõltumata nende juriidilisest vormist. See muudatus on olemuselt siseriiklik ja vähendab üldist aruandluskoormust Eestis, sest mikro- ning väikeettevõtjatele ettenähtud soodustusi aruannete koostamisel, näiteks võimalus esitada lühendatud aastaaruannet, saavad edaspidi kasutada kõik juriidilised isikud, ka MTÜ-d ja korteriühistud.
+
+### 93. Tolliseaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 515:REJ:2024-10-23  28-49  REF:0/28/0/1  E200:0/10/0/2  SDE:0/6/0/1  ISA:7/0/0/0  KESK:6/0/0/0  EKRE:10/0/0/0  IND:5/5/0/4
+    15 515:FIN:2024-12-11  54-14  REF:29/0/0/4  E200:12/0/0/0  SDE:6/0/0/1  ISA:0/5/0/3  KESK:0/0/0/7  EKRE:0/8/0/1  IND:7/1/0/7
+    INTRO: Eelnõuga lahendatakse tolliseaduse rakendamisel praktikas ilmnenud kitsaskohti. Tõstetakse juriidilise isiku trahvimäärasid, mis on tolliseaduses kehtinud muutumatuna 2001. aastast alates. Trahvimäärad viiakse kooskõlla karistusseadustikus sätestatud määradega. Tollialaste õigusaktide rikkumiste eest määratavad rahatrahvid peavad olema proportsionaalsed, hoiatavad ja tõhusad. Selleks, et maksu- ja tolliameti kaalutlusruum oleks rahvusvahelise kaubandusega tegelevate ettevõtete rikkumistele reageerimisel suurem, tõstetakse näiteks tänane 3200 euro suurune trahvimäär 100 000 euroni. Rahvusvahelise kaubanduse ja kütuseäri käibed ja kasumid on suured ja maksudest hoidumisel on ka riigi kahju suur. Trahvid peavad kajastama õigusrikkumise ulatust ja võimaldama ära võtta sellest saadud kasu. Maksu- ja tolliamet teeb tollieeskirjade täitmise üle riiklikku järelevalvet ning viib läbi kuritegude kohtueelset uurimist. Praktikas on uurijatel tekkinud vajadus kasutada oma töös erivahendeid, mille kasutamist tolliseadus ette ei näe. Uurimisosakonna töö efektiivsemaks muutmiseks täiendatakse maksu- ja tolliameti erivahendite loetelu ja lisatakse loetelusse sidumisvahendid, sõiduki sundpeatamise vahend ja tehniline tõke. Lisaks antakse maksu- ja tolliameti vormiriietuse kandmise õigus ka maksu- ja tolliameti peadirektorile ning sisekaitseakadeemia töötajatele. Tänase regulatsiooni kohaselt võivad vormi kanda Sisekaitseakadeemia Finantskolledži üliõpilased, aga mitte töötajad.
+
+### 94. Rahvusvahelise Tööorganisatsiooni (ILO) töömaailmas esineva vägivalla ja ahistamise kõrvaldamist käsitleva konventsiooni (nr 190) ratifitseerimise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 469:FIN:2024-10-23  47-12  REF:28/0/0/2  E200:7/0/1/4  SDE:7/0/0/1  ISA:0/1/0/6  KESK:0/0/0/6  EKRE:0/9/0/2  IND:5/2/0/7
+    INTRO: Eelnõuga ratifitseeritakse Rahvusvahelise Tööorganisatsiooni (ILO) töömaailmas esineva vägivalla ja ahistamise kõrvaldamist käsitlev konventsioon, mille eesmärk on vähendada töömaailmas esinevat vägivalda ja ahistamist. See on esimene rahvusvaheline dokument, millega kehtestatakse kogu maailmas kohaldatavad konkreetsed normid tööga seotud ahistamise ja vägivalla tõkestamiseks ning meetmed, mille vastuvõtmist riikidelt ja muudelt asjaomastelt osalejatelt oodatakse.
+
+### 95. Maamaksuseaduse muutmise seaduse osalise kehtetuks tunnistamise seadus
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 489:REJ:2024-11-11  35-12  REF:21/0/0/11  E200:5/0/0/5  SDE:5/0/0/2  ISA:0/5/0/1  KESK:0/0/0/5  EKRE:0/5/0/5  IND:4/2/0/9
+    INTRO: Eelnõu eesmärk on tunnistada kehtetuks Riigikogus 19. juunil 2024. aastal vastu võetud Maamaksuseaduse muutmise seadus selles osas, milles see ei ole jõustunud ja välistada tulevikus suuremahulised maamaksu tõusud ning kodualuse maa maksuvabastuse kaotamine.
+
+### 96. Vabariigi Valitsuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (Maa-ameti ümberkorraldamine Maa- ja Ruumiametiks)
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 457:FIN:2024-11-19  59-12  REF:33/0/0/0  E200:11/0/0/0  SDE:4/0/0/0  ISA:0/3/1/2  KESK:3/0/0/0  EKRE:0/6/0/0  IND:8/3/0/0
+    INTRO: Eelnõu näeb ette korraldada Maa-amet ümber Maa- ja ruumiametiks (MaRu), et koondada eri ametkondade maa- ja ruumiplaneerimisega tegelevad struktuuriüksused ühtseks tervikuks. Seletuskirjas märgitakse, et eelnõuga lahendatakse juba aastaid kestnud ruumivaldkonna tegevuste killustatuse ja keskse rakendusüksuse puudumise küsimus. Nüüd koondatakse elukeskkonna, maa- ja ruumivaldkonna kohased teadmised, pädevus ja andmed ühte kohta kokku, mis loob võimaluse paremate ruumiotsuste tegemiseks, ressursside paremaks kasutamiseks ning kulude kokkuhoiuks. Professionaalsem ruumiloome aitab kohaneda kliimamuutustega, vähendada sundliikumisi, ennetada segregeerumist, hoida keskkonda ning parandada inimeste vaimset ja füüsilist tervist. Lisaks Maa-ameti senistele ülesannetele koondatakse MaRu-sse Kliimaministeeriumi ehituse- ja elukeskkonna osakonnast e-ehituse platvormi tegevused; regionaal- ja põllumajandusministeeriumist ruumilise planeerimise rakenduslikud ülesanded; Põllumajandus- ja Toiduametist maaparanduse valdkonna ülesanded; Rahandusministeeriumist Kliimaministeeriumile osutatavad riigi hoonestamata kinnisvara hooldamise, maakorralduse ja maaparandusega seotud teenused; samuti strateegilise ruumiloome tegevusvaldkonna ülesanded.
+
+### 97. Eesti Vabariigi Põhiseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Helir-Valdor Seeder, Mart Maastik, Tõnis Lukas, Andres Metsoja, Riina Solman, Jaanus Karilaid, Aivar Kokk, Urmas Reinsalu, Priit Sibul, Martin Helme, Rene Kokk,
+    15 527:REJ:2024-11-20  54-24  REF:30/1/0/6  E200:6/0/0/7  SDE:6/0/0/0  ISA:0/6/0/0  KESK:6/0/0/0  EKRE:0/10/0/1  IND:6/7/0/1
+    INTRO: Eelnõu eesmärk on tunnistada kehtetuks Eestis elavate kolmandate riikide kodanike ja kodakondsust mitte omavate isikute üldine hääletamisõigus kohalike omavalitsuste valimistel. Praeguse seaduse järgi võivad kohalike omavalitsuste volikogude valimistel osaleda ka välismaalased, kes elavad Eestis pikaajalise elaniku elamisloa või alalise elamisõiguse alusel ja kes on valimispäevaks saanud 16-aastaseks ning kelle püsiv elukoht, mille aadressiandmed on kantud Eesti rahvastikuregistrisse (edaspidi rahvastikuregister), asub vastavas vallas või linnas. Seletuskirjas märgitakse, et Eesti on seni olnud kohalike omavalitsuste volikogude valimiste küsimuses äärmiselt liberaalne ja võimaldanud hääleõigust ka kolmandate riikide kodanikele ning kodakondsuseta isikutele, sõltumata sellest, kas Eesti kodanikud saavad neis riikides hääletada. Venemaa Ukraina vastase agressioonisõja kontekstis on selline olukord Eestile julgeolekuohuks.
+
+### 98. Riigilõivuseaduse ning narkootiliste ja psühhotroopsete ainete ning nende lähteainete seaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 502:FIN:2024-12-04  50-22  REF:27/0/0/3  E200:12/0/0/0  SDE:6/0/0/0  ISA:0/5/0/2  KESK:0/5/0/1  EKRE:0/7/0/4  IND:5/5/0/3
+    INTRO: Eelnõu näeb ette tõsta sotsiaalministeeriumi haldusala riigilõive, et need vastaksid suurenenud menetluskuludele. Lõivude tõstmine puudutab peamiselt tervise- ja sotsiaalvaldkonna teenuseosutajaid, kes taotlevad tegevusluba. Uued riigilõivud katavad hinnanguliselt kuni 45% menetluskuludest, ülejäänud kulud kaetakse asutuste eelarvest. See aitab tagada avalike teenuste jätkumise ja kvaliteedi. Näiteks tõuseb sotsiaalteenuste osutamise tegevusloa tasu 32 eurolt 100 euroni. Ravimite tootmise tegevusloa riigilõiv kerkib 1000 eurolt 2500 euroni, ravimite hulgimüügi tegevusloa riigilõiv 1000 eurolt 2000 euroni. Viimastes on riigilõivu määr püsinud muutumatuna kaheksa aastat ja katab praegu väikese osa läbivaatamise tegelikest kuludest. Kuna taotlusi ja muudatusi tegevuslubades ei tehta suures mahus, ja need on sageli ühekordsed, siis ei ole riigilõivude tõus ettevõtetele ja teenuseosutajatele liiga koormav. 2025. aastaks prognoositakse riigilõivutulude kasvu ca 139 000 euro võrra.
+
+### 99. Tulumaksuseaduse ja kaitseväeteenistuse seaduse muutmise seaduse ning tulumaksuseaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 509:FIN:2024-12-04  55-12  REF:28/0/0/2  E200:12/0/0/0  SDE:6/0/0/0  ISA:0/5/0/2  KESK:4/2/0/1  EKRE:0/1/0/10  IND:5/4/0/4
+    INTRO: 2023. aastal vastu võetud tulumaksuseaduse muudatustega kaotati kahanev maksuvaba tulu ja kehtestati ühtne maksuvaba tulu 700 eurot kuus ehk 8400 eurot aastas. Erandiks on vanaduspensioniealised, kellele kehtib kõrgem maksuvaba tulu. Ühtne maksuvaba tulu määrati jõustuma 2025. aastast.
+
+### 100. Alusharidusseadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 419:FIN:2024-12-11  54-25  REF:30/0/0/3  E200:10/0/0/2  SDE:7/0/0/0  ISA:0/6/0/2  KESK:0/6/0/1  EKRE:0/8/1/0  IND:7/5/0/3
+    INTRO: Eelnõuga tuuakse seni sotsiaalhoolekande seaduses reguleeritud lapsehoiuteenus alusharidussüsteemi osaks. Muuhulgas tähendab see koolieelsete lasteasutuste personalile kehtivate kvalifikatsiooninõuete tõstmist ning nõuet kohalikele omavalitsustele tagada kõigile lastele vanema taotlusel koht lasteasutuses. Samuti märgitakse seadusesse, et alusharidust tuleb lasteaias ja lastehoius korraldada eesti keeles vastavalt alushariduse riiklikule õppekavale. Lapsehoiu teenus sotsiaalteenusena jääb kehtima üksnes lapse suure hooldus- ja abivajaduse korral. Vanema taotlusel peab kohalik omavalitsus tagama elukoha järgselt koha kõigile 1,5-3aastastele lastele lastehoius ja 3-7aastastele lasteaias. Teenust võib pakkuda ka teise linna või valla territooriumil, kui kohalike omavalitsuste vahel on vastav kokkulepe. KOVid peavad lastehoide ja lasteaedu ise, kuid nähakse ette võimalus osta seda teenust eraettevõtjalt. Sellisel juhul laienevad eralasteaiale munitsipaallasteaiale kehtivad nõuded. Eralasteaias, kellele KOV ei ole volitanud enda ülesande täitmist, võib õpe jätkuda ka muus keeles, kuid tagada tuleb eesti keele õpe vastavalt alushariduse riiklikule õppekavale. Seaduse muutmisega tõstetakse kvalifikatsiooninõudeid lasteasutuse direktoritele, kes peavad olema kõrghariduse omandanud vähemalt magistrikraadi tasemel. Lapsehoidjate senine kesk- või kutsehariduslik nõue tõstetakse vähemalt kutse 4. tasemele, samuti kehtestatakse nõuded abiõpetajale, kellel peab olema vähemalt keskharidus ja kutse/pedagoogilised kompetentsid ning eesti keele oskus. Eelnõuga ei tehta üldjoontes muudatusi alushariduse rahastamise süsteemis. Eelnõu kohaselt toimub KOVide rahastamine nende eelarvest ja selles osalevad ka vanemad. Võrreldes kehtiva seadusega, mille kohaselt nähakse riigieelarves võimaluse korral ette toetus KOVidele lasteasutuste kohtade loomiseks ja renoveerimiseks, lasteasutuste õpikeskkonna arendamiseks ja lasteasutuste õpetajate palgavahenditeks, nähakse eelnõuga ette võimalus KOVe riigieelarvest toetada õpetajate täienduskoolituseks, eesti keele õppeks ja õppevara soetamiseks.
+

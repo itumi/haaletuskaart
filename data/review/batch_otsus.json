@@ -1,0 +1,131 @@
+[
+ {
+  "id": "eu_solidarity", "topic": "foreign", "axis": null, "pole": 0,
+  "et": "Eesti peaks osalema ELi ühistes rahalistes kriisimeetmetes (nt teise euroala riigi abiprogramm või ELi ühislaen), ka kui see toob Eestile rahalisi kohustusi.",
+  "en": "Estonia should take part in joint EU financial crisis measures (e.g. a rescue programme for another euro-area country or joint EU borrowing), even if this creates financial obligations for Estonia.",
+  "info": {
+   "et": "ELi riigid on kriisides teinud ühiseid rahalisi otsuseid. 2015. aastal taotles Kreeka Euroopa stabiilsusmehhanismilt finantsabi ning Euroopa Komisjon ja Kreeka leppisid kokku abiprogrammi; Riigikogu pidi selle heaks kiitma. 2021. aastal otsustas EL rahastada ELi taaskäivitamise kava ühislaenuga, mida kõik liikmesriigid maksavad ELi eelarve kaudu tagasi alates hiljemalt 2027. aastast kuni 2058. aasta lõpuni. Küsimus on selles, kas Eesti peaks sellistes ühistes kohustustes osalema.",
+   "en": "EU countries have taken joint financial decisions in crises. In 2015 Greece applied to the European Stability Mechanism for financial aid, and the European Commission and Greece agreed an aid programme that the Riigikogu had to approve. In 2021 the EU decided to fund its recovery plan with joint borrowing, which all member states repay through the EU budget from 2027 at the latest until the end of 2058. The question is whether Estonia should take part in such joint obligations."
+  },
+  "means": {
+   "yes": {"et": "Eesti osaleb ELi ühistes päästeprogrammides ja ühislaenudes.", "en": "Estonia takes part in joint EU rescue programmes and joint borrowing."},
+   "no": {"et": "Eesti ei peaks selliseid kohustusi võtma.", "en": "Estonia should not take on such obligations."}
+  },
+  "context": {
+   "et": "Mõlemad otsused algatas Vabariigi Valitsus. 2015. aastal kiitis Riigikogu Kreeka abiprogrammi memorandumi kavandi heaks 50 poolt- ja 37 vastuhäälega. 2021. aastal kiitis Riigikogu ELi taaskäivitamise kava rahastamise heaks 63 poolt- ja 19 vastuhäälega; ettepanek eelnõu tagasi lükata (17 poolt, 55 vastu) ei läinud läbi.",
+   "en": "Both decisions were tabled by the government. In 2015 the Riigikogu approved the draft memorandum of the Greek aid programme 50 to 37. In 2021 it approved the funding of the EU recovery plan 63 to 19; a motion to reject it (17 for, 55 against) failed."
+  },
+  "variants": [{"et": "Eesti ei peaks võtma enda kanda kohustusi teiste ELi riikide päästmiseks ega ELi ühislaenu tagasimaksmiseks.", "en": "Estonia should not take on obligations to rescue other EU countries or to repay joint EU borrowing.", "flip": true}],
+  "ballots": [
+   {"mark": 69, "type": "FIN", "date": "2015-08-18", "agree": "for", "note": "Kreeka abiprogrammi memorandumi heakskiitmine"},
+   {"mark": 353, "type": "REJ", "date": "2021-04-08", "agree": "against", "note": "ELi taaskäivitamise kava rahastamise heakskiitmise tagasilükkamine"},
+   {"mark": 353, "type": "FIN", "date": "2021-05-10", "agree": "for", "note": "ELi taaskäivitamise kava rahastamise (ühislaenu) heakskiitmine"}
+  ]
+ },
+ {
+  "id": "border_fence", "topic": "migration", "axis": "migration", "pole": 1,
+  "et": "Eesti peaks kiirkorras ehitama Kagu-Eesti piirile füüsilise tõkke, et takistada ebaseaduslikku rännet.",
+  "en": "Estonia should urgently build a physical barrier on its south-eastern border to stop illegal migration.",
+  "info": {
+   "et": "Eesti piir Venemaaga (ajutine kontrolljoon) on ühtlasi ELi välispiir. 2021. aastal hakkas Valgevene piiri kaudu saabuma palju ebaseaduslikke sisserändajaid Leetu, Lätti ja Poolasse. Riigikogus tehti ettepanek ehitada kiirkorras füüsiline tõke Kagu-Eestis ajutisele kontrolljoonele ja näha selleks raha ette riigieelarves.",
+   "en": "Estonia's border with Russia (the temporary control line) is also the EU's external border. In 2021 many illegal migrants began arriving in Lithuania, Latvia and Poland via the Belarusian border. A proposal was made in the Riigikogu to urgently build a physical barrier on the temporary control line in south-eastern Estonia and fund it in the state budget."
+  },
+  "means": {
+   "yes": {"et": "Kagu-Eesti piirile ehitatakse kiiresti füüsiline tõke.", "en": "A physical barrier is built quickly on the south-eastern border."},
+   "no": {"et": "Sellist kiirkorras tõket ei ole vaja.", "en": "No such urgent barrier is needed."}
+  },
+  "context": {
+   "et": "Isamaa fraktsiooni 2021. aasta ettepanek valitsusele. Hääletusel oli 27 poolt ja 26 vastu; Riigikogu andmetel jäi eelnõu vastu võtmata.",
+   "en": "A 2021 proposal by the Isamaa faction. The vote was 27 for and 26 against; according to the Riigikogu it was not adopted."
+  },
+  "variants": [{"et": "Kagu-Eesti piirile tuleks kiiresti rajada füüsiline tõke ebaseadusliku rände vastu.", "en": "A physical barrier against illegal migration should be built quickly on the south-eastern border.", "flip": false}],
+  "ballots": [
+   {"mark": 435, "type": "FIN", "date": "2021-11-23", "agree": "for", "note": "Ettepanek ehitada Kagu-Eesti piirile füüsiline tõke"}
+  ]
+ },
+ {
+  "id": "energy_compensation", "topic": "energy", "axis": "econ", "pole": -1,
+  "et": "Kui energiahinnad on väga kõrged, peaks riik inimeste elektri- ja küttearveid hüvitama.",
+  "en": "When energy prices are very high, the state should compensate people's electricity and heating bills.",
+  "info": {
+   "et": "2021.–2022. aastal tõusid elektri-, gaasi- ja küttehinnad järsult. Riigikogus tehti ettepanekuid, et riik hüvitaks inimestele osa kuludest: näiteks kataks taastuvenergia toetuse kulud riigieelarvest, nii et elektritarbijad oleksid ajutiselt taastuvenergiatasust vabad, ning hüvitaks kõrgeid elektri-, gaasi- ja küttearveid. Küsimus on selles, kas riik peaks sellistes olukordades arveid hüvitama.",
+   "en": "In 2021–2022 electricity, gas and heating prices rose sharply. Proposals were made in the Riigikogu for the state to cover part of the costs: e.g. pay the renewable energy subsidy from the state budget so that consumers would temporarily be free of the renewable energy fee, and compensate high electricity, gas and heating bills. The question is whether the state should compensate bills in such situations."
+  },
+  "means": {
+   "yes": {"et": "Väga kõrgete hindade korral hüvitab riik osa inimeste energiaarvetest.", "en": "When prices are very high, the state covers part of people's energy bills."},
+   "no": {"et": "Riik ei peaks energiaarveid hüvitama.", "en": "The state should not compensate energy bills."}
+  },
+  "context": {
+   "et": "SDE fraktsioon tegi 2021. ja 2022. aastal valitsusele ettepanekud vabastada tarbijad ajutiselt taastuvenergiatasust ning kaitsta inimesi kõrgete elektri-, gaasi- ja küttearvete eest. Riigikogu andmetel jäid mõlemad eelnõud vastu võtmata.",
+   "en": "In 2021 and 2022 the SDE faction proposed temporarily freeing consumers from the renewable energy fee and protecting people from high electricity, gas and heating bills. According to the Riigikogu neither was adopted."
+  },
+  "variants": [{"et": "Ka väga kõrgete energiahindade korral ei peaks riik inimeste elektri- ja küttearveid hüvitama.", "en": "Even when energy prices are very high, the state should not compensate people's electricity and heating bills.", "flip": true}],
+  "ballots": [
+   {"mark": 428, "type": "FIN", "date": "2021-11-24", "agree": "for", "note": "Ettepanek vabastada tarbijad ajutiselt taastuvenergiatasust"},
+   {"mark": 515, "type": "FIN", "date": "2022-03-09", "agree": "for", "note": "Ettepanek hüvitada kõrgeid energiaarveid"}
+  ]
+ },
+ {
+  "id": "campaign_cap", "topic": "democracy", "axis": null, "pole": 0,
+  "et": "Valimiskampaaniate kuludele ja valimisreklaami mahule peaks kehtima ülempiir.",
+  "en": "There should be a cap on election campaign spending and on the amount of election advertising.",
+  "info": {
+   "et": "Erakonnad ja kandidaadid kulutavad valimistel raha reklaamile. 2021. aastal tehti Riigikogus ettepanek analüüsida, kuidas vähendada raha mõju ja raiskamist valimistel, sealhulgas seada ülempiir valimiskuludele ja valimisreklaami mahule – nii Riigikogu, kohalikel ja Euroopa Parlamendi valimistel kui ka rahvahääletustel.",
+   "en": "Parties and candidates spend money on advertising in elections. In 2021 a proposal was made in the Riigikogu to analyse how to reduce the influence of money and waste in elections, including capping election spending and the amount of election advertising – in parliamentary, local and European elections and in referendums."
+  },
+  "means": {
+   "yes": {"et": "Valimiskuludele ja -reklaamile kehtestatakse ülempiir.", "en": "Election spending and advertising are capped."},
+   "no": {"et": "Ülempiiri ei kehtestata.", "en": "No cap is introduced."}
+  },
+  "context": {
+   "et": "SDE fraktsiooni 2021. aasta ettepanek valitsusele; see jäi vastu võtmata (20 poolt, 26 vastu).",
+   "en": "A 2021 proposal by the SDE faction; it was not adopted (20 for, 26 against)."
+  },
+  "variants": [{"et": "Valimiskuludele ja valimisreklaami mahule ei peaks seadma ülempiiri.", "en": "Election spending and the amount of election advertising should not be capped.", "flip": true}],
+  "ballots": [
+   {"mark": 317, "type": "FIN", "date": "2021-04-06", "agree": "for", "note": "Ettepanek piirata valimiskulusid ja valimisreklaami"}
+  ]
+ },
+ {
+  "id": "un_migration_compact", "topic": "migration", "axis": "migration", "pole": -1,
+  "et": "Eesti tegi õigesti, et toetas ÜRO ülemaailmset ränderaamistikku (2018).",
+  "en": "Estonia was right to support the UN Global Compact for Migration (2018).",
+  "info": {
+   "et": "ÜRO ülemaailmne ränderaamistik (nn rändepakt) on ÜRO liikmesriikide 2018. aastal kokku lepitud deklaratsioon rändealase koostöö kohta, näiteks ebaseadusliku rände ennetamiseks ning inimkaubanduse ja -smugeldamise vastu võitlemiseks. Õiguskantsleri sõnul on see õiguslikult mittesiduv. Raamistik rõhutab, et igal riigil on suveräänne õigus kujundada oma rändepoliitikat. 2018. aastal võttis Riigikogu vastu avalduse, millega toetas raamistiku vastuvõtmist.",
+   "en": "The UN Global Compact for Migration is a declaration agreed by UN member states in 2018 on cooperation on migration, e.g. preventing illegal migration and fighting human trafficking and smuggling. According to the Chancellor of Justice it is not legally binding. The compact stresses that every state has the sovereign right to shape its own migration policy. In 2018 the Riigikogu adopted a statement supporting the compact."
+  },
+  "means": {
+   "yes": {"et": "Eesti toetus ÜRO ränderaamistikule oli õige.", "en": "Estonia's support for the UN compact was right."},
+   "no": {"et": "Eesti ei oleks pidanud raamistikku toetama.", "en": "Estonia should not have supported the compact."}
+  },
+  "context": {
+   "et": "Avalduse algatasid SDE ja Keskerakonna fraktsiooni liikmed. See võeti vastu 41 poolt- ja 27 vastuhäälega; Reformierakonna fraktsioon ei hääletanud.",
+   "en": "The statement was tabled by members of the SDE and Centre Party factions. It passed 41 to 27; the Reform faction did not vote."
+  },
+  "variants": [{"et": "Eesti ei oleks pidanud ÜRO ülemaailmset ränderaamistikku (2018) toetama.", "en": "Estonia should not have supported the UN Global Compact for Migration (2018).", "flip": true}],
+  "ballots": [
+   {"mark": 758, "type": "FIN", "date": "2018-11-26", "agree": "for", "note": "Riigikogu avaldus ÜRO ränderaamistiku toetuseks"}
+  ]
+ },
+ {
+  "id": "defence_spending", "topic": "security", "axis": "security", "pole": 1,
+  "et": "Kaitsekulusid tuleks kiiresti suurendada, ka kui selleks tuleb teha erandeid eelarve tasakaalu reeglitest.",
+  "en": "Defence spending should be increased quickly, even if this requires exceptions to the budget balance rules.",
+  "info": {
+   "et": "Riigieelarvele kehtivad ELi eelarve tasakaalu reeglid. 2022. aasta kevadel tehti Riigikogus seoses rahvusvahelise olukorraga ettepanek esitada kaitseplaan, mis kahekordistaks riigikaitse kulud suhtena SKT-sse, ning taotleda koos teiste ELi riikidega, et kaitsekulusid ei arvestataks eelarve tasakaalu reegli alla.",
+   "en": "The state budget is subject to EU budget balance rules. In spring 2022, citing the international situation, a proposal was made in the Riigikogu to present a defence plan doubling defence spending relative to GDP, and to seek, together with other EU countries, that defence spending be exempt from the budget balance rule."
+  },
+  "means": {
+   "yes": {"et": "Kaitsekulud kasvavad kiiresti, vajadusel eelarvereeglite erandite abil.", "en": "Defence spending grows quickly, with exceptions to budget rules if needed."},
+   "no": {"et": "Kaitsekulud kasvavad tavapäraste eelarvereeglite piires.", "en": "Defence spending grows within the normal budget rules."}
+  },
+  "context": {
+   "et": "Isamaa fraktsiooni 2022. aasta ettepanek valitsusele; see jäi vastu võtmata (28 poolt, 31 vastu).",
+   "en": "A 2022 proposal by the Isamaa faction; it was not adopted (28 for, 31 against)."
+  },
+  "variants": [{"et": "Kaitsekulude kiire kasv on nii oluline, et selleks võiks teha erandeid eelarve tasakaalu reeglitest.", "en": "Rapidly increasing defence spending is important enough to justify exceptions to the budget balance rules.", "flip": false}],
+  "ballots": [
+   {"mark": 554, "type": "FIN", "date": "2022-04-13", "agree": "for", "note": "Ettepanek kaitsekulude kiireks suurendamiseks"}
+  ]
+ }
+]
