@@ -1,0 +1,58 @@
+{
+ "_": "Whether each registered party runs in the 7 March 2027 election. yes / no / unclear, each with a source. Replace with the official lists after 26 January 2027.",
+ "asOf": "2026-12-20",
+ "status": {
+  "REF": [
+   "yes",
+   "https://reform.ee/riigikogu-valimised-2027/"
+  ],
+  "EKRE": [
+   "yes",
+   "https://www.err.ee/1610211325/ekre-avalikustas-riigikogu-valimiste-esinumbrid"
+  ],
+  "KESK": [
+   "yes",
+   "https://kesknadal.ee/2026/12/12/mihhail-kolvart-keskerakonna-esinumbrid-julgevad-vastutust-votta/"
+  ],
+  "SDE": [
+   "yes",
+   "https://err.ee/1610182813/sotsiaaldemokraadid-kinnitasid-oma-peaministrikandidaadiks-vseviovi"
+  ],
+  "ISA": [
+   "yes",
+   "https://www.err.ee/1610223910/reinsalu-valistas-valitsuskoostoo-reformierakonnaga"
+  ],
+  "E200": [
+   "no",
+   "https://www.err.ee/1610221963/eesti-200-ei-osale-riigikogu-valimistel"
+  ],
+  "PAREM": [
+   "yes",
+   "https://www.err.ee/1610223691/reformierakonna-peaministrikandidaat-on-urmas-paet"
+  ],
+  "ERK": [
+   "yes",
+   "https://et.wikipedia.org/wiki/2027._aasta_Riigikogu_valimised"
+  ],
+  "ERVA": [
+   "yes",
+   "https://www.err.ee/1610223439/vabaerakond-teatas-et-osaleb-valimistel"
+  ],
+  "VASAK": [
+   "yes",
+   "https://et.wikipedia.org/wiki/2027._aasta_Riigikogu_valimised"
+  ],
+  "ROH": [
+   "unclear",
+   "https://et.wikipedia.org/wiki/2027._aasta_Riigikogu_valimised"
+  ],
+  "KOOS": [
+   "unclear",
+   "https://et.wikipedia.org/wiki/2027._aasta_Riigikogu_valimised"
+  ],
+  "RUE": [
+   "unclear",
+   null
+  ]
+ }
+}

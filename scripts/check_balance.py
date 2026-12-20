@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 D = json.loads((ROOT / "site" / "data.json").read_text(encoding="utf-8"))
-P = [p for p in ["REF", "E200", "SDE", "ISA", "KESK", "EKRE", "ERK"] if p in D["parties"]]  # ERK drops out below
+P = [p for p in ["REF", "E200", "SDE", "ISA", "KESK", "EKRE", "ERK"] if p in D["parties"] and D["running"][p] != "no"]  # only parties the quiz ranks; ERK drops out below
 TERM_WEIGHT = {15: 1, 14: 0.75, 13: 0.5}
 REJ_WEIGHT = 0.5
 # as in app.js: a party with fewer members who voted than FEW_MPS gets no result of its own;

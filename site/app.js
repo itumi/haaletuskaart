@@ -51,7 +51,7 @@ const T = {
     partyNote: "Erakonna seisukoht = tema praeguste liikmete keskmine hääl. Erakonda vahetanud saadiku hääl läheb erakonnale, kuhu ta praegu kuulub. Klõpsa erakonnal, et näha võrdlust väidete kaupa.",
     mpsBasis: n => `Põhineb ${n} saadiku häältel.`,
     noVote: (list, d) => `Erakonnaregistri järgi (seisuga ${d}) ei ole järgmistel erakondadel ühtegi liiget, kes oleks 2015–2026 Riigikogus hääletanud, seega nende kohta tulemust arvutada ei saa: ${list}.`,
-    othersTitle: n => `Teised registreeritud erakonnad (${n}) – tulemust pole`,
+    othersTitle: n => `Teised registreeritud erakonnad (${n})`,
     othersSource: d => `Erakonnaregister, seisuga ${d}.`,
     noRecordReason: "Ükski praegune liige pole 2015–2026 Riigikogus hääletanud – tulemust ei saa arvutada.",
     fewMPsReason: n => `Riigikogus on hääletanud ainult ${n} praegust liiget – eraldi tulemuseks liiga vähe. Nende hääled on arvestatud erakonnale, kelle fraktsioonis nad hääletamise ajal olid.`,
@@ -69,7 +69,35 @@ const T = {
     areasLede: "Kui palju iga erakonna hääletused kattuvad sinu vastustega igas valdkonnas eraldi. Nii näed, kus sa erakonnaga nõustud ja kus mitte.",
     you: "Sina",
     mpTitle: "Sinuga kõige sarnasemalt hääletanud saadikud",
-    allDistricts: "Kõik ringkonnad",
+    notRunning: p => `Ei kandideeri 2027. aasta valimistel, seega ei ole pingereas. Erakonna hääletused kattuvad sinu vastustega ${p}%.`,
+    runUnclear: "Valimistel osalemine pole veel kinnitatud.",
+    candTitle: "Kandidaadid sinu ringkonnas",
+    candPick: "Vali oma valimisringkond",
+    candEmpty: "Vali ringkond, et näha, kes seal kandideerivad ja kui sarnaselt nad sinuga on hääletanud.",
+    candStamp: d => `Siin on ainult juba avalikustatud kandidaadid (seisuga ${d}). Erakonnad on nimesid avaldanud eri tempos, seega ei näita nimede arv midagi erakonna kohta. Ametlikud nimekirjad registreeritakse hiljemalt 26. jaanuaril 2027.`,
+    candHowTitle: "Kuidas kandidaate võrreldakse?",
+    candHow: "Kui kandidaat on Riigikogus hääletanud, loeb tema enda hääl. Väidete puhul, mille hääletusel ta ei osalenud, kasutame selle erakonna seisukohta, kelle nimekirjas ta kandideerib. Nii võrreldakse kõiki samade väidete põhjal ja keegi ei jää välja ega tõuse esile lihtsalt sellepärast, et tema kohta on vähe andmeid. Kandidaat, kellel oma hääli pole, saab erakonna tulemuse.",
+    candCount: n => (n === 1 ? "1 avalikustatud kandidaat" : `${n} avalikustatud kandidaati`),
+    candNone: "Selle ringkonna avalikustatud kandidaate me veel ei leidnud.",
+    candParty: p => `Oma hääli nende väidete kohta pole, seega kehtib erakonna tulemus (${p}%):`,
+    candNoResult: "Erakonna ega kandidaatide kohta hääletusi pole, seega tulemust arvutada ei saa:",
+    lead: "esinumber",
+    ownVotes: (n, m) => `oma hääl ${n} väites ${m}-st`,
+    formerly: list => `varem ${list}`,
+    notRunningTop: (n, p) => `${n} hääletused kattuvad sinu vastustega veel rohkem või sama palju (${p}%), kuid see erakond 2027. aastal ei kandideeri.`,
+    filled: "Oma hääl puudub – kasutatud on erakonna seisukohta.",
+    partyPos: "erakond",
+    runsIn: d => `kandideerib: ${d}`,
+    candSource: "Allikas",
+    mpLede: "Need inimesed on ise Riigikogus hääletanud. Puuduva hääle asemel on kasutatud nende erakonna seisukohta.",
+    moneyTitle: "Kust erakonnad raha saavad?",
+    moneyLede: (a, b) => `Erakondade tulud ${a} kuni ${b}. Raha ei mõjuta sinu tulemust.`,
+    moneyCats: { state: "riigitoetus", donations: "annetused", loans: "laenud", other: "liikmemaksud ja muu" },
+    moneyTop: "Suurimad annetajad",
+    moneyDonors: n => `Annetajaid kokku: ${n}.`,
+    moneyNoTop: "Ühegi annetaja annetused ei ulatunud kokku 5000 euroni.",
+    moneySource: "Allikas: Erakondade Rahastamise Järelevalve Komisjon (erjk.ee). Riigitoetus sõltub eelmiste valimiste tulemusest; laen tuleb tagasi maksta. Näidatud on kuni viis annetajat, kelle annetused on kokku vähemalt 5000 eurot.",
+    mln: "mln",
     activeOnly: "Ainult praegused liikmed",
     overlap: n => `${n} ühist väidet`,
     breakdown: "Väidete kaupa",
@@ -157,7 +185,7 @@ const T = {
     partyNote: "A party's position = the average vote of its current members. An MP who switched party counts for the party they belong to now. Click a party to compare statement by statement.",
     mpsBasis: n => `Based on the votes of ${n} MPs.`,
     noVote: (list, d) => `According to the party register (as of ${d}), these parties have no members who voted in the Riigikogu in 2015–2026, so no result can be calculated for them: ${list}.`,
-    othersTitle: n => `Other registered parties (${n}) – no result`,
+    othersTitle: n => `Other registered parties (${n})`,
     othersSource: d => `Party register, as of ${d}.`,
     noRecordReason: "None of its current members voted in the Riigikogu in 2015–2026 – no result can be calculated.",
     fewMPsReason: n => `Only ${n} current members have voted in the Riigikogu – too few for a result of its own. Their votes count for the faction they were in when they voted.`,
@@ -175,7 +203,35 @@ const T = {
     areasLede: "How closely each party's votes match your answers in each area separately – so you can see where you agree with a party and where you don't.",
     you: "You",
     mpTitle: "MPs who voted most like you",
-    allDistricts: "All districts",
+    notRunning: p => `Not running in the 2027 election, so not ranked. Its votes match ${p}% of your answers.`,
+    runUnclear: "Not yet confirmed whether it will run.",
+    candTitle: "Candidates in your district",
+    candPick: "Choose your electoral district",
+    candEmpty: "Choose a district to see who is running there and how closely their votes match your views.",
+    candStamp: d => `Only candidates already announced are listed (as of ${d}). Parties publish names at different speeds, so the number of names says nothing about a party. The official lists will be registered by 26 January 2027.`,
+    candHowTitle: "How are candidates compared?",
+    candHow: "If a candidate has voted in the Riigikogu, their own vote counts. For statements they did not vote on, we use the position of the party on whose list they are running. Everyone is compared on the same statements, so nobody is left out or stands out just because there is little data about them. A candidate with no votes of their own gets the party's result.",
+    candCount: n => (n === 1 ? "1 candidate announced" : `${n} candidates announced`),
+    candNone: "We have not found any announced candidates here yet.",
+    candParty: p => `No votes of their own on these statements, so the party's result applies (${p}%):`,
+    candNoResult: "Neither the party nor these candidates have votes on record, so no result can be calculated:",
+    lead: "lead candidate",
+    ownVotes: (n, m) => `own vote on ${n} of ${m} statements`,
+    formerly: list => `formerly ${list}`,
+    notRunningTop: (n, p) => `${n} matches your answers as much or more (${p}%), but it is not running in 2027.`,
+    filled: "No vote of their own – the party's position is used.",
+    partyPos: "party",
+    runsIn: d => `running in ${d}`,
+    candSource: "Source",
+    mpLede: "These people have voted in the Riigikogu themselves. Where a vote is missing, their party's position is used.",
+    moneyTitle: "Where do parties get their money?",
+    moneyLede: (a, b) => `Party income from ${a} to ${b}. Money does not affect your result.`,
+    moneyCats: { state: "state funding", donations: "donations", loans: "loans", other: "member fees and other" },
+    moneyTop: "Largest donors",
+    moneyDonors: n => `Donors in total: ${n}.`,
+    moneyNoTop: "No donor gave €5,000 or more in total.",
+    moneySource: "Source: Political Parties Financing Surveillance Committee (erjk.ee). State funding depends on the previous election result; loans must be repaid. Up to five donors who gave at least €5,000 in total are shown.",
+    mln: "m",
     activeOnly: "Current members only",
     overlap: n => `${n} shared statements`,
     breakdown: "Statement by statement",
@@ -274,7 +330,10 @@ const ANSWER_VALUES = [1, 0.5, 0, -0.5, -1];
 const LETTERS = "ABCDEFGHIJ";
 const PARTY_ORDER = ["REF", "E200", "SDE", "ISA", "KESK", "EKRE", "ERK"];
 const MODE_SIZES = { quick: 15, standard: 30, thorough: Infinity };
-const MIN_MP_OVERLAP = 0.6;  // an MP must have votes on at least 60% of the answered statements
+// "MPs who voted most like you" lists only people with their own votes on at least this share of the
+// answered statements. Missing votes are filled in from their party, so the bar can be low: with a
+// quarter of the votes known the score is off by 4–5 points, against 11 when scored on own votes only.
+const MIN_MP_OVERLAP = 0.25;
 const SAT_OUT = 1 / 3;       // below this share of present members taking a position, show "mostly did not vote"
 // A party with fewer members who ever voted in the Riigikogu than this gets no result of its own:
 // a handful of individual votes is too thin to compare. Its members count for the faction they
@@ -385,8 +444,11 @@ function computePositions() {
     q.spread = Math.sqrt(mean(vals.map(v => (v - m) ** 2)));
   }
 }
-// parties that get a result
-const parties = () => PARTY_ORDER.filter(c => D.parties[c] && D.partyMPs[c]);
+// parties that get a result: those with enough voting MPs that run in 2027
+const runs = c => D.running[c] !== "no";
+const scored = c => D.parties[c] && D.partyMPs[c];
+const parties = () => PARTY_ORDER.filter(c => scored(c) && runs(c));
+const partyMatch = (code, ids = S.qset) => match(id => D.partyPos[id][code], ids, { noRecord: true });
 
 const areaOf = topic => AREAS.find(a => a.topics.includes(topic))?.id;
 function weightOf(id) {
@@ -404,7 +466,7 @@ const direction = p => (p > SPLIT ? 1 : p < -SPLIT ? -1 : 0);
 // sum(a·dir(p)) / sum(|a|), mapped from [-1, 1] to [0, 1]. "Neutral" answers carry no weight.
 // noRecord: a statement where none of the party's current members voted counts as "no position"
 // (50%) instead of being left out, so a new party is not judged on fewer, friendlier statements.
-// MPs are compared only on statements from their own time in parliament.
+// For people, missing votes are filled in from their party first (personPos).
 function match(posOf, ids = S.qset, { noRecord = false } = {}) {
   let num = 0, den = 0, n = 0;
   for (const id of ids) {
@@ -769,7 +831,7 @@ function partyChip(code) {
 // today's party if known; otherwise the faction, or "no party" for non-affiliated MPs
 const mpParty = m => (m.party && D.parties[m.party] ? m.party : m.faction === "IND" ? null : m.faction);
 
-const partyRows = () => parties().map(code => ({ code, ...match(id => D.partyPos[id][code], S.qset, { noRecord: true }) }))
+const partyRows = () => parties().map(code => ({ code, ...partyMatch(code) }))
   .filter(r => r.score != null).sort((a, b) => b.score - a.score);
 
 function renderResults() {
@@ -795,24 +857,32 @@ function renderResults() {
       <div class="track"><div class="fill" style="width:${(r.score * 100).toFixed(1)}%;background:${p.color}"></div></div>
       <span class="pct">${pct(r.score)}%</span></button>`;
   }).join("");
-  $("#closeNote").hidden = true;
-  // every party in the party register: the ones without a result say why
+  // the closest party may be one that is not running; say so instead of hiding it in the list below
+  const absent = PARTY_ORDER.filter(c => scored(c) && !runs(c)).map(c => ({ c, s: partyMatch(c).score })).filter(x => rows[0] && x.s >= rows[0].score);
+  $("#closeNote").hidden = !absent.length;
+  $("#closeNote").textContent = absent.map(x => t("notRunningTop")(D.parties[x.c].name, pct(x.s))).join(" ");
+  // every party in the party register: the ones without a place in the ranking say why
+  const unclear = c => (D.running[c] === "unclear" ? ` ${t("runUnclear")}` : "");
   const others = [
-    ...(D.smallParties || []).map(c => ({ name: D.parties[c].name, why: t("fewMPsReason")(D.partySize[c]) })),
-    ...(D.noVoteParties || []).map(name => ({ name, why: t("noRecordReason") })),
+    ...PARTY_ORDER.filter(c => scored(c) && !runs(c)).map(c => ({ name: D.parties[c].name, why: t("notRunning")(pct(partyMatch(c).score ?? 0.5)) })),
+    ...(D.smallParties || []).map(c => ({ name: D.parties[c].name, why: t("fewMPsReason")(D.partySize[c]) + unclear(c) })),
+    ...Object.entries(D.noVoteParties).map(([c, p]) => ({ name: p.name, why: t("noRecordReason") + unclear(c) })),
   ];
   $("#otherParties").innerHTML = others.length ? `<details><summary class="fine">${t("othersTitle")(others.length)}</summary>
     <ul>${others.map(o => `<li><span class="odot"></span><span><b>${esc(o.name)}</b><small>${o.why}</small></span></li>`).join("")}</ul>
     <p class="fine">${t("othersSource")(D.membershipDate || "–")}</p></details>` : "";
+  renderFunding(rows.map(r => r.code));
   const prio = S.prio.map((a, i) => `${i + 1}. ${esc(AREAS.find(x => x.id === a)[lang])} (×${String(PRIO_WEIGHTS[i]).replace(".", lang === "et" ? "," : ".")})`);
   $("#topicsLine").innerHTML = `${icon("star", 13)} ${t("topicsChosen")}: ${prio.length ? prio.join(", ") : t("noTopics")}`;
 
   $("#axesPill").innerHTML = pill("compass", t("axesTitle"));
   $("#areasPill").innerHTML = pill("grid", t("areasTitle"));
   $("#mpPill").innerHTML = pill("person", t("mpTitle"));
+  $("#candPill").innerHTML = pill("democracy", t("candTitle"));
   $("#breakdownPill").innerHTML = pill("list", t("breakdown"));
   renderAxes();
   renderAreas(rows.map(r => r.code));
+  renderCandidates();
   renderMPs();
   renderBreakdown();
 }
@@ -889,31 +959,99 @@ function renderAreas(order) {
   }).join("");
 }
 
-function mpRows(filter) {
-  const answered = answeredIds().filter(id => S.answers[id] !== 0).length;
-  return D.members.filter(filter)
-    .map(m => ({ m, ...match(id => D.mpPos[id][m.uuid]) }))
-    .filter(r => r.score != null && r.n >= Math.max(3, Math.ceil(answered * MIN_MP_OVERLAP)))
-    .sort((a, b) => b.score - a.score || b.n - a.n);
+// A person's position: their own vote, or their party's where they have none. Scoring people only on
+// their own votes made those with few votes land anywhere (see scripts/check_candidates.py).
+const candidateOf = uuid => D.candidates.candidates.find(c => c.uuid === uuid);
+const personParty = m => candidateOf(m.uuid)?.party || mpParty(m);
+const personPos = (uuid, party) => id => D.mpPos[id][uuid] ?? D.partyPos[id][party] ?? null;
+const countedIds = () => answeredIds().filter(id => S.answers[id] !== 0);
+function personMatch(uuid, party) {
+  const ids = countedIds();
+  return { score: match(personPos(uuid, party), S.qset, { noRecord: true }).score, own: ids.filter(id => D.mpPos[id][uuid] != null).length, of: ids.length };
 }
-function mpButton({ m, score, n }) {
-  return `<li><button data-mp="${m.uuid}">
-    ${m.photo ? `<img src="${m.photo}" alt="" loading="lazy">` : `<span class="ph"></span>`}
-    <span class="who"><b>${esc(m.name)}</b><small>${partyChip(mpParty(m))} ${esc(m.district || "")} · ${t("overlap")(n)}</small></span>
+const photo = m => (m?.photo ? `<img src="${m.photo}" alt="" loading="lazy">` : `<span class="ph"></span>`);
+
+// factions of other parties the person has sat in; explains why someone's votes differ from their party's
+const formerly = (m, party) => {
+  const f = [...new Set(m.factionHistory.map(h => h.f))].filter(x => x !== "IND" && x !== party && D.parties[x]);
+  return f.length ? ` · ${t("formerly")(f.map(x => D.parties[x].short).join(", "))}` : "";
+};
+function personButton({ m, score, own, of }, sub, party) {
+  return `<li><button data-mp="${m.uuid}">${photo(m)}
+    <span class="who"><b>${esc(m.name)}</b><small>${sub}${t("ownVotes")(own, of)}${formerly(m, party)}</small></span>
     <span class="score">${pct(score)}%</span></button></li>`;
 }
 
 function renderMPs() {
-  const sel = $("#district");
-  if (sel.dataset.lang !== lang) {
-    const cur = sel.value;
-    const districts = [...new Set(D.members.map(m => m.district).filter(Boolean))].sort((a, b) => a.localeCompare(b, "et"));
-    sel.innerHTML = `<option value="">${t("allDistricts")}</option>` + districts.map(d => `<option>${esc(d)}</option>`).join("");
-    sel.value = cur;
-    sel.dataset.lang = lang;
-  }
-  const district = sel.value, activeOnly = $("#activeOnly").checked;
-  $("#mps").innerHTML = mpRows(m => (!activeOnly || m.active) && (!district || m.district === district)).slice(0, 12).map(mpButton).join("");
+  const activeOnly = $("#activeOnly").checked;
+  $("#mps").innerHTML = D.members.filter(m => !activeOnly || m.active)
+    .map(m => ({ m, ...personMatch(m.uuid, personParty(m)) }))
+    .filter(r => r.score != null && r.own >= Math.max(3, Math.ceil(r.of * MIN_MP_OVERLAP)))
+    .sort((a, b) => b.score - a.score || b.own - a.own).slice(0, 10)
+    .map(r => {
+      const c = candidateOf(r.m.uuid);
+      return personButton(r, `${partyChip(personParty(r.m))} ${c ? `${esc(t("runsIn")(D.districts[c.d - 1]))} · ` : ""}`, personParty(r.m));
+    }).join("");
+}
+
+// Every running party in the chosen district, best match first, with the candidates announced so far.
+function renderCandidates() {
+  const sel = $("#district"), chosen = +(store.get("hk-district") || 0);
+  sel.innerHTML = `<option value="0">${t("candPick")}</option>` + D.districts.map((d, i) => `<option value="${i + 1}"${chosen === i + 1 ? " selected" : ""}>${i + 1}. ${esc(d)}</option>`).join("");
+  $("#candStamp").textContent = t("candStamp")(D.candidates.asOf);
+  if (!chosen) { $("#cands").innerHTML = `<p class="fine">${t("candEmpty")}</p>`; return; }
+  const here = D.candidates.candidates.filter(c => c.d === chosen);
+  const ranked = partyRows().map(r => ({ code: r.code, score: r.score }));
+  const rest = Object.keys(D.running).filter(c => runs(c) && !ranked.some(r => r.code === c) && here.some(x => x.party === c)).map(code => ({ code, score: null }));
+  $("#cands").innerHTML = [...ranked, ...rest].map(({ code, score }) => {
+    const p = D.parties[code] || D.noVoteParties[code];
+    const list = here.filter(c => c.party === code).sort((a, b) => b.lead - a.lead);
+    const badge = c => (c.lead ? `<span class="lead">${t("lead")}</span>` : "");
+    const rows = list.filter(c => c.uuid).map(c => ({ c, m: D.members.find(m => m.uuid === c.uuid), ...personMatch(c.uuid, code) })).filter(r => r.own > 0)
+      .sort((a, b) => b.score - a.score || b.own - a.own);
+    const others = list.filter(c => !rows.some(r => r.c === c));
+    const src = [...new Set(list.map(c => c.src))].map(k => `<a href="${D.candidates.sources[k][1]}" target="_blank" rel="noopener">${esc(D.candidates.sources[k][0])}</a>`).join(", ");
+    return `<section class="cparty"><div class="cp-head"><span class="pdot" style="background:${p.color || "var(--neutral)"}"></span><b>${esc(p.name)}</b>${score == null ? "" : `<span class="score">${pct(score)}%</span>`}</div>
+      <p class="fine">${list.length ? `${t("candCount")(list.length)} · ${t("candSource")}: ${src}` : t("candNone")}</p>
+      ${rows.length ? `<ol class="mps">${rows.map(r => personButton(r, badge(r.c), code)).join("")}</ol>` : ""}
+      ${others.length ? `<p class="fine cp-others">${score == null ? t("candNoResult") : t("candParty")(pct(score))} ${others.map(c => `<span>${esc(c.name)}${badge(c)}</span>`).join(", ")}</p>` : ""}
+    </section>`;
+  }).join("");
+}
+
+// ---------- party funding (information only, never part of the score) ----------
+
+const MONEY = ["state", "donations", "loans", "other"];
+function money(code) {
+  const i = D.funding.parties[code].income;
+  const m = { state: i.state || 0, donations: (i.donations || 0) + (i.inkind || 0), loans: i.loans || 0, other: (i.fees || 0) + (i.assets || 0) + (i.own || 0) };
+  return { ...m, total: MONEY.reduce((s, k) => s + m[k], 0) };
+}
+const eur = x => `${new Intl.NumberFormat(lang === "et" ? "et-EE" : "en-GB", { maximumFractionDigits: 0 }).format(x)} €`;
+const mln = x => `${new Intl.NumberFormat(lang === "et" ? "et-EE" : "en-GB", { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(x / 1e6)} ${t("mln")} €`;
+// "2023, 1. kvartal" -> "Q1 2023" in English
+const quarter = q => (lang === "et" ? q : q.replace(/^(\d+), (\d)\. kvartal$/, "Q$2 $1"));
+const moneyBar = (m, max) => `<span class="mbar" style="width:${(m.total / max) * 100}%">${MONEY.filter(k => m[k] > 0).map(k =>
+  `<i class="m-${k}" style="flex-grow:${m[k]}" title="${t("moneyCats")[k]}: ${eur(m[k])}"></i>`).join("")}</span>`;
+const moneyKey = () => `<p class="mkey">${MONEY.map(k => `<span><i class="m-${k}"></i>${t("moneyCats")[k]}</span>`).join("")}</p>`;
+
+function renderFunding(order) {
+  const rows = [...order, ...Object.keys(D.noVoteParties).filter(c => runs(c) && money(c).total >= 5e5)].map(code => ({ code, m: money(code) }));
+  const max = Math.max(...rows.map(r => r.m.total)), open = $("#funding").open;
+  $("#funding").innerHTML = `<summary>${t("moneyTitle")}</summary>
+    <p>${t("moneyLede")(quarter(D.funding.from), quarter(D.funding.to))}</p>${moneyKey()}
+    <div class="mrows">${rows.map(({ code, m }) => `<span class="mname">${(D.parties[code] || D.noVoteParties[code]).short}</span><span class="mtrack">${moneyBar(m, max)}</span><span class="mtotal">${mln(m.total)}</span>`).join("")}</div>
+    <p>${t("moneySource")}</p>`;
+  $("#funding").open = open;
+}
+function fundingHtml(code) {
+  const m = money(code), f = D.funding.parties[code];
+  return `<details class="more-about fine party-money"><summary>${t("moneyTitle")}</summary>
+    <p>${t("moneyLede")(quarter(D.funding.from), quarter(D.funding.to))}</p><span class="mtrack">${moneyBar(m, m.total)}</span>
+    <ul class="mlist">${MONEY.filter(k => m[k] > 0).map(k => `<li><i class="m-${k}"></i>${t("moneyCats")[k]}<b>${eur(m[k])}</b></li>`).join("")}</ul>
+    <p><b>${t("moneyTop")}</b> · ${t("moneyDonors")(f.donors)}</p>
+    ${f.top.length ? `<ul class="mlist">${f.top.map(d => `<li>${esc(d.name)}<b>${eur(d.amount)}</b></li>`).join("")}</ul>` : `<p>${t("moneyNoTop")}</p>`}
+    <p>${t("moneySource")}</p></details>`;
 }
 
 // Read-only: answers are given in the quiz, not edited here.
@@ -940,8 +1078,11 @@ function renderBreakdown() {
 function answerLabel(a) { return a == null ? t("skipped") : t("answers")[ANSWER_VALUES.indexOf(a)]; }
 
 // Rows compare in the direction of the wording the person saw.
-function comparisonRows(posOf, detailOf) {
-  return S.qset.filter(id => S.answers[id] != null).map(id => {
+// own(id) is false where a person has no vote and their party's position stands in: those rows come last
+// and are labelled as the party's
+function comparisonRows(posOf, detailOf, own = () => true) {
+  const ids = S.qset.filter(id => S.answers[id] != null);
+  return [...ids.filter(own), ...ids.filter(id => !own(id))].map(id => {
     const q = Qby(id), a = S.answers[id], p = shown(id, posOf(id));
     const [lbl, cls] = posLabel(p, null);
     const diff = p == null ? null : Math.abs(a - p);
@@ -949,14 +1090,14 @@ function comparisonRows(posOf, detailOf) {
     return `<div class="cmp ${rowCls}">
       <span class="q">${esc(text(q))}${weightOf(id) > 1 ? " ★" : ""}</span>
       <span><span class="lbl">${t("yourAnswer")}</span><br><span class="val">${answerLabel(a)}</span></span>
-      <span><span class="lbl">${t("theirPos")}</span><br><span class="val ${cls}">${lbl}</span></span>
+      <span><span class="lbl">${t(own(id) ? "theirPos" : "partyPos")}</span><br><span class="val ${cls}">${lbl}</span></span>
       <span class="detail">${detailOf(q)}</span></div>`;
   }).join("");
 }
 
 function openMP(uuid) {
   const m = D.members.find(x => x.uuid === uuid);
-  const r = match(id => D.mpPos[id][uuid]);
+  const c = candidateOf(uuid), code = personParty(m), r = personMatch(uuid, code);
   // skip the few days at the start of the term before factions were formed, and same-day hand-overs
   const days = h => ((h.to ? new Date(h.to) : new Date()) - new Date(h.from)) / 864e5;
   const hist = m.factionHistory.filter(h => !(h.f === "IND" && days(h) < 30) && h.from !== h.to)
@@ -964,23 +1105,22 @@ function openMP(uuid) {
   const party = m.party && D.parties[m.party]
     ? `${esc(D.parties[m.party].name)}${m.partyJoined ? ` (${t("since")(m.partyJoined)})` : ""}`
     : t("noPartyLong");
-  const code = mpParty(m);
   openSheet(210, `<div class="who">${m.photo ? `<img src="${m.photo}" alt="">` : `<span class="ph"></span>`}
     <div><b>${esc(m.name)} · ${r.score == null ? "–" : pct(r.score) + "%"}</b>
-    <small>${partyChip(code)} ${esc(m.district || "")}</small>
+    <small>${partyChip(code)} ${c ? `${esc(t("runsIn")(D.districts[c.d - 1]))} · ` : ""}${t("ownVotes")(r.own, r.of)}</small>
     <small>${t("partyNow")}: ${party}</small>
     <small>${t("factionHistory")}: ${esc(hist)} · <a href="${m.url}" target="_blank" rel="noopener">riigikogu.ee</a></small></div></div>`,
-    comparisonRows(id => D.mpPos[id][uuid], q => q.ballots.map(b => {
+    comparisonRows(personPos(uuid, code), q => D.mpPos[q.id][uuid] == null ? t("filled") : q.ballots.map(b => {
       const x = D.ballots[b.uuid], v = x.votes[uuid];
       return `${x.date} ${esc(x.note || x.title)}: <b>${v ? t("dec")[v[0]] || v[0] : t("dec").PUUDUB}</b>`;
-    }).join(" · ")), code && D.parties[code] ? D.parties[code].color : "");
+    }).join(" · "), id => D.mpPos[id][uuid] != null), code && D.parties[code] ? D.parties[code].color : "");
 }
 
 function openParty(code) {
   const p = D.parties[code];
-  const r = match(id => D.partyPos[id][code], S.qset, { noRecord: true });
+  const r = partyMatch(code);
   openSheet(210, `<div><b>${p.name} · ${pct(r.score)}%</b><small>${t("partyNote")} ${t("mpsBasis")(D.partyMPs[code]?.size || 0)}</small></div>`,
-    comparisonRows(id => D.partyPos[id][code], q => q.ballots.map(b => {
+    fundingHtml(code) + comparisonRows(id => D.partyPos[id][code], q => q.ballots.map(b => {
       const x = D.ballots[b.uuid], br = D.ballotParty[q.id + "|" + b.uuid][code];
       const [lbl] = posLabel(br ? br.pos * sign(q.id) : null, br?.share);
       return `${x.date} ${esc(x.note || x.title)}: <b>${lbl}</b>`;
@@ -990,7 +1130,7 @@ function openParty(code) {
 // ---------- methodology ----------
 
 function renderMethod() {
-  const nv = (D.noVoteParties || []).join(", ");
+  const nv = Object.values(D.noVoteParties).map(p => p.name).join(", ");
   const small = (D.smallParties || []).map(c => D.parties[c].name).join(", ");
   const et = `
     <h1>Metoodika</h1>
@@ -1007,19 +1147,24 @@ function renderMethod() {
       <li>Erakonna seisukoht on tema <em>praeguste liikmete</em> keskmine hääl. Saadiku hääl läheb erakonnale, kuhu ta erakonnaregistri järgi praegu kuulub, ka siis, kui ta hääletas omal ajal teise erakonna fraktsioonis. Nii näitab tulemus, kuidas on hääletanud inimesed, kes täna erakonda kuuluvad ja kelle poolt saab 2027. aastal hääletada. Saadik, kes ei kuulu praegu ühtegi erakonda, läheb arvesse selle erakonnaga, kelle fraktsioonis ta hääletamise ajal oli. Kui alla kolmandiku kohal olnud saadikutest seisukoha võttis, on tulemuses märge „enamik ei hääletanud“.</li>
       <li>Erakonna seisukoht loetakse ainult suuna järgi: poolt (+1), vastu (−1) või lõhenenud (0), kui keskmine jääb −0,33 ja +0,33 vahele – samad sildid, mida näed tulemuste lehel.</li>
       <li>Kattuvus näitab, kas erakond hääletas sinuga samas suunas, kaalutuna sellega, kui kindlalt sa vastasid: Σ(vastus × suund) / Σ|vastus|, teisendatuna skaalale 0–100%. 100% = erakond hääletas alati sinuga samas suunas, 0% = alati vastupidi, 50% = lõhenenud või seisukohta pole. Vastus „neutraalne / ei tea“ tulemust ei mõjuta.</li>
-      <li>Kui ükski erakonna praegustest liikmetest pole väitega seotud hääletustel osalenud (nt enamik Eesti 200 liikmeid tuli Riigikokku alles 2023), loetakse see väide erakonna jaoks „seisukohta pole“ ehk 50%. Muidu hinnataks uut erakonda ainult osa väidete põhjal, mis annaks talle eelise. Saadikuid võrreldakse ainult väidetega, mille hääletuste ajal nad Riigikogus olid.</li>
+      <li>Kui ükski erakonna praegustest liikmetest pole väitega seotud hääletustel osalenud (nt enamik Eesti 200 liikmeid tuli Riigikokku alles 2023), loetakse see väide erakonna jaoks „seisukohta pole“ ehk 50%. Muidu hinnataks uut erakonda ainult osa väidete põhjal, mis annaks talle eelise. </li>
       <li>Kuidas valemit kontrolliti: Riigikogu liikmed „vastasid“ testile oma tegelike häältega ja vaatasime, kas tulemuse tipus on nende enda erakond (saadikut ennast erakonna seisukohta ei arvestatud). Varasem valem arvestas ka seda, kui ühtselt erakond hääletas, ning hindas uut erakonda vähemate väidete põhjal; see soosis ühtselt hääletavaid ja uusi erakondi. Täpsed tulemused on lähtekoodi juures (scripts/check_balance.py). Kui sinu vaated on eri teemades segased, jäävad tulemused paratamatult lähedale.</li>
       <li>Eelnõu tagasilükkamise hääletus loeb poole kaaluga, sest selle vastu hääletamine tähendab ainult eelnõu menetlusse jätmist, mitte selle sisu toetamist.</li>
       <li>Varasemate Riigikogu koosseisude hääletused loevad väiksema kaaluga (XV: 1, XIV: 0,75, XIII: 0,5), sest erakonnad ja nende inimesed muutuvad ajas. Vanemad hääletused aitavad eristada vaateid koalitsioonirollist: XIV koosseisus olid valitsuses ka Keskerakond, EKRE ja Isamaa.</li>
       <li>Testi lõpus valitud kõige olulisema valdkonna väited loevad kahekordselt ja teisena valitud valdkonna väited 1,5-kordselt.</li>
-      <li>Lisaväited: kui kaks esimest erakonda jäävad üksteisest alla 4 protsendipunkti kaugusele, küsitakse kuni ${TIEBREAK_MAX} lisaväidet teemadel, kus need kaks erakonda samal hääletusel erinevalt hääletasid. Test ei ütle, millised erakonnad on võrdsed. Lisaväiteid ei küsita erakondade puhul, kes hääletasid vastupidi vähem kui ${TIEBREAK_MIN_PAIR} väite puhul (praegu Reformierakond ja Eesti 200): kontrollis nihutasid lisaväited siis Reformierakonna saadikuid ekslikult Eesti 200 juurde, sest erinevused tulid eri aegade hääletustest. Sellisel juhul on tulemuses selgitus, et hääletused neid ei erista.</li>
+      <li>Lisaväited: kui kaks esimest erakonda jäävad üksteisest alla 4 protsendipunkti kaugusele, küsitakse kuni ${TIEBREAK_MAX} lisaväidet teemadel, kus need kaks erakonda samal hääletusel erinevalt hääletasid. Test ei ütle, millised erakonnad on võrdsed. Lisaväiteid ei küsita erakondade puhul, kes hääletasid vastupidi vähem kui ${TIEBREAK_MIN_PAIR} väite puhul: nii vähesed erinevused tulevad sageli eri aegade hääletustest ja eksitaksid. Sellisel juhul on tulemuses selgitus, et hääletused neid ei erista.</li>
       <li>Teemade joonistel paigutatakse erakonnad ainult nende väidete põhjal, millele sina vastasid, et võrdlus oleks samadel alustel.</li>
     </ul>
     <h2>Neutraalsus</h2>
     <p>Väite selgituses („Mida see tähendab?“) kirjeldatakse ainult küsimuse sisu ja seda, mida nõustumine või mittenõustumine tähendab – seal ei mainita erakondi ega seda, kes midagi ette pani, et see ei mõjutaks vastuseid. Kes mida algatas ja kuidas erakonnad hääletasid, näed tulemuste lehel. Selgituses on ka lingid eelnõude lehtedele Riigikogu kodulehel.</p>
     <h2>Erakonda vahetanud saadikud ja väikesed erakonnad</h2>
     <p>Riigikogu kodu- ja töökorra seaduse (§ 40) järgi saavad fraktsiooni kuuluda ainult sama erakonna nimekirjast valitud saadikud. Seega jääb erakonda vahetanud saadik Riigikogus „fraktsioonituks“, kuigi ta kuulub mõnda teise erakonda. Saadikute praegune erakond on võetud äriregistri erakonnaliikmete nimekirjadest (seisuga ${D.membershipDate || "–"}), sobitades nime ja sünnikuupäeva järgi; alles hoitakse ainult Riigikogu liikmete vasted.</p>
-    <p>Erakond, mille liikmetest on 2015–2026 Riigikogus hääletanud vähem kui ${FEW_MPS} inimest, eraldi tulemust ei saa: nii väheste häälte põhjal oleks tulemus juhuslik (simulatsioonis tõmbas see muidu sarnaste erakondade toetajaid enda poole). Nende liikmete hääled loetakse erakonnale, kelle fraktsioonis nad hääletamise ajal olid.${small ? ` Praegu puudutab see erakonda ${small}.` : ""} ${nv ? `Järgmistel erakondadel pole ühtegi liiget, kes oleks 2015–2026 Riigikogus hääletanud, seega nende kohta tulemust ei ole: ${nv}.` : ""} Kui 2027. aasta kandidaatide nimekirjad on lõplikud, lisame võrdluse kandidaatidega.</p>
+    <p>Erakond, mille liikmetest on 2015–2026 Riigikogus hääletanud vähem kui ${FEW_MPS} inimest, eraldi tulemust ei saa: nii väheste häälte põhjal oleks tulemus juhuslik (simulatsioonis tõmbas see muidu sarnaste erakondade toetajaid enda poole). Nende liikmete hääled loetakse erakonnale, kelle fraktsioonis nad hääletamise ajal olid.${small ? ` Praegu puudutab see erakonda ${small}.` : ""} ${nv ? `Järgmistel erakondadel pole ühtegi liiget, kes oleks 2015–2026 Riigikogus hääletanud, seega nende kohta tulemust ei ole: ${nv}.` : ""}</p>
+    <h2>Kes 2027. aastal kandideerivad</h2>
+    <p>Pingereas on ainult erakonnad, kes valimistel osalevad. Eesti 200 volikogu otsustas detsembris 2026, et erakond ei kandideeri, seega näidatakse tema kattuvust ainult teiste erakondade loetelus.</p>
+    <p>Kandidaadid on seni võetud erakondade enda teadetest ja uudistest (allikas on iga erakonna juures, seisuga ${D.candidates.asOf}). Kandidaat seostatakse tema Riigikogu hääletustega nime järgi. Väite puhul loeb kandidaadi enda hääl; kui seda pole, siis selle erakonna seisukoht, kelle nimekirjas ta kandideerib. Kontrollisime seda nii, et peitsime osa pikaaegsete saadikute häältest: kui teada oli ainult veerand häältest, eksis ainult oma häälte põhjal arvutatud tulemus keskmiselt 11 protsendipunkti, erakonnaga täiendatud tulemus 4–5 punkti. Kui ametlikud nimekirjad on registreeritud (hiljemalt 26. jaanuaril 2027), asendame nendega praeguse loetelu.</p>
+    <h2>Erakondade raha</h2>
+    <p>Erakondade tulud ja annetajad on võetud Erakondade Rahastamise Järelevalve Komisjoni avaandmetest (${quarter(D.funding.from)} kuni ${quarter(D.funding.to)}). Need on taustinfo ega mõjuta ühtegi tulemust.</p>
     <h2>Piirangud</h2>
     <ul>
       <li>Eestis hääletatakse tugeva fraktsioonidistsipliiniga. Hääled peegeldavad sageli koalitsiooni- ja opositsioonirolli, mitte ainult vaateid. Koalitsioonid (riigieelarvete ja peaministri volituste hääletuste järgi): Kesk + EKRE + Isamaa (2019–2021), Reform + Kesk (2021–2022), Reform + Isamaa + SDE (2022–2023), Reform + E200 + SDE (2023–2025), Reform + E200 (alates 2025).</li>
@@ -1045,19 +1190,24 @@ function renderMethod() {
       <li>A party's position is the average vote of its <em>current members</em>. An MP's vote counts for the party they belong to today according to the party register, even if they voted in another party's faction at the time. So the result shows how the people who are in the party today – and whom you can vote for in 2027 – actually voted. MPs who are in no party today count for the faction they were in when they voted. If fewer than a third of present MPs took a position, the result says "mostly did not vote".</li>
       <li>A party's position counts only by its direction: for (+1), against (−1), or split (0) when the average is between −0.33 and +0.33 – the same labels you see on the results page.</li>
       <li>The match shows whether the party voted your way, weighted by how firmly you answered: Σ(answer × direction) / Σ|answer|, mapped to 0–100%. 100% = the party always voted your way, 0% = always the opposite, 50% = split or no position. "Neutral / don't know" answers do not affect the result.</li>
-      <li>If none of a party's current members took part in the votes behind a statement (e.g. most Eesti 200 members entered parliament only in 2023), the statement counts as "no position", i.e. 50%, for that party. Otherwise a new party would be judged on only part of the statements, which gives it an edge. MPs are compared only on statements voted on while they were in parliament.</li>
+      <li>If none of a party's current members took part in the votes behind a statement (e.g. most Eesti 200 members entered parliament only in 2023), the statement counts as "no position", i.e. 50%, for that party. Otherwise a new party would be judged on only part of the statements, which gives it an edge.</li>
       <li>How the formula was checked: MPs "took" the test with their own real votes, and we checked whether their own party came out on top (each MP was left out of their party's position). The previous formula also counted how uniformly a party voted and judged a new party on fewer statements; this favoured uniform and new parties. Exact figures are in the source code (scripts/check_balance.py). If your views are mixed across topics, results will still be close – that is honest.</li>
       <li>Motions to reject a bill count half, because voting against one only lets the bill proceed; it does not mean supporting its content.</li>
       <li>Votes from earlier parliaments count less (XV: 1, XIV: 0.75, XIII: 0.5), since parties and their people change. Older votes help separate views from coalition roles: in the XIV parliament Keskerakond, EKRE and Isamaa were also in government.</li>
       <li>Statements in the area you pick as most important count double, and in the second area 1.5 times.</li>
-      <li>Extra statements: if the top two parties are less than 4 points apart, you get up to ${TIEBREAK_MAX} extra statements on issues where those two voted differently in the same vote. The test does not say which parties are level. Parties that voted in opposite directions on fewer than ${TIEBREAK_MIN_PAIR} statements (currently Reform and Eesti 200) get no extra statements: in our check these moved Reform MPs to Eesti 200 by mistake, because the differences came from votes in different periods. The result then explains that their votes cannot tell them apart.</li>
+      <li>Extra statements: if the top two parties are less than 4 points apart, you get up to ${TIEBREAK_MAX} extra statements on issues where those two voted differently in the same vote. The test does not say which parties are level. Parties that voted in opposite directions on fewer than ${TIEBREAK_MIN_PAIR} statements get no extra statements: so few differences often come from votes in different periods and would mislead. The result then explains that their votes cannot tell them apart.</li>
       <li>On the axes, parties are placed using only the statements you answered, so the comparison is on equal terms.</li>
     </ul>
     <h2>Neutrality</h2>
     <p>The explanation ("What does this mean?") describes only the issue and what agreeing or disagreeing means – it never names parties or who proposed what, so it does not steer your answers. Who proposed what and how parties voted is shown on the results page. The explanation also links to the bills on the Riigikogu website.</p>
     <h2>MPs who switched party, and small parties</h2>
     <p>Under the Riigikogu Rules of Procedure Act (§ 40), a faction can only include MPs elected from that party's list. So an MP who switches party stays "non-affiliated" in parliament, even though they belong to another party. MPs' current party comes from the party membership lists in the Estonian Business Register (as of ${D.membershipDate || "–"}), matched by name and date of birth; only matches with MPs are kept.</p>
-    <p>A party with fewer than ${FEW_MPS} members who voted in the Riigikogu in 2015–2026 gets no result of its own: so few votes would make the result random (in simulations it pulled supporters of similar parties towards it). Those members' votes count for the faction they were in at the time.${small ? ` This currently applies to ${small}.` : ""} ${nv ? `These parties have no members who voted in the Riigikogu in 2015–2026, so there is no result for them: ${nv}.` : ""} Once the 2027 candidate lists are final we will add a comparison with candidates.</p>
+    <p>A party with fewer than ${FEW_MPS} members who voted in the Riigikogu in 2015–2026 gets no result of its own: so few votes would make the result random (in simulations it pulled supporters of similar parties towards it). Those members' votes count for the faction they were in at the time.${small ? ` This currently applies to ${small}.` : ""} ${nv ? `These parties have no members who voted in the Riigikogu in 2015–2026, so there is no result for them: ${nv}.` : ""}</p>
+    <h2>Who is running in 2027</h2>
+    <p>Only parties that are running are ranked. The council of Eesti 200 decided in December 2026 not to run, so its match is shown only in the list of other parties.</p>
+    <p>For now, candidates come from the parties' own announcements and news reports (the source is given for each party, as of ${D.candidates.asOf}). Candidates are linked to their Riigikogu votes by name. On each statement the candidate's own vote counts; if there is none, the position of the party on whose list they are running. We checked this by hiding part of long-serving MPs' votes: with only a quarter of the votes known, a score based on own votes alone was off by 11 points on average, and the score filled in from the party by 4–5. Once the official lists are registered (by 26 January 2027) they will replace the current list.</p>
+    <h2>Party funding</h2>
+    <p>Party income and donors come from the open data of the Political Parties Financing Surveillance Committee (${quarter(D.funding.from)} to ${quarter(D.funding.to)}). They are background information and do not affect any result.</p>
     <h2>Limitations</h2>
     <ul>
       <li>Estonian factions vote with strong discipline, so votes often reflect coalition vs. opposition roles. Coalitions (from budget and prime-minister mandate votes): Kesk + EKRE + Isamaa (2019–2021), Reform + Kesk (2021–2022), Reform + Isamaa + SDE (2022–2023), Reform + E200 + SDE (2023–2025), Reform + E200 (since 2025).</li>
@@ -1117,7 +1267,8 @@ async function init() {
     }
   });
   document.addEventListener("change", e => {
-    if (e.target.id === "district" || e.target.id === "activeOnly") renderMPs();
+    if (e.target.id === "activeOnly") renderMPs();
+    if (e.target.id === "district") { store.set("hk-district", +e.target.value); renderCandidates(); }
   });
   document.addEventListener("keydown", e => {
     if ($("#modal").open || e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.("input,select,textarea")) return;

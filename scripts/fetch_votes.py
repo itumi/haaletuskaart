@@ -11,7 +11,7 @@ Output (data/raw/<term>/):
   members.json                all MPs of the term (incl. inactive)
   members/<uuid>.json         MP details (factions with start/end dates, district, photo)
   member_votes/<uuid>.json    MP's decision on every ballot of that term
-Existing member files are skipped; delete a term's member_votes/ to refresh it.
+MPs already downloaded only get the votes since their last one.
 """
 import json
 import re
@@ -19,7 +19,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 API = "https://api.riigikogu.ee/api"
@@ -30,7 +30,7 @@ PAGE_SIZE = 2000  # API maximum
 class Limiter:
     """Documented limits (riigikogu.ee/avaandmed, checked 2026-12-20): 1 request/s per IP, strictly
     enforced on arrival time, and at most 12 requests a minute per path. "Path" is read strictly
-    here: every MP's /plenary-members/<uuid> counts as the same path. Breaking it returns HTTP 418.
+    here: every MP's /plenary-members/<uuid> counts as the same path.
 
     Sending exactly every 1.0s gets 429s from network jitter, so start a hair above and back off
     a little on each 429 instead of sleeping long.
@@ -57,11 +57,9 @@ class Limiter:
                 with urllib.request.urlopen(url, timeout=120) as r:
                     return r.read()
             except urllib.error.HTTPError as e:
-                if e.code == 418:  # over the per-path limit: wait out the minute
-                    self.throttled += 1
-                    print("418, waiting 70 s", flush=True)
-                    time.sleep(70)
-                    continue
+                if e.code == 418:  # the API's way of refusing a bad request; the reason is the page title
+                    reason = re.search(r"<title>(.*?)</title>", e.read().decode("utf-8", "replace"))
+                    raise RuntimeError(f"request refused ({reason and reason.group(1)}): {url}") from e
                 if e.code != 429:
                     raise
                 self.throttled += 1
@@ -84,6 +82,14 @@ def term_dates(api, term):
     start = date.fromisoformat(m["startDate"])
     end = min(date.fromisoformat(m["endDate"]), date.today()) if m.get("endDate") else date.today()
     return start, end
+
+
+def year_windows(start, end):
+    """The API refuses periods over a year."""
+    while start <= end:
+        stop = min(start + timedelta(days=364), end)
+        yield start, stop
+        start = stop + timedelta(days=1)
 
 
 def fetch_term(api, term):
@@ -110,20 +116,19 @@ def fetch_term(api, term):
 
     for n, m in enumerate(members, 1):
         uuid = m["uuid"]
-        detail_path = out / "members" / f"{uuid}.json"
-        if not detail_path.exists():
-            save(detail_path, api.get(f"{API}/plenary-members/{uuid}?includeInactive=true"))
+        save(out / "members" / f"{uuid}.json", api.get(f"{API}/plenary-members/{uuid}?includeInactive=true"))
         votes_path = out / "member_votes" / f"{uuid}.json"
-        if not votes_path.exists():
-            votes, page = [], 0
+        votes = {v["uuid"]: v for v in json.loads(votes_path.read_text(encoding="utf-8"))} if votes_path.exists() else {}
+        since = max([start] + [date.fromisoformat(v["startDateTime"][:10]) for v in votes.values()])
+        for a, b in year_windows(since, end):
+            page = 0
             while True:
-                d = api.get(f"{API}/votings/plenary-member/{uuid}?startDate={start}&endDate={end}"
-                            f"&size={PAGE_SIZE}&page={page}")
-                votes += (d.get("_embedded") or {}).get("content", [])
+                d = api.get(f"{API}/votings/plenary-member/{uuid}?startDate={a}&endDate={b}&size={PAGE_SIZE}&page={page}")
+                votes.update({v["uuid"]: v for v in (d.get("_embedded") or {}).get("content", [])})
                 page += 1
                 if page >= d["page"]["totalPages"]:
                     break
-            save(votes_path, votes)
+        save(votes_path, list(votes.values()))
         if n % 10 == 0:
             print(f"term {term}: {n}/{len(members)} members, {time.monotonic() - started:.0f}s, 429s: {api.throttled}", flush=True)
     print(f"term {term}: done in {time.monotonic() - started:.0f}s", flush=True)

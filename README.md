@@ -12,11 +12,15 @@ Quiz for the 2027 Riigikogu election that matches your answers against how parti
 | `scripts/fetch_votes.py 15 14 13` | Downloads ballots, MPs (with faction history) and every MP's voting record per term. ~10 minutes per term. |
 | `scripts/fetch_drafts.py` | Downloads the official record (summary, initiators, procedure status) of every bill used in the questions. |
 | `scripts/fetch_parties.py` | Matches every MP to the party they belong to today, using the party member lists in the Business Register (ariregister.rik.ee), by name and date of birth. Only MP matches are stored (`data/raw/party_membership.json`). Re-run before publishing, and after the 2027 lists close. |
+| `data/parties_2027.json` | Whether each registered party runs in 2027 (yes / no / unclear), with a source. Parties marked `no` are not ranked. |
+| `data/candidates_announced.json`, `scripts/fetch_candidates.py` | Candidates announced before the official lists: Reform's from its own site, the others entered by hand with dated sources. Writes `data/candidates.json`. **After 26 January 2027 replace with the official lists from valimised.ee.** Not candidate lists for this election: `isamaa.ee/ringkonnad` (2019) and `parempoolsed.ee/vabadust/kandidaadid` (2024 European Parliament). |
+| `scripts/fetch_funding.py` | Party income by category and the largest donors since 2023 from the party funding watchdog (erjk.ee). Adds up every quarterly report and stops if it differs from ERJK's yearly totals. Donors' birth dates are never stored. |
 | `scripts/fetch_photos.py` | Downloads MP photos once into `site/img/` (160 px), so the site never hotlinks the rate-limited API. |
 | `scripts/build.py` | Resolves question ballots, checks the rebuilt totals against the official ones, requires an official summary for every bill (or an explicit `titleOnly`), writes `site/data.json`. Only uses terms whose download is complete. |
 | `scripts/find_ballots.py [--term 14] word` | Search ballots by title and see each faction's for/against/abstain/not-voting. |
 | `scripts/review_ballots.py TERM MARK:TYPE:DATE ...` | Prints candidate ballots with their official summary, initiator, status and party split, for review before adding them. |
 | `scripts/check_balance.py` | Re-runs the wording-balance and accuracy simulations on `site/data.json` (see below). |
+| `scripts/check_candidates.py` | Checks how people with few votes on record are scored (see below). |
 | `scripts/candidates.py otsus` / `seadus after:YYYY-MM-DD` | Lists contested votes (at least 10 MPs on each side) on bills no statement uses yet, with the official summary and party split, 100 bills at a time. Used for the full review of 2015–2026 (see below). |
 | `scripts/add_questions.py file.json` | Adds reviewed statements from a batch file to `data/questions.json` (checks the required fields). |
 | `site/` | Static site (no build step, no backend). All scoring runs in the browser. |
@@ -28,15 +32,18 @@ python scripts/fetch_votes.py 15
 python scripts/fetch_drafts.py
 python scripts/fetch_photos.py
 python scripts/fetch_parties.py
+python scripts/fetch_candidates.py
+python scripts/fetch_funding.py
 python scripts/build.py
 python scripts/check_balance.py
+python scripts/check_candidates.py
 ```
 
-`fetch_votes.py` skips MPs it already has. To refresh a term's voting records, delete `data/raw/<term>/member_votes/` first. Older terms don't change.
+`fetch_votes.py` adds votes cast since each MP's last downloaded one and always refreshes member details. Wait for it to finish before running `fetch_parties.py`, which reads those details. Older terms don't change.
 
 When adding a question: find ballots with `find_ballots.py`, print them with `review_ballots.py`, read the official summary (and the explanatory memorandum if the summary is ambiguous), and write the statement, `info`, `means` and `context` only from what the sources say. `info` must read correctly for both wordings. Add one variant wording. A flipped variant must be the exact opposite with no third option left over ("should stay" / "should be abolished" is fine; "should be stricter" / "is strict enough" is not, because someone who wants it looser would be misread). Then run `build.py` and `check_balance.py`.
 
-API limit (riigikogu.ee/avaandmed): **1 request/second per IP**, enforced on arrival time. The fetchers send at 1.05s and back off slightly on a 429. Don't run two of them at once.
+API limits (riigikogu.ee/avaandmed): 1 request/second per IP and 12 per minute per path; voting records cover at most one year per request (a longer period returns HTTP 418). `fetch_votes.py` respects all three. Don't run two fetchers at once.
 
 ## How the votes were chosen
 
@@ -51,9 +58,11 @@ All 5,225 public votes of 2015–2026 were downloaded. Most are procedural or ne
 - Priorities: the area picked as most important counts ×2, the second ×1.5.
 - Each test shows one of two wordings per statement at random; flipped wordings have the answer reversed before scoring.
 - **Wording balance** (`check_balance.py`): someone who agrees with every statement should score about the same with every party. With 116 statements, a yes-sayer scores 49–52% with every main party on average over random tests. Most statements have an exact-opposite second wording, which cancels the tilt.
-- **Accuracy** (`check_balance.py`): the main check uses real MPs. Every MP who sat in one faction the whole time and is still in that party answers the test with their own votes (left out of the party's position). In 30-statement tests their own party comes first 87% of the time: Kesk and EKRE 100, E200, SDE 90, Isamaa 89, Reform 75 (most misses go to E200, its 2023–2025 coalition partner that voted almost identically). Party positions count only by direction (for / against / split at ±0.33, the labels the results page shows), and a statement where none of a party's current members voted counts as "no position" (50%). The previous formula also counted how uniformly a party voted and skipped statements a party had no record on; it got 74% (Reform 55, SDE 61), because it favoured uniform parties and E200, which was judged only on its coalition years.
-- **Tie-breakers**: if the top two parties are less than 4 points apart, the quiz asks up to 5 extra statements where the two voted differently in the same vote (`TIEBREAK_MAX`). Only for pairs that voted in opposite directions on at least 10 statements (`TIEBREAK_MIN_PAIR`); Reform and E200 did so on 4, and every looser rule we tried moved real Reform MPs to E200 (era differences, or one E200 MP's votes from another party). Paired over 8 seeds: 15-statement tests 83 → 84%, 30-statement 86.5 → 87%; no party loses on average.
-- **All registered parties** are listed on the results page; the 7 without a result (too few MPs, or none who voted in 2015–2026) say why. The party register had exactly 13 registered parties on 2026-10-04.
+- **Accuracy** (`check_balance.py`): the main check uses real MPs. Every MP who sat in one faction the whole time and is still in that party answers the test with their own votes (left out of the party's position). In 30-statement tests their own party comes first 98% of the time: Reform, Kesk and EKRE 100, SDE 92, Isamaa 90. It was 87% while Eesti 200 was still ranked, because it voted almost identically to Reform. Party positions count only by direction (for / against / split at ±0.33), and a statement where none of a party's current members voted counts as "no position" (50%).
+- **People with few votes** (`check_candidates.py`): a person's own vote counts; where there is none, the position of the party they stand for. With a quarter of the votes known, a score from own votes alone is off by 11 points on average, filled in by 4.6, the party's score alone by 5.3. It also stops the MP list from hiding people: in 30-statement tests over all MPs, 127 of 277 could never be listed before, 36 now.
+- **Tie-breakers**: if the top two parties are less than 4 points apart, the quiz asks up to 5 extra statements where the two voted differently in the same vote (`TIEBREAK_MAX`). Only for pairs that voted in opposite directions on at least 10 statements (`TIEBREAK_MIN_PAIR`); fewer differences mostly reflect different eras and misled the result. 15-statement tests 94 → 96%.
+- **All registered parties** are listed on the results page; the ones without a place in the ranking (not running, too few MPs, or none who voted in 2015–2026) say why. The party register had exactly 13 registered parties on 2026-10-04.
+- **Money never affects a score.** Party funding is shown as background only, collapsed by default.
 - Both the formula and the weights were chosen by simulating respondents on the real data (strong partisans, moderates, mixed views). See the methodology page on the site.
 
 ## Run locally
@@ -62,7 +71,7 @@ All 5,225 public votes of 2015–2026 were downloaded. Most are procedural or ne
 python -m http.server 8765 --directory site
 ```
 
-When changing `site/style.css`, `site/app.js` or `site/data.json`, bump the `?v=` numbers in `site/index.html` (and the `data.json?v=` in `app.js`) so browsers don't use a cached copy.
+Pushing to `main` publishes `site/` to GitHub Pages; the workflow sets the `?v=` numbers so browsers don't use a cached copy.
 
 The quiz-time explanation ("Mida see tähendab?") must stay neutral: no party names, and bill links are labelled from the ballot `note` with any bracketed part removed (some notes name the proposing party).
 

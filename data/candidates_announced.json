@@ -1,0 +1,82 @@
+{
+ "_": "Candidates announced before the official lists (registration closes 2027-01-21). Every entry needs a dated 2026 source. lead = announced as the district's number one. Reform's lists are read from its own site by scripts/fetch_candidates.py. TRAPS: isamaa.ee/ringkonnad is the 2019 list; parempoolsed.ee/vabadust/kandidaadid is the 2024 European Parliament list.",
+ "sources": {
+  "ekre": [
+    "ERR, 30.11.2026",
+    "https://www.err.ee/1610211325/ekre-avalikustas-riigikogu-valimiste-esinumbrid"
+  ],
+  "kesk": [
+    "Kesknädal, 12.12.2026",
+    "https://kesknadal.ee/2026/12/12/mihhail-kolvart-keskerakonna-esinumbrid-julgevad-vastutust-votta/"
+  ],
+  "sde_pm": [
+    "ERR, 01.11.2026",
+    "https://err.ee/1610182813/sotsiaaldemokraadid-kinnitasid-oma-peaministrikandidaadiks-vseviovi"
+  ],
+  "sde_saar": [
+    "sotsid.ee, 16.12.2026",
+    "https://www.sotsid.ee/indrek-saar-kandideerib-riigikokku-sotsiaaldemokraatide-laane-virumaa-esinumbrina/"
+  ],
+  "sde_jesse": [
+    "sotsid.ee, 15.12.2026",
+    "https://www.sotsid.ee/maris-jesse-kandideerib-riigikogu-valimistel-sotsiaaldemokraatide-nimekirjas/"
+  ],
+  "sde_meier": [
+    "sotsid.ee, 12.12.2026",
+    "https://www.sotsid.ee/noorsotside-president-markus-meier-kandideerib-riigikogu-valimistel-tartus/"
+  ],
+  "sde_simson": [
+    "ERR, 13.10.2026",
+    "https://www.err.ee/1610164741/kadri-simson-naaseb-sotside-ridades-eesti-poliitikasse"
+  ],
+  "err_lists": [
+    "ERR, 06.11.2026",
+    "https://www.err.ee/1610188783/erakonnad-alles-seavad-paika-valimiste-esinumbreid"
+  ],
+  "err_pai": [
+    "ERR, 30.11.2026",
+    "https://err.ee/1610210794/pai-kandideerib-sde-ridades-tartus-marks-isamaa-ridades-harju-ja-raplamaal"
+  ],
+  "err_leads": [
+    "ERR, 14.12.2026",
+    "https://www.err.ee/1610223691/reformierakonna-peaministrikandidaat-on-urmas-paet"
+  ]
+},
+ "candidates": [
+  ["EKRE", 1, "Urmas Reitelmann", true, "ekre"],
+  ["EKRE", 2, "Eeva Helme", true, "ekre"],
+  ["EKRE", 3, "Martin Helme", true, "ekre"],
+  ["EKRE", 4, "Siim Pohlak", true, "ekre"],
+  ["EKRE", 5, "Helle-Moonika Helme", true, "ekre"],
+  ["EKRE", 6, "Anti Poolamets", true, "ekre"],
+  ["EKRE", 7, "Arvo Aller", true, "ekre"],
+  ["EKRE", 8, "Elar Niglas", true, "ekre"],
+  ["EKRE", 9, "Kert Kingo", true, "ekre"],
+  ["EKRE", 10, "Malle Pärn", true, "ekre"],
+  ["EKRE", 11, "Rain Epler", true, "ekre"],
+  ["EKRE", 12, "Mart Helme", true, "ekre"],
+  ["KESK", 1, "Anastassia Kovalenko-Kõlvart", true, "kesk"],
+  ["KESK", 2, "Mihhail Kõlvart", true, "kesk"],
+  ["KESK", 3, "Lauri Laats", true, "kesk"],
+  ["KESK", 4, "Meelis Kiili", true, "kesk"],
+  ["KESK", 5, "Urmas Sukles", true, "kesk"],
+  ["KESK", 6, "Kaido Höövelson", true, "kesk"],
+  ["KESK", 7, "Jana Toom", true, "kesk"],
+  ["KESK", 8, "Jaak Madison", true, "kesk"],
+  ["KESK", 9, "Peeter Ernits", true, "kesk"],
+  ["KESK", 10, "Anneli Ott", true, "kesk"],
+  ["KESK", 11, "Leo Kunnas", true, "kesk"],
+  ["KESK", 12, "Andrei Korobeinik", true, "kesk"],
+  ["SDE", 4, "Jonatan Vseviov", true, "sde_pm"],
+  ["SDE", 6, "Indrek Saar", true, "sde_saar"],
+  ["SDE", 8, "Lauri Läänemets", false, "err_lists"],
+  ["SDE", 3, "Maris Jesse", false, "sde_jesse"],
+  ["SDE", 10, "Kadri Simson", false, "sde_simson"],
+  ["SDE", 10, "Vootele Päi", false, "err_pai"],
+  ["SDE", 10, "Markus Meier", false, "sde_meier"],
+  ["ISA", 4, "Urmas Reinsalu", true, "err_leads"],
+  ["ISA", 4, "Heino Märks", false, "err_pai"],
+  ["PAREM", 4, "Lavly Perling", true, "err_leads"]
+ ],
+ "reform_no_lead": [6]
+}

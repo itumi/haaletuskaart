@@ -35,11 +35,15 @@ PARTY_INFO = {
     "SDE": {"name": "Sotsiaaldemokraatlik Erakond", "short": "SDE", "color": "#E10600"},
     "ISA": {"name": "Isamaa", "short": "Isamaa", "color": "#00AEEF"},
     # no Riigikogu faction, but MPs who are members now (see fetch_parties.py)
-    "ERK": {"name": "Eesti Rahvuslased ja Konservatiivid", "short": "ERK", "color": "#7A5C3E"},
+    "ERK": {"name": "Erakond ERK", "short": "ERK", "color": "#7A5C3E"},
 }
-# registered parties none of whose members has sat in the Riigikogu in the downloaded terms
-NO_VOTES = ["Erakond Parempoolsed", "Erakond Eestimaa Rohelised", "Eesti Rahvusliberaalid - Vabaerakond",
-            "Eesti Vasakliit", "KOOS Erakond", "Rahva Ühtsuse Erakond"]
+# registered parties none of whose members has voted in the Riigikogu in the downloaded terms
+NO_VOTES = {"PAREM": ("Erakond Parempoolsed", "Parempoolsed"), "ROH": ("Erakond Eestimaa Rohelised", "Rohelised"),
+            "ERVA": ("Eesti Rahvusliberaalid - Vabaerakond", "Vabaerakond"), "VASAK": ("Eesti Vasakliit", "Vasakliit"),
+            "KOOS": ("KOOS Erakond", "KOOS"), "RUE": ("Rahva Ühtsuse Erakond", "RÜE")}
+DISTRICTS = ["Tallinna Haabersti, Põhja-Tallinn ja Kristiine", "Tallinna Kesklinn, Lasnamäe ja Pirita",
+             "Tallinna Mustamäe ja Nõmme", "Harju- ja Raplamaa", "Hiiu-, Lääne- ja Saaremaa", "Lääne-Virumaa", "Ida-Virumaa",
+             "Järva- ja Viljandimaa", "Jõgeva- ja Tartumaa", "Tartu linn", "Võru-, Valga- ja Põlvamaa", "Pärnumaa"]
 DESC = {"FIN": "Lõpphääletus", "REJ": "Tagasi lükkamine"}
 
 
@@ -164,11 +168,27 @@ def main():
         if missing:
             print(f"warning: {len(missing)} voters without faction on {b['date']} {b['title'][:50]}")
 
+    # 2027: who runs, announced candidates (linked to their own votes by name), party funding
+    status = load(ROOT / "data" / "parties_2027.json")["status"]
+    cands = load(ROOT / "data" / "candidates.json")
+    by_name = defaultdict(list)
+    for m in members:
+        by_name[m["name"].lower()].append(m["uuid"])
+    for c in cands["candidates"]:
+        hits = by_name.get(c["name"].lower(), [])
+        if len(hits) > 1:
+            raise SystemExit(f"candidate {c['name']} matches {len(hits)} MPs")
+        c["uuid"] = hits[0] if hits else None
+        if not 1 <= c["d"] <= len(DISTRICTS) or c["src"] not in cands["sources"]:
+            raise SystemExit(f"bad district or source: {c}")
+
     out = {
+        "districts": DISTRICTS, "candidates": cands, "funding": load(ROOT / "data" / "funding.json"),
+        "running": {p: s[0] for p, s in status.items()},
         "generated": max(v["startDateTime"] for v in index)[:10],
         "source": "Riigikogu avaandmed (api.riigikogu.ee), CC BY-SA 3.0",
         "axes": qdef["axes"], "topics": qdef["topics"], "questions": qdef["questions"],
-        "ballots": ballots, "members": members, "parties": PARTY_INFO, "noVoteParties": NO_VOTES,
+        "ballots": ballots, "members": members, "parties": PARTY_INFO, "noVoteParties": {c: {"name": n, "short": x} for c, (n, x) in NO_VOTES.items()},
         "membershipDate": date.fromtimestamp((RAW / "party_membership.json").stat().st_mtime).isoformat() if membership else None,
     }
     (ROOT / "site").mkdir(exist_ok=True)

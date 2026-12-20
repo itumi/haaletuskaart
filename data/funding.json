@@ -1,0 +1,298 @@
+{
+ "from": "2023, 1. kvartal",
+ "to": "2026, 3. kvartal",
+ "parties": {
+  "REF": {
+   "income": {
+    "state": 6813413,
+    "donations": 1881465,
+    "loans": 500000,
+    "assets": 89499,
+    "fees": 75715
+   },
+   "donors": 702,
+   "top": [
+    {
+     "name": "Margus Vanaselja",
+     "amount": 150000
+    },
+    {
+     "name": "Armin Karu",
+     "amount": 127500
+    },
+    {
+     "name": "Aivar Linnamäe",
+     "amount": 75000
+    },
+    {
+     "name": "Urmas Sõõrumaa",
+     "amount": 70000
+    },
+    {
+     "name": "Eero Merilind",
+     "amount": 50054
+    }
+   ]
+  },
+  "E200": {
+   "income": {
+    "state": 2439397,
+    "donations": 904341,
+    "fees": 51377,
+    "assets": 452
+   },
+   "donors": 257,
+   "top": [
+    {
+     "name": "Priit Alamäe",
+     "amount": 155800
+    },
+    {
+     "name": "Joakim Johan Helenius",
+     "amount": 150000
+    },
+    {
+     "name": "Tarmo Tamm",
+     "amount": 50000
+    },
+    {
+     "name": "Urvo Männama",
+     "amount": 50000
+    },
+    {
+     "name": "Paul-Kristian Padrik",
+     "amount": 50000
+    }
+   ]
+  },
+  "SDE": {
+   "income": {
+    "donations": 1768670,
+    "state": 1679320,
+    "loans": 670000,
+    "fees": 112135
+   },
+   "donors": 579,
+   "top": [
+    {
+     "name": "Margus Vanaselja",
+     "amount": 100000
+    },
+    {
+     "name": "Lauri Paeveer",
+     "amount": 91303
+    },
+    {
+     "name": "Kadi Pärnits",
+     "amount": 57064
+    },
+    {
+     "name": "Jevgeni Ossinovski",
+     "amount": 54213
+    },
+    {
+     "name": "Helmen Kütt",
+     "amount": 50068
+    }
+   ]
+  },
+  "ISA": {
+   "income": {
+    "donations": 3545105,
+    "state": 1532305,
+    "fees": 97319,
+    "assets": 3176
+   },
+   "donors": 782,
+   "top": [
+    {
+     "name": "Parvel Pruunsild",
+     "amount": 1800000
+    },
+    {
+     "name": "Margus Linnamäe",
+     "amount": 375000
+    },
+    {
+     "name": "Aivar Linnamäe",
+     "amount": 350000
+    },
+    {
+     "name": "Kaspar Kokk",
+     "amount": 67000
+    },
+    {
+     "name": "Ahti Kallikorm",
+     "amount": 60027
+    }
+   ]
+  },
+  "KESK": {
+   "income": {
+    "state": 3090051,
+    "donations": 1027355,
+    "loans": 880000,
+    "fees": 158146,
+    "assets": 5211
+   },
+   "donors": 1787,
+   "top": [
+    {
+     "name": "Andrei Korobeinik",
+     "amount": 53005
+    },
+    {
+     "name": "Mihkel Undrest",
+     "amount": 35108
+    },
+    {
+     "name": "Mihhail Kõlvart",
+     "amount": 34592
+    },
+    {
+     "name": "Janek Mäggi",
+     "amount": 32150
+    },
+    {
+     "name": "Keiti Mürkhain",
+     "amount": 30000
+    }
+   ]
+  },
+  "EKRE": {
+   "income": {
+    "state": 3173463,
+    "donations": 630752,
+    "fees": 125766,
+    "assets": 37281
+   },
+   "donors": 1249,
+   "top": [
+    {
+     "name": "Parvel Pruunsild",
+     "amount": 300000
+    },
+    {
+     "name": "Anti Poolamets",
+     "amount": 22424
+    },
+    {
+     "name": "Jaak Madison",
+     "amount": 15254
+    },
+    {
+     "name": "Siim Pohlak",
+     "amount": 12519
+    },
+    {
+     "name": "Arvo Aller",
+     "amount": 11876
+    }
+   ]
+  },
+  "ERK": {
+   "income": {
+    "donations": 77987,
+    "fees": 15653
+   },
+   "donors": 170,
+   "top": [
+    {
+     "name": "Silver Kuusik",
+     "amount": 13093
+    },
+    {
+     "name": "Jaak Valge",
+     "amount": 5900
+    },
+    {
+     "name": "Kalle Kivistik",
+     "amount": 5551
+    }
+   ]
+  },
+  "PAREM": {
+   "income": {
+    "donations": 2258895,
+    "state": 105000,
+    "assets": 25
+   },
+   "donors": 712,
+   "top": [
+    {
+     "name": "Raul Kirjanen",
+     "amount": 560000
+    },
+    {
+     "name": "Rain Lõhmus",
+     "amount": 455000
+    },
+    {
+     "name": "Jaan Pillesaar",
+     "amount": 172000
+    },
+    {
+     "name": "Heldur Meerits",
+     "amount": 85000
+    },
+    {
+     "name": "Almar Proos",
+     "amount": 70500
+    }
+   ]
+  },
+  "ROH": {
+   "income": {
+    "donations": 75775,
+    "assets": 13100,
+    "fees": 10792
+   },
+   "donors": 149,
+   "top": [
+    {
+     "name": "Nikolai Degtjarenko",
+     "amount": 29333
+    },
+    {
+     "name": "Liina Freivald",
+     "amount": 9492
+    }
+   ]
+  },
+  "ERVA": {
+   "income": {
+    "donations": 20498,
+    "fees": 170
+   },
+   "donors": 51,
+   "top": [
+    {
+     "name": "Märt Meesak",
+     "amount": 11231
+    }
+   ]
+  },
+  "VASAK": {
+   "income": {
+    "state": 105000,
+    "fees": 15206,
+    "donations": 6045
+   },
+   "donors": 16,
+   "top": []
+  },
+  "KOOS": {
+   "income": {
+    "donations": 51929,
+    "fees": 9495
+   },
+   "donors": 399,
+   "top": []
+  },
+  "RUE": {
+   "income": {},
+   "donors": 0,
+   "top": []
+  }
+ }
+}

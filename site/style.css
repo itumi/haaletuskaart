@@ -325,3 +325,37 @@ dialog[open] .sheet { animation: sheet-in .2s ease-out; }
 }
 
 .beta { margin-left: .5em; padding: .1em .5em; border: 1px solid currentColor; border-radius: 999px; font: 500 .62rem/1.5 Inter, sans-serif; letter-spacing: .02em; opacity: .65; vertical-align: middle; }
+
+/* ---------- candidates ---------- */
+.mp-filters.after { margin: 12px 0 0; }
+.cands { display: grid; gap: 18px; margin-bottom: 14px; grid-template-columns: minmax(0, 1fr); }
+.cands > p { margin: 0; }
+.cparty + .cparty { border-top: 1px solid var(--line); padding-top: 16px; }
+.cp-head { display: flex; align-items: center; gap: 8px; }
+.cp-head .score { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; }
+.cp-head .pdot { width: 11px; height: 11px; border-radius: 50%; flex: none; }
+.cparty > .fine { margin: 2px 0 8px; }
+.cparty > .cp-others { margin: 8px 0 0; }
+.cp-others span { color: var(--ink); }
+.lead { display: inline-block; font-size: 11px; font-weight: 600; padding: 0 7px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted) !important; margin: 0 6px 0 0; }
+.cp-others .lead { margin: 0 0 0 5px; }
+
+/* ---------- party funding; validated categorical slots 1-4 ---------- */
+:root { --m-state: #257de0; --m-donations: #f47230; --m-loans: #00b894; --m-other: #f2a600; }
+@media (prefers-color-scheme: dark) { :root { --m-state: #338ced; --m-donations: #e76624; --m-loans: #00a888; --m-other: #d28e05; } }
+.m-state { background: var(--m-state); } .m-donations { background: var(--m-donations); } .m-loans { background: var(--m-loans); } .m-other { background: var(--m-other); }
+.more-about + .more-about { margin-top: 8px; }
+.mkey { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.mkey span { display: inline-flex; align-items: center; gap: 6px; }
+.mkey i, .mlist i { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+.mrows { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content; gap: 8px 10px; align-items: center; margin: 10px 0; }
+.mname { font-weight: 600; color: var(--ink); }
+.mtotal { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); }
+.mtrack { display: block; }
+.mbar { display: flex; gap: 2px; height: 14px; }
+.mbar i { flex: 1 1 0; min-width: 2px; }
+.mbar i:first-child { border-radius: 4px 0 0 4px; } .mbar i:last-child { border-radius: 0 4px 4px 0; } .mbar i:only-child { border-radius: 4px; }
+.party-money { border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; margin-bottom: 10px; }
+.mlist { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 4px; }
+.mlist li { display: flex; align-items: center; gap: 8px; color: var(--ink); }
+.mlist b { margin-left: auto; font-variant-numeric: tabular-nums; }

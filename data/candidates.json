@@ -1,0 +1,1151 @@
+{
+ "asOf": "2026-12-20",
+ "official": false,
+ "sources": {
+  "reform": [
+   "reform.ee, 20.12.2026",
+   "https://reform.ee/riigikogu-valimised-2027/"
+  ],
+  "ekre": [
+   "ERR, 30.11.2026",
+   "https://www.err.ee/1610211325/ekre-avalikustas-riigikogu-valimiste-esinumbrid"
+  ],
+  "kesk": [
+   "Kesknädal, 12.12.2026",
+   "https://kesknadal.ee/2026/12/12/mihhail-kolvart-keskerakonna-esinumbrid-julgevad-vastutust-votta/"
+  ],
+  "sde_pm": [
+   "ERR, 01.11.2026",
+   "https://err.ee/1610182813/sotsiaaldemokraadid-kinnitasid-oma-peaministrikandidaadiks-vseviovi"
+  ],
+  "sde_saar": [
+   "sotsid.ee, 16.12.2026",
+   "https://www.sotsid.ee/indrek-saar-kandideerib-riigikokku-sotsiaaldemokraatide-laane-virumaa-esinumbrina/"
+  ],
+  "sde_jesse": [
+   "sotsid.ee, 15.12.2026",
+   "https://www.sotsid.ee/maris-jesse-kandideerib-riigikogu-valimistel-sotsiaaldemokraatide-nimekirjas/"
+  ],
+  "sde_meier": [
+   "sotsid.ee, 12.12.2026",
+   "https://www.sotsid.ee/noorsotside-president-markus-meier-kandideerib-riigikogu-valimistel-tartus/"
+  ],
+  "sde_simson": [
+   "ERR, 13.10.2026",
+   "https://www.err.ee/1610164741/kadri-simson-naaseb-sotside-ridades-eesti-poliitikasse"
+  ],
+  "err_lists": [
+   "ERR, 06.11.2026",
+   "https://www.err.ee/1610188783/erakonnad-alles-seavad-paika-valimiste-esinumbreid"
+  ],
+  "err_pai": [
+   "ERR, 30.11.2026",
+   "https://err.ee/1610210794/pai-kandideerib-sde-ridades-tartus-marks-isamaa-ridades-harju-ja-raplamaal"
+  ],
+  "err_leads": [
+   "ERR, 14.12.2026",
+   "https://www.err.ee/1610223691/reformierakonna-peaministrikandidaat-on-urmas-paet"
+  ]
+ },
+ "candidates": [
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Kristen Michal",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Viljar Jaamu",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Liis Klaar",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Jevgeni Krištafovitš",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Kari Käsper",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Hans-Kaarel Laes",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Hanah Lahe",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Jaanus Riibe",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Signe Riisalo",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Pille Sei",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 1,
+   "name": "Kristo Enn Vaga",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Marko Mihkelson",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Sander Andla",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Henri Arras",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Margit Elviste",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Maria Jufereva-Skuratovski",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Toomas Kruusimägi",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Enn Listra",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Kaupo Nõlvak",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Heidy Purga",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Valdo Randpere",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Tiit Soorm",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Kaarel Taimla",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Oksana Tandit",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Laura Sofie Tohver",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 2,
+   "name": "Ruslan Trochynskyi",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Annika Arras",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Eve Altrov",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Sergio Klein",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Eerik-Niiles Kross",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Eero Merilind",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Õnne Pillak",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Indrek Seppo",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Vilja Toomast",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Silver Vahur",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 3,
+   "name": "Norman Vester",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Urmas Paet",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Yoko Alender",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Karmen Joller",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Mario Kadastik",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Signe Kivi",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Katrin Krause",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Jaanika Käärst",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Maarja Metstak",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Tanel Mootse",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Ott Ojamaa",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Indrek Paljak",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Doris Lisett Rudnevs",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Erko Siitan",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Timo Suslov",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Aivar Sõerd",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Andrus Umboja",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Mart Võrklaev",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 4,
+   "name": "Rain Vääna",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 5,
+   "name": "Liina Vahtras",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 5,
+   "name": "Igor Gräzin",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 5,
+   "name": "Kalle Laanet",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 5,
+   "name": "Evelin Lehtsaar",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 5,
+   "name": "Antti Leigri",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 5,
+   "name": "Keijo Lindeberg",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 5,
+   "name": "Jaanus Tamkivi",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 5,
+   "name": "Urve Tiidus",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 6,
+   "name": "Evgenia Iarnia",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 6,
+   "name": "Indrek Kesküla",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 6,
+   "name": "Maile Kubjas",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 6,
+   "name": "Katrin Kuusemäe",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 6,
+   "name": "Anti Palmi",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 6,
+   "name": "Liivika Toming",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 7,
+   "name": "Maris Toomel",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 7,
+   "name": "Igor Aal",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 7,
+   "name": "Olev Kork",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 7,
+   "name": "Messurme Pissareva",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 7,
+   "name": "Mati Raidma",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 7,
+   "name": "Tiina Tank",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 7,
+   "name": "Anneki Teelahk",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 7,
+   "name": "Bruno Uustal",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 8,
+   "name": "Jürgen Ligi",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 8,
+   "name": "Tarmo Alt",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 8,
+   "name": "Rein Anton",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 8,
+   "name": "Maarja Brause",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 8,
+   "name": "Johan-Kristjan Konovalov",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 8,
+   "name": "Emma Kruusmäe",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 8,
+   "name": "Pipi-Liis Siemann",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 8,
+   "name": "Madis Timpson",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Urmas Kruuse",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Toomas Järveoja",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Erkki Keldo",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Piibe Koemets",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Krista Loog",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Illari Lään",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Jan Müür",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Evelin Pihlak",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Veigo Tumaševski",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 9,
+   "name": "Sigrid Verev",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Urmas Klaas",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Martin Bek",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Krõõt Kiviste",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Mihkel Lees",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Martin Ottas",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Valvo Semilarski",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Margit Sutrop",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Armen Šahbazjan",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Raimond Tamm",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 10,
+   "name": "Kertu Vuks",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Luisa Värk",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Merily Boisen",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Lauri Drubinš",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Anželika Gomozova",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Anti Haugas",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Mait Klaassen",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Kuldar Leis",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Aivar Rosenberg",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Andrus Seeme",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 11,
+   "name": "Mikk Tarros",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 12,
+   "name": "Romek Kosenkranius",
+   "lead": true,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 12,
+   "name": "Annely Akkermann",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 12,
+   "name": "Jüri Jaanson",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 12,
+   "name": "Toomas Kivimägi",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 12,
+   "name": "Laura Kiviselg",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 12,
+   "name": "Alar Laneman",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 12,
+   "name": "Karmen Pikkmets",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 12,
+   "name": "Meeli Pärna",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "REF",
+   "d": 12,
+   "name": "Riido Villup",
+   "lead": false,
+   "src": "reform"
+  },
+  {
+   "party": "EKRE",
+   "d": 1,
+   "name": "Urmas Reitelmann",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 2,
+   "name": "Eeva Helme",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 3,
+   "name": "Martin Helme",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 4,
+   "name": "Siim Pohlak",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 5,
+   "name": "Helle-Moonika Helme",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 6,
+   "name": "Anti Poolamets",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 7,
+   "name": "Arvo Aller",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 8,
+   "name": "Elar Niglas",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 9,
+   "name": "Kert Kingo",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 10,
+   "name": "Malle Pärn",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 11,
+   "name": "Rain Epler",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "EKRE",
+   "d": 12,
+   "name": "Mart Helme",
+   "lead": true,
+   "src": "ekre"
+  },
+  {
+   "party": "KESK",
+   "d": 1,
+   "name": "Anastassia Kovalenko-Kõlvart",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 2,
+   "name": "Mihhail Kõlvart",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 3,
+   "name": "Lauri Laats",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 4,
+   "name": "Meelis Kiili",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 5,
+   "name": "Urmas Sukles",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 6,
+   "name": "Kaido Höövelson",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 7,
+   "name": "Jana Toom",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 8,
+   "name": "Jaak Madison",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 9,
+   "name": "Peeter Ernits",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 10,
+   "name": "Anneli Ott",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 11,
+   "name": "Leo Kunnas",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "KESK",
+   "d": 12,
+   "name": "Andrei Korobeinik",
+   "lead": true,
+   "src": "kesk"
+  },
+  {
+   "party": "SDE",
+   "d": 4,
+   "name": "Jonatan Vseviov",
+   "lead": true,
+   "src": "sde_pm"
+  },
+  {
+   "party": "SDE",
+   "d": 6,
+   "name": "Indrek Saar",
+   "lead": true,
+   "src": "sde_saar"
+  },
+  {
+   "party": "SDE",
+   "d": 8,
+   "name": "Lauri Läänemets",
+   "lead": false,
+   "src": "err_lists"
+  },
+  {
+   "party": "SDE",
+   "d": 3,
+   "name": "Maris Jesse",
+   "lead": false,
+   "src": "sde_jesse"
+  },
+  {
+   "party": "SDE",
+   "d": 10,
+   "name": "Kadri Simson",
+   "lead": false,
+   "src": "sde_simson"
+  },
+  {
+   "party": "SDE",
+   "d": 10,
+   "name": "Vootele Päi",
+   "lead": false,
+   "src": "err_pai"
+  },
+  {
+   "party": "SDE",
+   "d": 10,
+   "name": "Markus Meier",
+   "lead": false,
+   "src": "sde_meier"
+  },
+  {
+   "party": "ISA",
+   "d": 4,
+   "name": "Urmas Reinsalu",
+   "lead": true,
+   "src": "err_leads"
+  },
+  {
+   "party": "ISA",
+   "d": 4,
+   "name": "Heino Märks",
+   "lead": false,
+   "src": "err_pai"
+  },
+  {
+   "party": "PAREM",
+   "d": 4,
+   "name": "Lavly Perling",
+   "lead": true,
+   "src": "err_leads"
+  }
+ ]
+}

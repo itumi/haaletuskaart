@@ -84,6 +84,15 @@
       <p class="close-note" id="closeNote" hidden></p>
       <p class="fine" id="topicsLine"></p>
       <details class="fine more-about"><summary data-t="partyNoteTitle"></summary><p data-t="partyNote"></p></details>
+      <details class="fine more-about" id="funding"></details>
+    </div>
+
+    <div class="card">
+      <div class="sec-head"><span class="pill" id="candPill"></span></div>
+      <div class="mp-filters"><select id="district" aria-label="Valimisringkond"></select></div>
+      <div id="cands" class="cands"></div>
+      <p class="fine" id="candStamp"></p>
+      <details class="fine more-about"><summary data-t="candHowTitle"></summary><p data-t="candHow"></p></details>
     </div>
 
     <div class="sec-head out"><span class="pill" id="axesPill"></span></div>
@@ -98,11 +107,11 @@
 
     <div class="card">
       <div class="sec-head"><span class="pill" id="mpPill"></span></div>
-      <div class="mp-filters">
-        <select id="district" aria-label="Valimisringkond"></select>
+      <p class="fine sec-lede" data-t="mpLede"></p>
+      <ol id="mps" class="mps"></ol>
+      <div class="mp-filters after">
         <label><input type="checkbox" id="activeOnly" checked> <span data-t="activeOnly"></span></label>
       </div>
-      <ol id="mps" class="mps"></ol>
     </div>
 
     <div class="sec-head out"><span class="pill" id="breakdownPill"></span></div>
