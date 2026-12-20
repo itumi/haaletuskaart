@@ -93,7 +93,7 @@ print("MPs per party:", {f: len(mps.get(f, ())) for f in P}, "| folded into fact
 qs = D["questions"]
 TOPIC = {q["id"]: q["topic"] for q in qs}
 TOPIC_SIZE = {t: list(TOPIC.values()).count(t) for t in set(TOPIC.values())}
-SMALL_TOPIC = 5
+SMALL_TOPIC, WEIGHT_CAP = 5, 1.5
 GAPS = {}
 for q in qs:
     d = [direction(pos[q["id"]].get(f, 0)) for f in P]
@@ -105,19 +105,19 @@ def pick(keys, n, rng):
     by = {}
     for k in keys:
         by.setdefault(TOPIC[k] if TOPIC_SIZE[TOPIC[k]] >= SMALL_TOPIC else "small", []).append(k)
-    topics = list(by)
-    rng.shuffle(topics)
+    size = {t: len(v) for t, v in by.items()}
+    taken = {t: rng.random() for t in by}
     out, apart = [], [0] * len(GAPS[qs[0]["id"]])
     while len(out) < n and any(by.values()):
-        for t in topics:
-            if not by[t] or len(out) >= n:
-                continue
-            least = min(apart)
-            w = [(0.1 + sum(g / (1 + a - least) for g, a in zip(GAPS[k], apart))) ** 2 for k in by[t]]
-            k = rng.choices(by[t], w)[0]
-            by[t].remove(k)
-            out.append(k)
-            apart = [a + g for a, g in zip(apart, GAPS[k])]
+        t = min((t for t in by if by[t]), key=lambda t: taken[t] / size[t])
+        least = min(apart)
+        w = [(0.1 + sum(g / (1 + a - least) for g, a in zip(GAPS[k], apart))) ** 2 for k in by[t]]
+        cap = WEIGHT_CAP * st.mean(w)
+        k = rng.choices(by[t], [min(x, cap) for x in w])[0]
+        by[t].remove(k)
+        taken[t] += 1
+        out.append(k)
+        apart = [a + g for a, g in zip(apart, GAPS[k])]
     return out
 
 

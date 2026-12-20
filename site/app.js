@@ -496,11 +496,12 @@ const shown = (id, p) => (p == null ? p : p * sign(id));
 
 // ---------- question selection ----------
 
-// Round-robin over topics so short tests cover many fields; topics with under SMALL_TOPIC statements
-// share one turn, otherwise the same few would be in every test. Within a topic, prefer statements
-// that separate the party pairs the test tells apart least so far (weighted random, so repeat takes
-// get a different mix). pick() in scripts/check_balance.py mirrors this.
-const SMALL_TOPIC = 5;
+// Topics take turns in proportion to their size (from a random starting point), so short tests cover many
+// fields without repeating the few statements of a small topic; topics with under SMALL_TOPIC statements
+// count as one. Within a topic, prefer statements that separate the party pairs the test tells apart least
+// so far (weighted random, so repeat takes get a different mix), but no statement gets more than
+// WEIGHT_CAP times the average weight. pick() in scripts/check_balance.py mirrors this.
+const SMALL_TOPIC = 5, WEIGHT_CAP = 1.5;
 function pickQuestions(n, exclude = new Set()) {
   const size = {}, byTopic = {};
   for (const q of D.questions) size[q.topic] = (size[q.topic] || 0) + 1;
@@ -508,26 +509,20 @@ function pickQuestions(n, exclude = new Set()) {
   const apart = D.questions[0].gaps.map(() => 0);
   const count = q => q.gaps.forEach((g, i) => { apart[i] += g; });
   for (const id of exclude) count(Qby(id));
-  const topics = shuffle(Object.keys(byTopic));
+  const topics = Object.values(byTopic).map(pool => ({ pool, size: pool.length, taken: Math.random() }));
   const picked = [];
-  while (picked.length < n && topics.some(tp => byTopic[tp].length)) {
-    for (const tp of topics) {
-      const pool = byTopic[tp];
-      if (!pool.length || picked.length >= n) continue;
-      const least = Math.min(...apart);
-      const weights = pool.map(q => (0.1 + q.gaps.reduce((s, g, i) => s + g / (1 + apart[i] - least), 0)) ** 2);
-      let r = Math.random() * weights.reduce((a, b) => a + b, 0), i = 0;
-      while ((r -= weights[i]) > 0) i++;
-      const [q] = pool.splice(Math.min(i, pool.length - 1), 1);
-      picked.push(q.id); count(q);
-    }
+  while (picked.length < n && topics.some(tp => tp.pool.length)) {
+    const tp = topics.filter(x => x.pool.length).reduce((a, b) => (b.taken / b.size < a.taken / a.size ? b : a));
+    const least = Math.min(...apart);
+    const raw = tp.pool.map(q => (0.1 + q.gaps.reduce((s, g, i) => s + g / (1 + apart[i] - least), 0)) ** 2);
+    const cap = WEIGHT_CAP * mean(raw), weights = raw.map(w => Math.min(w, cap));
+    let r = Math.random() * weights.reduce((a, b) => a + b, 0), i = 0;
+    while (i < weights.length - 1 && (r -= weights[i]) > 0) i++;
+    const [q] = tp.pool.splice(i, 1);
+    tp.taken++; picked.push(q.id); count(q);
   }
   for (const id of picked) S.variant[id] = pickVariant(Qby(id));
   return picked;
-}
-function shuffle(a) {
-  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
-  return a;
 }
 
 // ---------- screens ----------
