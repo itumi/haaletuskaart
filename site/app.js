@@ -82,7 +82,7 @@ const T = {
     candParty: p => `Oma hääli nende väidete kohta pole, seega kehtib erakonna tulemus (${p}%):`,
     candNoResult: "Erakonna ega kandidaatide kohta hääletusi pole, seega tulemust arvutada ei saa:",
     lead: "esinumber",
-    ownVotes: (n, m) => `oma hääl ${n} väites ${m}-st`,
+    ownVotes: (n, m) => `hääletas ise ${n} väite puhul ${m}-st`,
     formerly: list => `varem ${list}`,
     notRunningTop: (n, p) => `${n} hääletused kattuvad sinu vastustega veel rohkem või sama palju (${p}%), kuid see erakond 2027. aastal ei kandideeri.`,
     filled: "Oma hääl puudub – kasutatud on erakonna seisukohta.",
@@ -332,7 +332,7 @@ const PARTY_ORDER = ["REF", "E200", "SDE", "ISA", "KESK", "EKRE", "ERK"];
 const MODE_SIZES = { quick: 15, standard: 30, thorough: Infinity };
 // "MPs who voted most like you" lists only people with their own votes on at least this share of the
 // answered statements. Missing votes are filled in from their party, so the bar can be low: with a
-// quarter of the votes known the score is off by 4–5 points, against 11 when scored on own votes only.
+// quarter of the votes known the score is off by 4–5 points, against 12 when scored on own votes only.
 const MIN_MP_OVERLAP = 0.25;
 const SAT_OUT = 1 / 3;       // below this share of present members taking a position, show "mostly did not vote"
 // A party with fewer members who ever voted in the Riigikogu than this gets no result of its own:
@@ -1162,7 +1162,7 @@ function renderMethod() {
     <p>Erakond, mille liikmetest on 2015–2026 Riigikogus hääletanud vähem kui ${FEW_MPS} inimest, eraldi tulemust ei saa: nii väheste häälte põhjal oleks tulemus juhuslik (simulatsioonis tõmbas see muidu sarnaste erakondade toetajaid enda poole). Nende liikmete hääled loetakse erakonnale, kelle fraktsioonis nad hääletamise ajal olid.${small ? ` Praegu puudutab see erakonda ${small}.` : ""} ${nv ? `Järgmistel erakondadel pole ühtegi liiget, kes oleks 2015–2026 Riigikogus hääletanud, seega nende kohta tulemust ei ole: ${nv}.` : ""}</p>
     <h2>Kes 2027. aastal kandideerivad</h2>
     <p>Pingereas on ainult erakonnad, kes valimistel osalevad. Eesti 200 volikogu otsustas detsembris 2026, et erakond ei kandideeri, seega näidatakse tema kattuvust ainult teiste erakondade loetelus.</p>
-    <p>Kandidaadid on seni võetud erakondade enda teadetest ja uudistest (allikas on iga erakonna juures, seisuga ${D.candidates.asOf}). Kandidaat seostatakse tema Riigikogu hääletustega nime järgi. Väite puhul loeb kandidaadi enda hääl; kui seda pole, siis selle erakonna seisukoht, kelle nimekirjas ta kandideerib. Kontrollisime seda nii, et peitsime osa pikaaegsete saadikute häältest: kui teada oli ainult veerand häältest, eksis ainult oma häälte põhjal arvutatud tulemus keskmiselt 11 protsendipunkti, erakonnaga täiendatud tulemus 4–5 punkti. Kui ametlikud nimekirjad on registreeritud (hiljemalt 26. jaanuaril 2027), asendame nendega praeguse loetelu.</p>
+    <p>Kandidaadid on seni võetud erakondade enda teadetest ja uudistest (allikas on iga erakonna juures, seisuga ${D.candidates.asOf}). Kandidaat seostatakse tema Riigikogu hääletustega nime järgi. Väite puhul loeb kandidaadi enda hääl; kui seda pole, siis selle erakonna seisukoht, kelle nimekirjas ta kandideerib. Kontrollisime seda nii, et peitsime osa pikaaegsete saadikute häältest: kui teada oli ainult veerand häältest, eksis ainult oma häälte põhjal arvutatud tulemus keskmiselt 12 protsendipunkti, erakonnaga täiendatud tulemus 4–5 punkti. Kui ametlikud nimekirjad on registreeritud (hiljemalt 26. jaanuaril 2027), asendame nendega praeguse loetelu.</p>
     <h2>Erakondade raha</h2>
     <p>Erakondade tulud ja annetajad on võetud Erakondade Rahastamise Järelevalve Komisjoni avaandmetest (${quarter(D.funding.from)} kuni ${quarter(D.funding.to)}). Need on taustinfo ega mõjuta ühtegi tulemust.</p>
     <h2>Piirangud</h2>
@@ -1205,7 +1205,7 @@ function renderMethod() {
     <p>A party with fewer than ${FEW_MPS} members who voted in the Riigikogu in 2015–2026 gets no result of its own: so few votes would make the result random (in simulations it pulled supporters of similar parties towards it). Those members' votes count for the faction they were in at the time.${small ? ` This currently applies to ${small}.` : ""} ${nv ? `These parties have no members who voted in the Riigikogu in 2015–2026, so there is no result for them: ${nv}.` : ""}</p>
     <h2>Who is running in 2027</h2>
     <p>Only parties that are running are ranked. The council of Eesti 200 decided in December 2026 not to run, so its match is shown only in the list of other parties.</p>
-    <p>For now, candidates come from the parties' own announcements and news reports (the source is given for each party, as of ${D.candidates.asOf}). Candidates are linked to their Riigikogu votes by name. On each statement the candidate's own vote counts; if there is none, the position of the party on whose list they are running. We checked this by hiding part of long-serving MPs' votes: with only a quarter of the votes known, a score based on own votes alone was off by 11 points on average, and the score filled in from the party by 4–5. Once the official lists are registered (by 26 January 2027) they will replace the current list.</p>
+    <p>For now, candidates come from the parties' own announcements and news reports (the source is given for each party, as of ${D.candidates.asOf}). Candidates are linked to their Riigikogu votes by name. On each statement the candidate's own vote counts; if there is none, the position of the party on whose list they are running. We checked this by hiding part of long-serving MPs' votes: with only a quarter of the votes known, a score based on own votes alone was off by 12 points on average, and the score filled in from the party by 4–5. Once the official lists are registered (by 26 January 2027) they will replace the current list.</p>
     <h2>Party funding</h2>
     <p>Party income and donors come from the open data of the Political Parties Financing Surveillance Committee (${quarter(D.funding.from)} to ${quarter(D.funding.to)}). They are background information and do not affect any result.</p>
     <h2>Limitations</h2>

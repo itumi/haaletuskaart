@@ -1,0 +1,130 @@
+### 1. Eesti Vabariigi põhiseaduse muutmise seadus Vabariigi Presidendi valimiskorra muutmiseks
+    status: TAGASI_LYKATUD | by: Lauri Laats, Vadim Belobrovtsev, Andrei Korobeinik, Vladimir Arhipov, Anastassia Kovalenko-Kõlvart, Peeter Ernits, Aleksandr Tšaplõgin, Martin Helme, Helle-Moon
+    15 872:REJ:2026-10-14  47-27  REF:33/0/0/2  E200:12/0/0/0  SDE:0/0/0/9  ISA:0/2/0/6  KESK:0/7/0/0  EKRE:0/9/0/0  IND:2/9/0/7
+    INTRO: Eelnõuga muudetakse põhiseadust selliselt, et Vabariigi President valitakse otse rahva poolt vabadel, üldistel, ühetaolistel ja otsestel valimistel salajase hääletamise teel. Presidendikandidaadi võib üles seada vähemalt 10 000 hääleõiguslikku Eesti Vabariigi kodanikku. Kandidaatide registreerimine algab 60 päeva enne valimispäeva ja lõpeb 40 päeva enne valimispäeva. Valituks osutub kandidaat, kes saab üle poole hääletamisel osalenute häältest. Kui ükski kandidaat ei saavuta nõutavat häälteenamust, korraldatakse kahe enim hääli saanud kandidaadi vahel teine hääletusvoor. Teises voorus osutub valituks kandidaat, kes saab enam hääli. Häälte võrdsuse korral eelistatakse vanemat kandidaati. Selline süsteem tagab, et president valitakse igal juhul ning väldib olukorda, kus riigipea jääb valimata. Presidendi ametiaja katkemise või volituste ennetähtaegse lõppemise korral valitakse uus president samas korras.
+
+### 2. Riigikogu valimise seaduse ja teiste seaduste muutmise seadus
+    status: TAGASI_LYKATUD | by: Anastassia Kovalenko-Kõlvart, Lauri Laats, Vladimir Arhipov, Peeter Ernits, Vadim Belobrovtsev, Aleksei Jevgrafov, Mart Maastik, Helir-Valdor Seeder, Aivar Kokk
+    15 904:REJ:2026-10-14  44-22  REF:31/0/0/4  E200:11/0/0/1  SDE:0/0/0/9  ISA:0/0/0/8  KESK:0/7/0/0  EKRE:0/9/0/0  IND:2/6/0/10
+    INTRO: Eelnõu kohaselt määratletakse seaduses valimisvaatlejate organisatsiooni mõiste ja antakse valimisvaatlejate organisatsioonidele õigus esitada Vabariigi Valimiskomisjonile ja Riigikohtule valimistega seotud kaebusi avalikes huvides. Sel eesmärgil tehakse neljas valimisseaduses (Riigikogu valimise seadus, Euroopa Parlamendi valimise seadus, kohaliku omavalitsuse volikogu valimise seadus ja rahvahääletuse seadus) sellekohased sisuliselt ühesugused muudatused ning põhiseaduslikkuse järelevalve kohtumenetluse seaduses sellele vastavad muudatused. Seletuskirjas märgitakse, et seni ei ole Eestis valimisvaatlejatel ega valitsusvälistel organisatsioonidel ega ka valijatel või kandidaatidel valimistega seotud küsimustes kaebeõigust avalikes huvides. Eelnõu eesmärk on määratleda valimisvaatlejate organisatsioonid ning anda neile õigus esitada avalikes huvides kaebusi, kui nad leiavad, et valimiste korraldaja või Vabariigi Valimiskomisjon on rikkunud seadust või muid kohaldatavaid nõudeid.
+
+### 3. Loomakaitseseaduse ja veterinaarseaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 899:FIN:2026-10-21  55-11  REF:35/0/0/0  E200:11/0/1/0  SDE:3/1/0/2  ISA:0/1/0/5  KESK:0/6/0/0  EKRE:2/0/0/5  IND:4/3/0/10
+    INTRO: Eelnõu muudatuste eesmärk on tugevdada loomakaitset ja täpsustada regulatsiooni. Selgesõnaliselt keelatakse zoofiilia ning seda kujutava materjali tootmine ja levitamine. Koerte püsiv ketis pidamine keelatakse alates 1. jaanuarist 2027. Varjupaikadele kehtestatakse rangemad nõuded, neil on seaduse jõustumisel tegutsemiseks vaja tegevusluba, samuti peavad nad järgima teatud loomapidamis- ja heaolunõudeid. Samuti täpsustatakse veterinaararsti rolli looma eutanaasia läbiviimisel. Seaduse jõustumine on eelnõu kohaselt kavandatud 2027. aasta 1. jaanuaril. Erandina võivad need, kes on seni oma koera ketis pidanud ja ei saa teda turvaliselt vabaks lasta, jätkata sama pidamisviisi kuni 2032. aastani. Samuti on sujuvaks üleminekuks nähtud ette, et varjupaikadel ja hulkuvate loomade hoiukodudesse paigutajatel peab tegevusluba olema hiljemalt 1. jaanuariks 2028.
+
+### 4. Perehüvitise seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    15 959:REJ:2026-10-21  40-19  REF:28/0/0/7  E200:10/0/0/2  SDE:0/5/0/1  ISA:0/0/0/6  KESK:0/5/0/0  EKRE:0/2/0/6  IND:2/7/0/9
+    INTRO: Eelnõu eesmärk on ajakohastada perehüvitiste seaduses sätestatud sünnitoetuse ja lapsendamistoetuse määrasid. Seletuskirjas märgitakse, et toetuste suurendamine aitab parandada perede majanduslikku hakkamasaamist ning vähendada riski sattuda majanduslikesse raskustesse vahetult pärast lapse sündi. See on eriti oluline noorte perede ja paljulapseliste perede puhul, kelle kulud kasvavad järsult. Perede suurem turvatunne toetab pikaajaliselt positiivseid demograafilisi arenguid ning aitab kaasa laste heaolu ja sotsiaalse sidususe tugevdamisele.
+
+### 5. Võlaõigusseaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 895:FIN:2026-10-28  61-10  REF:36/0/0/0  E200:12/0/0/0  SDE:4/0/0/2  ISA:1/0/1/4  KESK:0/0/0/6  EKRE:0/7/0/1  IND:8/3/0/6
+    INTRO: Eelnõu eesmärgiks on tugevdada tarbijate teadlikkust ja suunata neid tegema kestlikumaid tarbimisotsuseid. Selleks täiendatakse lepingueelse teabe andmise nõudeid, et tarbijad saaksid enne ostuotsust parema ülevaate toodete omadustest, sealhulgas nende vastupidavusest ja parandatavusest. Muudatustega võetakse üle ELi direktiivi nõuded, millega täpsustatakse ettevõtjate kohustusi ja tarbijate õigusi keskkonnahoidlikuma tarbimise edendamiseks. Eelnõu kohaselt laieneb ettevõtjale kohustus anda tarbijale enne lepingu sõlmimist täiendavat teavet. Edaspidi tuleb tarbijat teavitada tasuta tarkvarauuenduste olemasolust ning toodete parandatavusest. Toodete parandatavushinne on ELi nõuetel põhinev punktisumma, mis näitab, kui lihtne on toodet parandada. Praegu kehtib parandatavushinde esitamise kohustus nutitelefonidele ja tahvelarvutitele. Juhtudel, kui parandatavushinne ei ole asjakohane, peab ettevõtja esitama info varuosade ning parandus- ja hooldusjuhendite kättesaadavuse ning võimalike parandamispiirangute kohta. Samuti tuleb tarbijale anda teavet keskkonnahoidlike kättetoimetamisviiside kohta. Lisaks nähakse ette, et ettevõtjad peavad kasutusele võtma ühtlustatud teate ja märgise, mis tuletab tarbijale meelde tema õigusi kauba mittevastavuse korral. Kui tootja pakub toodetele vastupidavusega seotud müügigarantiid, tuleb selle kohta esitada tarbijale teave ühtlustatud märgistuse kaudu, et tagada info parem arusaadavus ja võrreldavus. Kauplustes ja e-poodides kuvatakse ühtne teade tarbija õigustest.
+
+### 6. Veterinaarseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 918:FIN:2026-10-28  60-10  REF:35/0/1/0  E200:12/0/0/0  SDE:4/0/0/2  ISA:1/0/0/5  KESK:0/0/0/7  EKRE:0/7/0/1  IND:8/3/0/6
+    INTRO: Eelnõuga täpsustatakse lemmikloomade, sealhulgas kaubanduslikul ja erieesmärgil peetavate lemmikloomade jälgitavuse nõudeid, muutes Eestis peetavate koerte, kasside ja valgetuhkrute identifitseerimine süstitava elektroonse identifitseerimisvahendiga (mikrokiip) ning looma ja loomapidaja kohta asjakohaste andmete registrisse kandmine riiklikus registris kohustuslikuks. Põllumajanduse Registrite ja Informatsiooni Ameti (PRIA) põllumajandusloomade registri juurde luuakse selleks tarbeks lemmikloomade ja lemmikloomapidajate andmeid koondav uus registriosa lemmikloomaregister ning põllumajandusloomade register nimetatakse ümber loomade registriks. Lemmikloomade märgistamise uue siseriikliku nõude tulemusel luuakse ühtne lähenemine koerte, kasside ja valgetuhkrute märgistamiseks ning nende loomade ja pidajate andmete registreerimiseks ühes registris. Praegu on lemmikloomade registreerimine killustunud erinevate kohalike omavalitsuste andmekogude vahel. Ühtne register võimaldab kiiremini tuvastada varjupaika jõudnud lemmiklooma pidaja, lühendab loomade viibimisaega varjupaigas ning parandab seeläbi loomade heaolu. Samuti aitab muudatus vähendada loomade ebapiisavast jälgitavusest tulenevat ebaseaduslikku lemmikloomakaubandust ja pettusi. Loomapidajate ja tulevaste loomapidajate halduskoormus suureneb juhul, kui nad ei ole enne seaduse jõustumist täitnud kiibistamise ja registreerimise kohustust. Sel juhul lisandub ühekordne kiibistamise ja registreerimise kulu veterinaararsti juures ning 12-eurose riigilõivu tasumise kohustus looma esmasel registreerimisel või loomapidaja vahetumisel. Veterinaararstidele lisandub kohustus esitada looma andmed registrisse. Samal ajal väheneb kohalike omavalitsuste ülesannete maht ja töökoormus. Väheneda võib ka varjupaikade koormus, kuna kiibistatud loomad jõuavad kiiremini koju tagasi. Lisaks tehakse veterinaarseaduses muudatusi ja täpsustusi, mille eesmärk on viia Eesti õigus kooskõlla Euroopa Liidu õigusega. Muudatustega leevendatakse ja täpsustatakse muu hulgas nõudeid, mida on ELi õigusaktide ülevõtmisel seni tõlgendatud vajalikust rangemalt või mida on võimalik täita paindlikumalt. Selgemaks muudetakse loomapidaja ettevõttes toimunud muudatuste kohta põllumajandusloomade registrisse andmete esitamise tähtaeg, lõpetatakse kulukas ja vähe kasutatud PRIA-le paberkandjal andmete esitamise protsess ning luuakse alus erandite rakendamiseks loomade märgistamisel. Samuti täpsustatakse loomataudide ennetamise ja tõrje korraldust.
+
+### 7. Maksukorralduse seaduse, rahapesu ja terrorismi rahastamise tõkestamise seaduse ning tsiviilkohtumenetluse seadustiku ja täitemenetluse seadustiku rakendamise seaduse muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 924:FIN:2026-10-28  55-20  REF:36/0/0/0  E200:11/0/0/1  SDE:4/0/0/2  ISA:0/5/0/1  KESK:0/4/0/3  EKRE:0/7/0/1  IND:4/4/0/9
+    INTRO: Eelnõuga täpsustatakse Maksu- ja Tolliameti ning Rahapesu Andmebüroo õigusi saada maksude kontrollimiseks ja rahapesu tõkestamise ülesannete täitmiseks vajalikke andmeid, eelkõige pangakontode ja kontoandmete kohta. Oluline muudatus on see, et seaduses sätestatakse sõnaselgelt MTA õigus nõuda maksumenetluses teavet ka krediidiasutustelt ning see õigus hõlmab ka pangasaladust. Samal ajal täpsustatakse, milliseid andmeid võib MTA küsida täitmisregistri infovahetuskanali kaudu.
+
+### 8. Kindlustusandja kriisi ennetamise ja lahendamise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 925:FIN:2026-11-11  53-13  REF:34/0/0/1  E200:12/0/0/0  SDE:1/0/0/6  ISA:0/3/0/1  KESK:1/0/0/5  EKRE:0/5/0/1  IND:5/5/1/4
+    INTRO: Eelnõuga võetakse Eesti õigusesse üle kaks ELi kindlustusdirektiivi (ülevõtmistähtaeg 29. jaanuar 2027). Eesmärk on kehtestada kindlustusandjate finantsraskuste varajase sekkumise ja kriisilahenduse raamistik ning ajakohastada kindlustusregulatsiooni, et tugevdada finantsstabiilsust, kaitsta kindlustusvõtjaid ja muuta regulatsioon proportsionaalsemaks ja tulevikukindlamaks. Eelnõu üheks eesmärgiks on lihtsustada nõudeid ja turule sisenemise tingimusi eelkõige väikestele ja mittekeerukatele kindlustusandjatele. Näiteks ei pea väike ja mittekeerukas kindlustusandja koostama likviidsusriski juhtimise plaani ega kliimamuutuste stsenaariume, tema riske ja maksevõimet hakatakse hindama mitte iga-aastaselt, vaid iga kahe aasta järel, samuti ei pea ta hindama makromajanduslikke tegureid.
+
+### 9. Mootorsõidukimaksu seaduse kehtetuks tunnistamise ja liiklusseaduses sõiduautode registreerimistasu kehtetuks tunnistamise seadus
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 982:REJ:2026-11-12  25-13  REF:22/0/1/8  E200:3/0/0/5  SDE:0/0/0/7  ISA:0/4/0/4  KESK:0/2/0/2  EKRE:0/4/0/2  IND:0/3/0/8
+    INTRO: Eelnõu näeb ette mootorsõidukimaksu seaduse ja sõiduautode registreerimistasu kehtetuks tunnistamise.
+
+### 10. Ravikindlustuse seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Lea Danilson-Järg, Aivar Kokk, Helir-Valdor Seeder, Priit Sibul
+    15 983:REJ:2026-11-16  38-31  REF:27/0/0/4  E200:9/0/0/1  SDE:0/3/0/1  ISA:0/6/0/0  KESK:0/4/0/1  EKRE:0/7/0/1  IND:2/11/0/4
+    INTRO: Eelnõu eesmärk on parandada viljatusravi kättesaadavust, arvestades meditsiini arengut ning sünnitusea kasvu. Praegu on Tervisekassa poolt tasutav viljatusravi kättesaadav kuni 40aastastele naistele. Eelnõuga tagatakse, et viljatusravi oleks tasuta ka vanematele kui 40aastastele naistele, juhul kui raviga on alustatud enne 40aastaseks saamist.
+
+### 11. Platvormitöö seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 1003:FIN:2026-11-18  51-22  REF:34/0/0/0  E200:11/0/0/0  SDE:2/0/0/4  ISA:0/6/0/1  KESK:0/4/0/2  EKRE:0/3/0/5  IND:4/9/0/6
+    INTRO: Platvormitöö seaduse eelnõuga on kavandatud terviklik õigusraamistik digitaalse tööplatvormi kaudu tehtava töö reguleerimiseks Eestis. Eelnõukohase seadusega võetakse üle Euroopa Parlamendi ja nõukogu direktiiv (EL) 2024/2831 platvormitöö tingimuste parandamise kohta, mis sätestab platvormihaldurite, platvormitöö tegijate ning vahendajate õigused ja kohustused.
+
+### 12. Tervishoiuteenuste korraldamise seaduse muutmise seadus
+    status: I_LUGEMINE_LOPETATUD | by: Vabariigi Valitsus
+    15 1044:REJ:2026-11-18  22-41  REF:0/28/0/7  E200:0/11/0/0  SDE:0/0/0/7  ISA:3/0/0/4  KESK:5/0/0/1  EKRE:9/0/0/0  IND:5/2/0/12
+    INTRO: Eelnõu eesmärk on parandada perearstiabi kättesaadavust, järjepidevust ja jätkusuutlikkust ning muuta süsteem paindlikumaks piirkondades, kus perearste napib. Perearst saab edaspidi keelduda inimese nimistusse võtmisest, kui nimistus on üle 1600 inimese ja samas teeninduspiirkonnas on võimalik liituda väiksema nimistuga. Samuti luuakse võimalus määrata riski- ja kriisipiirkondi, kus saab rakendada erimeetmeid, näiteks toetada perearstide tööle asumist, soodustada koostööd või korraldada teenust ajutiselt tavapärasest erinevalt. Muudatuste vajadust suurendab perearstide vananemine: 2033. aastaks vajab vanuse tõttu asendamist ligikaudu 420 perearsti. Muudatustega luuakse paindlikumad võimalused perearsti lahkumise või teenuse katkemise korral kiiresti asendus korraldada ja tagada inimestele perearstiabi järjepidevus. Seadus on kavandatud jõustuma 1. märtsil 2027.
+
+### 13. Välismaalasele rahvusvahelise kaitse andmise seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 1026:REJ:2026-11-19  38-19  REF:26/0/0/9  E200:10/0/0/1  SDE:0/0/0/7  ISA:0/3/0/4  KESK:0/4/0/2  EKRE:0/7/0/2  IND:2/5/0/12
+    INTRO: Eelnõu eesmärk on välistada immigrantide ümberasustamine ja ümberpaigutamine Euroopa Liidu teistest liikmesriikidest Eestisse. Selleks sätestatakse Eesti riigisisese põhimõttena, et Eesti ei võta ümberasustamise ega ümberpaigutamise raames vastu välismaalasi, vaid täidab Euroopa Liidu solidaarsuskohustusi eelkõige praktilise abi kaudu. Selline lähenemine võimaldab Eestil täita oma kohustusi Euroopa Liidu solidaarsusmehhanismis viisil, mis arvestab Eesti rahvaarvu, demograafilist olukorda, vastuvõtuvõimet, juba kantud rändekoormust ning riigi julgeoleku ja ühiskondliku sidususe huve. Eesti toetab seetõttu rändesurve all olevaid liikmesriike eelkõige tehnilise ja praktilise abi, ekspertide ning muude alternatiivsete solidaarsusmeetmete kaudu, suunates abi võimalikult suurel määral välispiiri kaitse, ebaseadusliku sisserände ennetamise, varjupaigamenetluste tõhustamise ja tõhusa tagasisaatmise võimekuse parandamisse.
+
+### 14. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 1011:REJ:2026-11-19  39-22  REF:27/0/0/8  E200:10/0/0/1  SDE:0/2/0/5  ISA:0/3/0/4  KESK:0/5/0/1  EKRE:0/9/0/0  IND:2/3/0/14
+    INTRO: Eelnõu näeb ette langetada toiduainete käibemaksu määr 9%-le.
+
+### 15. Käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    15 1016:REJ:2026-11-19  38-22  REF:27/0/0/8  E200:9/0/0/2  SDE:0/2/0/5  ISA:0/3/0/4  KESK:0/5/0/1  EKRE:0/9/0/0  IND:2/3/0/14
+    INTRO: Eelnõu näeb ette muuta käibemaksuseadust, langetades restorani- ja toitlustusteenuse käibemaksumäära seniselt 24 protsendilt 13 protsendile. Muudatus ei kohaldu alkohoolsete jookide pakkumisele.
+
+### 16. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ja käibemaksuseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 1017:REJ:2026-11-19  39-16  REF:28/0/0/7  E200:9/0/0/2  SDE:0/2/0/5  ISA:0/3/0/4  KESK:0/0/0/6  EKRE:0/9/0/0  IND:2/2/0/15
+    INTRO: Muudatusega vähendatakse bensiini, diisli, gaasi ja kütteõlide aktsiisimäärasid Euroopa Liidu miinimummääradeni. Käibemaksuseaduse muudatusega lisatakse 9%-lise soodusmääraga käibemaksuga maksustatavate kaupade nimekirja aktsiisimääraga maksustatavad kütused.
+
+### 17. Elektrituruseaduse ja teiste seaduste muutmise seadus
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 892:FIN:2026-11-25  57-18  REF:34/0/0/0  E200:12/0/0/0  SDE:4/0/0/4  ISA:0/3/0/1  KESK:0/2/0/3  EKRE:0/4/0/2  IND:7/9/0/3
+    INTRO: Eelnõuga võetakse üle ELi direktiiviga tehtud muudatused elektrituru korralduse parandamiseks. Elektrienergia siseturu korralduse parandamise eesmärk on hästi lõimitud energiaturg, mis võimaldab liikmesriikidel saada kõigis turutingimustes ühtsest energiaturust majanduslikku kasu, tagab ühtlasi varustuskindluse ja toetab CO2 heite vähendamist, et saavutada liidu kliimaneutraalsuse eesmärk. Energiakriisi taustal on praegune elektrituru korraldus esile toonud mitmesuguseid kitsaskohti, mis on seotud lühiajalistel elektriturgudel esinevate kõrgete ja volatiilsete fossiilkütuse hindade mõjuga ning sunnivad kodumajapidamisi ja ettevõtjaid seisma silmitsi hüppelise hinnakõikumisega ja selle mõjuga elektriarvetele. Eelnõuga kavandatavad muudatused tagavad, et tarbijad on kaitstud energiahinnakriiside eest ning võrgust lahtiühendamise eest kohtuvälise menetluse lahendamise ajal. Võrguühenduse kasutajate võimalus sõlmida paindlik ühendumisleping piirkondades, kus elektrivõrgu võimsus uutele liitujatele on piiratud, pakub ka võrguettevõtjale lahendust hajaasustuste arendamiseks, tagades, et prioriteediks on planeeritud võrgu tugevdamine. Paindlikke ühendumisi võimaldatakse alalise lahendusena piirkondades, kus võrgu tugevdamine ei ole tõhus, ning võrguühendust taotlevatele võrgukasutajatele muudetakse võimalikult nähtavaks eeldatavad piirangud, mis paindliku ühendumise lepingu puhul kehtivad.
+
+### 18. Põhiseaduslikkuse järelevalve kohtumenetluse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus
+    status: I_LUGEMINE_LOPETATUD | by: Põhiseaduskomisjon
+    15 1024:REJ:2026-11-25  10-42  REF:0/28/0/6  E200:0/12/0/0  SDE:0/0/0/8  ISA:0/0/0/7  KESK:5/0/0/2  EKRE:2/0/0/5  IND:3/2/0/14
+    INTRO: Eelnõuga tehakse põhiseaduslikkuse järelevalve kohtumenetluse korras muudatusi, mille eesmärk on tagada menetlusnormide õigusselgus, anda Riigikohtule piisav aeg ja paindlikkus kohtuasjade, iseäranis valimiskaebuste lahendamiseks ning kaasajastada kohtumenetluse läbiviimist.
+
+### 19. Liiklusseaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Priit Sibul
+    15 1025:REJ:2026-11-25  46-12  REF:27/0/0/7  E200:11/0/0/1  SDE:1/3/0/4  ISA:0/3/0/5  KESK:1/2/0/4  EKRE:0/2/0/5  IND:6/2/0/12
+    INTRO: Eelnõuga muudetakse liiklusseaduse vastavat paragrahvi ja sätestatakse, et teel jalgrattaga, kergliikuriga ja pisimopeediga sõitmisel peab iga sõitja kandma kinnirihmatud jalgratturikiivrit.
+
+### 20. Keskkonnatasude seaduse täiendamise seadus
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon, Jaak Aab, Tanel Kiik, Andre Hanimägi, Züleyxa Izmailova
+    15 1028:REJ:2026-11-25  40-23  REF:27/0/0/7  E200:11/0/0/1  SDE:0/8/0/0  ISA:0/1/0/7  KESK:0/5/0/2  EKRE:0/1/0/6  IND:2/8/0/10
+    INTRO: Eelnõu näeb ette suurendada riikliku keskkonnaprogrammi kaudu Ida- Viru maakonna programmi rahastust Ida – Virumaa piirkonna arenguks.
+
+### 21. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon, Jaak Aab, Ester Karuse, Tanel Kiik, Andre Hanimägi
+    15 1029:REJ:2026-11-25  38-19  REF:26/0/0/8  E200:10/0/0/2  SDE:0/6/0/2  ISA:0/0/0/8  KESK:0/5/0/2  EKRE:0/0/0/7  IND:2/8/0/10
+    INTRO: Eelnõuga nähakse ette diislikütuse aktsiisimäära ajutine langetamine Euroopa Liidu õiguses lubatud minimaalsele maksustamistasemele ehk 330 eurole 1000 liitri kohta. Maksuvähendus kehtiks ajavahemikul 1. novembrist 2026 kuni 30. aprillini 2027. 2026. aasta 1. maist kehtib diislikütuse aktsiisimäärana 428 eurot 1000 liitri kohta. Eelnõuga vähendataks määra 98 euro võrra 1000 liitri kohta ehk 9,8 sendi võrra liitri kohta.
+
+### 22. Karistusseadustiku täiendamise seadus
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 1034:REJ:2026-12-08  39-13  REF:28/0/0/7  E200:10/0/0/1  SDE:0/1/0/8  ISA:0/4/0/2  KESK:0/0/0/5  EKRE:0/2/0/7  IND:1/6/0/11
+    INTRO: Eelnõuga täiendatakse karistusseadustikku uue §-ga 300³, milles nähakse ette vastutus Riigikogu uurimiskomisjonile teadvalt valeütluse andmise eest. Muudatuse eesmärk on suurendada parlamentaarse kontrolli tõhusust ja tagada Riigikogu uurimiskomisjonide tegevuse tulemuslikkus.
+
+### 23. Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse muutmise seadus
+    status: TAGASI_LYKATUD | by: Isamaa fraktsioon
+    15 1020:REJ:2026-12-09  39-10  REF:28/0/0/8  E200:9/0/0/3  SDE:0/1/0/8  ISA:0/2/0/5  KESK:0/0/0/7  EKRE:0/4/0/5  IND:2/3/0/15
+    INTRO: Eelnõu näeb ette langetada diislikütuse aktsiisimäär ajutiselt Euroopa Liidus lubatud miinimumtasemele, et leevendada kõrgete kütusehindade mõju Eesti inimestele ja ettevõtetele.
+
+### 24. Riigisaladuse ja salastatud välisteabe seaduse muutmise ning sellega seonduvalt teiste seaduste muutmise seadus
+    status: TAGASI_LYKATUD | by: Vabariigi Valitsus
+    15 920:FIN:2026-12-16  47-14  REF:33/0/0/0  E200:10/0/0/0  SDE:0/0/0/4  ISA:0/5/0/0  KESK:0/0/0/4  EKRE:0/3/0/1  IND:3/6/0/8
+    INTRO: Eelnõu seab riigisaladuse ja salastatud välisteabe seaduses ühtse struktuuri teabe kaitset korraldavate ametkondade reeglites. Luuakse normid, mille kohaselt sõnastatakse esmalt pädevused, seejärel neist tulenevad ülesanded ning lõpuks ülesannete täitmisel tehtavad tegevused. Muudatus puudutab Kaitsepolitseiametit, Kaitseväe põhimääruses määratud struktuuriüksust, Välisluureametit ja riigi julgeoleku volitatud esindajat. Riigi julgeoleku volitatud esindajatele seatud norme täiendatakse, et esindajal oleks lisaks salastatud välisteabe kaitse korraldamisele ja kontrollimisele ka riigisaladuse kaitse korraldamise ja kontrollimise roll. Seda juhul, kui riigisaladust avaldatakse välisriigile, rahvusvahelisele organisatsioonile või rahvusvahelise kokkuleppega loodud institutsioonile. Eelnõus käsitletakse ka ametikohti, kuhu tööle asumisega tekib ilma eraldi vormistamise vajaduseta ametikohajärgne juurdepääsu õigus salastatud välisteabele. Muudatusega luuakse õiguslik alus keelduda salastatud välisteabe juurdepääsu andmisest, kui isik ei nõustu antud teabe kaitse nõuete tutvustamise või kinnituse allkirjastamisega. See tähendab, et kui välislepingu kohaselt on teabe kaitse nõuetega tutvumine ja allkirjastatud kinnituse esitamine kohustuslik, kuid isik sellest keeldub, siis tulenevalt eelnõu muudatusest ei ole võimalik talle konkreetsele teabele juurdepääsu anda vaatamata ametikohajärgse juurdepääsuõiguse olemasolule. Eelnõuga tunnistatakse kehtetuks seaduse säte, mille kohaselt peab riigisaladuse välisriigile, rahvusvahelisele organisatsioonile või rahvusvahelise kokkuleppega loodud institutsioonile edastamise iga kord riigi julgeoleku volitatud esindaja juures registreerima.
+
+### 25. Maapõueseaduse, maakatastriseaduse ja riigivaraseaduse muutmise seadus (taastuvenergia tootmise arendamine kaevandamisloaga alal)
+    status: SAADETUD_VABARIIGI_PRESIDENDILE | by: Vabariigi Valitsus
+    15 698:FIN:2026-12-16  49-15  REF:33/0/0/0  E200:10/0/0/0  SDE:0/1/0/3  ISA:3/0/0/2  KESK:0/0/0/4  EKRE:0/8/0/0  IND:2/6/0/9
+    INTRO: Seadust muudetakse, et soodustada tuule- ja päikeseparkide ehitamist põlevkivi või turba endistele ja praegustele kaevandustele ehk aladele, millele on juba väljastatud kaevandamisluba. See lühendaks tuuleparkide rajamisel bürokraatiale kuluvat aega. Võrreldes uutele aladele taastuvenergia parkide ehitamisega on kaevandatud alade taaskasutamisel loodusele väiksem mõju. Kaevandusaladel taastuvenergia tootmine elavdab kohalikku majandust ja ettevõtlust. Enne taastuvenergia pargi rajamist tuleb kaevandatud ala korrastada. Juhul kui alal kehtib kaevandamisluba, saab korrastamistööde käigus alustada juba pargi rajamisega. Seadusega võtame üle EL taastuvenergia direktiivi sätted kaevandatud maa mitmekesise kasutuse ja elurikkuse taastamise kohta. Eelnõu kohaselt lihtsustatakse ja kiirendatakse kaevandamisalade korrastamisprotsessi. Kuni 15 hektari suuruste mäeeraldiste ja kuni 150 hektari suuruste turbatootmisalade korda tegemisel ei pea enam koostama korrastamisprojekti ning töid saab teha korrastamistingimuste alusel. See vähendab oluliselt ettevõtete halduskoormust.
+
+### 26. Eesti Rahvusringhäälingu seaduse muutmise seadus
+    status: SAADETUD_VABARIIGI_PRESIDENDILE | by: Vabariigi Valitsus
+    15 1041:FIN:2026-12-16  47-10  REF:32/0/0/1  E200:10/0/0/0  SDE:0/0/0/5  ISA:0/0/0/5  KESK:1/0/0/3  EKRE:0/9/0/0  IND:3/1/1/13
+    INTRO: Eelnõuga luuakse seaduse tasandil regulatsioon uute avalike meediateenuste mõju hindamiseks ja määratakse meediaregulaator, kes mõju hindab. Sellise õigusliku süsteemi loomise kaudu tagatakse, et Rahvusringhääling ei saaks tulla meediaturule põhjendamatute uute teenustega ega sekkuda ülemäära meediaturu toimimisse. Eelnõuga ajakohastatakse Rahvusringhäälingu rahastamise süsteemi, et viia see vastavusse Euroopa meediavabaduse määruse nõuetega. Kehtiv rahastamismudel ei vasta viidatud määruse põhimõtetele, mis sätestavad, et avalik-õigusliku ringhäälingu rahastamine peab olema kestlik, piisav, prognoositav ja pikaajaliselt tagatud, et vältida poliitilist sekkumist ja tagada toimetuslik sõltumatus. Eelnõu üks keskseid eesmärke on Rahvusringhäälingu juhtimisega seotud regulatsiooni täpsustamine, et tagada selgem õigusraamistik Rahvusringhäälingu peatoimetajate ja toimetuse juhtide töölepingutele.
+

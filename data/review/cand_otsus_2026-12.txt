@@ -1,0 +1,35 @@
+### 1. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele töötada välja Euroopa Liidu 2028–2034 programmiperioodi vahendite regionaalselt tasakaalustatud jaotamise ja kasutamise põhimõtted"
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon
+    15 957:FIN:2026-11-11  30-47  REF:0/35/0/1  E200:0/10/0/2  SDE:9/0/0/0  ISA:0/0/0/5  KESK:3/0/0/3  EKRE:6/0/0/1  IND:12/2/0/3
+    INTRO: Eelnõuga tehakse valitsusele ettepanek töötada välja Euroopa Liidu 2028–2034 programmiperioodi vahendite regionaalselt tasakaalustatud jaotamise ja kasutamise põhimõtted, metoodikad ja tegevuskava, mis tagaksid Euroopa Liidu vahendite kasutamise suurema regionaalse tasakaalu ning aitaksid vähendada Eesti piirkondlikke arenguerinevusi.
+
+### 2. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele taastada noorte koolispordi toetus“
+    status: TAGASI_LYKATUD | by: Eesti Keskerakonna fraktsioon
+    15 944:FIN:2026-11-12  21-40  REF:0/28/0/8  E200:0/11/0/1  SDE:5/0/0/4  ISA:6/0/0/2  KESK:3/0/0/4  EKRE:1/0/0/7  IND:6/1/0/10
+    INTRO: Eelnõuga tehakse valitsusele ettepanek taastada noorte koolispordi toetus. Seletuskirjas märgitakse, et koolispordil on oluline osa nii lapse liikumisharjumuste kui ka tervislike eluviiside kujunemisel ning sportlikud ja tervislikud harjumused mõjutavad inimese elukestvaid valikuid.
+
+### 3. Riigikogu otsus „Riigi 2025. aasta majandusaasta koondaruande kinnitamine"
+    status: AVALDATUD_RIIGITEATAJAS | by: Vabariigi Valitsus
+    15 1033:FIN:2026-11-25  47-17  REF:31/0/0/2  E200:11/0/0/1  SDE:1/0/0/7  ISA:0/0/0/6  KESK:0/6/0/0  EKRE:0/4/0/3  IND:4/7/0/8
+    INTRO: Riigi 2025. aasta majandusaasta koondaruanne annab tervikliku ülevaate riigi finantsseisundist, eelarve täitmisest ja valitsuse tegevusest 2025. aastal. Aruanne koondab riigiasutuste ning riigi valitseva mõju all olevate organisatsioonide finants- ja tegevusandmed. Koondaruanne sisaldab valitsussektori finantsülevaadet, tegevuste ja eesmärkide täitmise ülevaadet, riigi konsolideeritud ja konsolideerimata raamatupidamise aastaaruannet ning infot kohalike omavalitsuste, avaliku sektori ja valitsussektori kohta.
+
+### 4. Riigikogu otsus „Rahvastikukriisi lahendamise probleemkomisjoni moodustamine“
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 827:REJ:2026-12-09  38-13  REF:27/0/0/9  E200:9/0/0/3  SDE:0/2/0/7  ISA:0/2/0/5  KESK:0/0/0/7  EKRE:0/8/0/1  IND:2/1/0/17
+    INTRO: Eelnõu näeb ette moodustada rahvastikukriisi lahendamise probleemkomisjon, millesse kuulub igast fraktsioonist üks liige. Komisjoni ülesanne on kujundada Eesti rahvastikupoliitikat, et tagada eesti rahvuse, keele ja kultuuri säilimine läbi aegade. Selle saavutamiseks analüüsib komisjon rahvastikuprobleeme terviklikult, hindab kehtivaid ja kavandatavaid poliitikaid ning teeb ettepanekuid pikaajalisteks ja süsteemseteks lahendusteks.
+
+### 5. Riigikogu otsus „Riigikogu uurimiskomisjoni moodustamine kaitsevaldkonna finantsjuhtimise, lepinguliste kohustuste ja riigivara haldamise asjaolude uurimiseks“
+    status: TAGASI_LYKATUD | by: Sotsiaaldemokraatliku Erakonna fraktsioon, Tanel Kiik, Andre Hanimägi, Züleyxa Izmailova, Jaak Aab
+    15 1040:REJ:2026-12-09  35-14  REF:24/0/0/12  E200:9/0/0/3  SDE:0/7/0/2  ISA:0/0/0/7  KESK:0/0/0/7  EKRE:0/1/0/8  IND:2/6/0/12
+    INTRO: Eelnõu kohaselt moodustatakse erakondade ülene uurimiskomisjon kaitsevaldkonna finantsjuhtimise, lepinguliste kohustuste ja riigivara haldamise asjaolude uurimiseks. Komisjon moodustatakse Riigikogus esindatud erakondade ning erakondadesse mittekuuluvate Riigikogu liikmete esindajast võrdse esindatuse printsiibist lähtudes. Sellest tulenevalt kuulub komisjoni igast fraktsioonist üks liige ning erakonda mittekuuluvate riigikogu liikmete seast üks esindaja.
+
+### 6. Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele kehtestada ajutine piirikontroll Eesti lõuna- ja põhjapiiril”
+    status: TAGASI_LYKATUD | by: Eesti Konservatiivse Rahvaerakonna fraktsioon
+    15 1057:FIN:2026-12-16  14-45  REF:0/30/0/4  E200:0/10/0/0  SDE:0/1/0/5  ISA:3/0/0/2  KESK:0/0/0/3  EKRE:7/0/0/2  IND:4/3/0/11
+    INTRO: Eelnõu kohustab valitsust viivitamatult kehtestama ajutise piirikontrolli Eesti Lõunapiiril (Eesti–Läti riigipiir) ja Põhjapiiril (Eesti–Soome merepiir), et tõkestada kontrollimatut illegaalset migratsiooni ning kaitsta Eesti riigi julgeolekut, avalikku korda ja rahvuslikku identiteeti.
+
+### 7. Riigikogu otsus „Rahvahääletuse korraldamine eutanaasia seadustamise küsimuses“
+    status: I_LUGEMINE_LOPETATUD | by: Eesti 200 fraktsioon
+    15 1076:REJ:2026-12-16  12-28  REF:0/17/0/17  E200:0/9/0/1  SDE:4/0/0/5  ISA:0/0/0/5  KESK:0/0/0/3  EKRE:3/0/0/6  IND:5/2/0/13
+    INTRO: Eelnõu näeb ette panna 2027. aasta 7.märtsil korraldatavale rahvahääletusele järgmine muu riigielu küsimus: „Kas Eestis tuleks seadustada täisealise ja teovõimelise inimese õigus raske ja ravimatu haiguse korral meditsiinilise abiga väärikalt elust lahkuda?“. Otsuse eesmärk on küsida Eesti Vabariigi hääleõiguslikelt kodanikelt seisukohta, kas Eestis tuleks seadustada täisealise ja teovõimelise inimese õigus raske ja ravimatu haiguse korral meditsiinilise abiga väärikalt elust lahkuda. Seletuskirja kohaselt ei soovita eelnõuga kehtestada täpset regulatsiooni ega otsustada selle sisu üle. Eelnõu eesmärk on välja selgitada rahva põhimõtteline seisukoht, mis annab seadusandjale demokraatliku mandaadi ja suunise edasiseks tegevuseks.
+

@@ -1,0 +1,422 @@
+[
+ {
+  "id": "eu_relocation",
+  "topic": "migration",
+  "axis": "migration",
+  "pole": 1,
+  "et": "Seadusega tuleks välistada, et Eestisse paigutatakse ümber varjupaigataotlejaid teistest ELi riikidest.",
+  "en": "The law should rule out relocating asylum seekers from other EU countries to Estonia.",
+  "info": {
+   "et": "Kui mõni ELi riik on suure rändesurve all, aitavad teised: rahaga, ekspertidega või inimesi ümber paigutades. Iga riik otsustab ise, kuidas aitab. Eesti valitsus on otsustanud, et Eestisse inimesi ümber ei paigutata. Küsimus on selles, kas see põhimõte tuleks kirjutada ka seadusesse.",
+   "en": "When an EU country is under heavy migratory pressure, the others help with money, experts or by relocating people. Each country chooses how it helps. The Estonian government has decided that nobody will be relocated to Estonia. The question is whether this principle should also be written into law."
+  },
+  "means": {
+   "yes": {
+    "et": "Seadus välistab ümberpaigutamise Eestisse; Eesti aitab teisi riike muul viisil.",
+    "en": "The law rules out relocation to Estonia; Estonia helps other countries in other ways."
+   },
+   "no": {
+    "et": "Seaduses sellist keeldu pole; otsustab valitsus.",
+    "en": "The law has no such ban; the government decides."
+   }
+  },
+  "context": {
+   "et": "Isamaa fraktsiooni eelnõu oleks sätestanud, et Eesti ei võta ümberasustamise ega ümberpaigutamise raames välismaalasi vastu, vaid täidab ELi solidaarsuskohustusi muul viisil. Eelnõu lükati novembris 2026 tagasi (38 poolt, 19 vastu).",
+   "en": "A bill by the Isamaa group would have laid down that Estonia does not take in foreigners through resettlement or relocation and meets its EU solidarity obligations in other ways. It was rejected in November 2026 (38 for rejecting, 19 against)."
+  },
+  "variants": [
+   {
+    "et": "Seaduses ei ole vaja keelata varjupaigataotlejate ümberpaigutamist teistest ELi riikidest Eestisse.",
+    "en": "The law does not need to prohibit relocating asylum seekers from other EU countries to Estonia.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 1026,
+    "type": "REJ",
+    "date": "2026-11-19",
+    "agree": "against",
+    "note": "Ümberpaigutamise välistamise eelnõu tagasilükkamine"
+   }
+  ]
+ },
+ {
+  "id": "border_control",
+  "topic": "migration",
+  "axis": "migration",
+  "pole": 1,
+  "et": "Eesti peaks kehtestama ajutise piirikontrolli Läti piiril ja Soome suunal.",
+  "en": "Estonia should introduce temporary border checks on the Latvian border and towards Finland.",
+  "info": {
+   "et": "Küsimus on selles, kas Eesti peaks ebaseadusliku rände tõkestamiseks ajutiselt kontrollima ka piiriületusi Läti maismaapiiril ja Soome merepiiril.",
+   "en": "The question is whether, to stop illegal migration, Estonia should temporarily check crossings on its land border with Latvia and its sea border with Finland as well."
+  },
+  "means": {
+   "yes": {
+    "et": "Läti ja Soome piiril kontrollitakse ajutiselt piiriületajaid.",
+    "en": "People crossing the Latvian and Finnish borders are checked for a time."
+   },
+   "no": {
+    "et": "Läti ja Soome piiril ajutist kontrolli ei kehtestata.",
+    "en": "No temporary checks are introduced on the Latvian and Finnish borders."
+   }
+  },
+  "context": {
+   "et": "EKRE fraktsiooni otsuse eelnõu oleks kohustanud valitsust viivitamatult kehtestama ajutise piirikontrolli Läti piiril ja Soome merepiiril. See sai detsembris 2026 14 poolt- ja 45 vastuhäält.",
+   "en": "A draft resolution by the EKRE group would have obliged the government to introduce temporary border control on the Latvian border and the Finnish sea border without delay. In December 2026 it got 14 votes for and 45 against."
+  },
+  "variants": [
+   {
+    "et": "Läti piiril ja Soome suunal ei ole ajutist piirikontrolli vaja.",
+    "en": "Temporary border checks on the Latvian border and towards Finland are not needed.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 1057,
+    "type": "FIN",
+    "date": "2026-12-16",
+    "agree": "for",
+    "note": "Ettepanek kehtestada ajutine piirikontroll lõuna- ja põhjapiiril"
+   }
+  ]
+ },
+ {
+  "id": "euthanasia_vote",
+  "topic": "values",
+  "axis": null,
+  "pole": 0,
+  "et": "Rahvahääletusel tuleks küsida, kas eutanaasia peaks Eestis olema seaduslik.",
+  "en": "A referendum should be held on whether euthanasia should be legal in Estonia.",
+  "info": {
+   "et": "Küsimus on rahvahääletuse korraldamises, mitte eutanaasias endas. Rahvalt küsitaks, kas Eestis tuleks seadustada täisealise ja teovõimelise inimese õigus raske ja ravimatu haiguse korral meditsiinilise abiga elust lahkuda. Täpseid reegleid sellega ei kehtestataks.",
+   "en": "This is about holding a referendum, not about euthanasia itself. People would be asked whether Estonia should legalise the right of an adult with legal capacity who has a severe and incurable illness to end their life with medical help. It would not set any detailed rules."
+  },
+  "means": {
+   "yes": {
+    "et": "Rahvas saab selles küsimuses hääletada.",
+    "en": "The people get to vote on this question."
+   },
+   "no": {
+    "et": "Rahvahääletust sel teemal ei korraldata.",
+    "en": "No referendum is held on this subject."
+   }
+  },
+  "context": {
+   "et": "Eesti 200 fraktsiooni otsuse eelnõu nägi ette panna küsimus rahvahääletusele 7. märtsil 2027. Ettepanek eelnõu tagasi lükata ei läinud detsembris 2026 läbi (12 poolt, 28 vastu).",
+   "en": "A draft resolution by the Eesti 200 group proposed putting the question to a referendum on 7 March 2027. A motion to reject it failed in December 2026 (12 for, 28 against)."
+  },
+  "variants": [
+   {
+    "et": "Eutanaasia seadustamise küsimust ei ole vaja rahvahääletusele panna.",
+    "en": "There is no need for a referendum on legalising euthanasia.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 1076,
+    "type": "REJ",
+    "date": "2026-12-16",
+    "agree": "against",
+    "note": "Eutanaasia rahvahääletuse eelnõu tagasilükkamine"
+   }
+  ]
+ },
+ {
+  "id": "restaurant_vat",
+  "topic": "taxes",
+  "axis": "econ",
+  "pole": 1,
+  "et": "Restoranides ja mujal toitlustuses peaks käibemaks olema madalam.",
+  "en": "VAT on restaurants and other catering should be lower.",
+  "info": {
+   "et": "Praegu on restorani- ja toitlustusteenuse käibemaks 24%. Arutatud on selle langetamist 13%-le; alkohoolsetele jookidele see ei kehtiks. Madalam maks võiks teha väljas söömise odavamaks, kuid vähendaks riigi maksutulu.",
+   "en": "VAT on restaurant and catering services is now 24%. Cutting it to 13% has been discussed; this would not cover alcoholic drinks. A lower tax could make eating out cheaper but would reduce state revenue."
+  },
+  "means": {
+   "yes": {
+    "et": "Toitlustusele kehtib tavalisest madalam käibemaks.",
+    "en": "Catering gets a lower VAT rate than usual."
+   },
+   "no": {
+    "et": "Toitlustusele kehtib tavaline käibemaks, nagu praegu.",
+    "en": "Catering keeps the standard VAT rate, as now."
+   }
+  },
+  "context": {
+   "et": "Keskerakonna fraktsiooni eelnõu langetada restorani- ja toitlustusteenuse käibemaks 24%-lt 13%-le lükati novembris 2026 tagasi (38 poolt, 22 vastu).",
+   "en": "A bill by the Centre Party group to cut VAT on restaurant and catering services from 24% to 13% was rejected in November 2026 (38 for rejecting, 22 against)."
+  },
+  "variants": [
+   {
+    "et": "Toitlustusele peaks kehtima tavaline käibemaksumäär.",
+    "en": "The standard VAT rate should apply to catering.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 1016,
+    "type": "REJ",
+    "date": "2026-11-19",
+    "agree": "against",
+    "note": "Toitlustuse käibemaksu langetamise eelnõu tagasilükkamine"
+   }
+  ]
+ },
+ {
+  "id": "dog_chain",
+  "topic": "values",
+  "axis": null,
+  "pole": 0,
+  "et": "Koerte püsiv ketis pidamine peaks olema keelatud.",
+  "en": "Keeping dogs permanently on a chain should be banned.",
+  "info": {
+   "et": "2026. aastal vastu võetud seadus keelab koerte püsiva ketis pidamise alates 1. jaanuarist 2027. Kes on seni oma koera ketis pidanud ega saa teda turvaliselt vabaks lasta, võib nii jätkata kuni 2032. aastani.",
+   "en": "A law adopted in 2026 bans keeping dogs permanently on a chain from 1 January 2027. Owners who have kept their dog on a chain and cannot safely let it loose may continue until 2032."
+  },
+  "means": {
+   "yes": {
+    "et": "Koera ei tohi püsivalt ketis pidada.",
+    "en": "A dog may not be kept on a chain permanently."
+   },
+   "no": {
+    "et": "Omanik võib koera püsivalt ketis pidada.",
+    "en": "The owner may keep a dog on a chain permanently."
+   }
+  },
+  "context": {
+   "et": "Valitsuse eelnõu võeti oktoobris 2026 vastu 55 poolt- ja 11 vastuhäälega. Sama seadus kehtestas ka rangemad nõuded loomade varjupaikadele ja keelas zoofiilia.",
+   "en": "The government bill was passed in October 2026 by 55 to 11. The same law also set stricter requirements for animal shelters and banned zoophilia."
+  },
+  "variants": [
+   {
+    "et": "Koera püsivalt ketis pidamine peaks olema lubatud.",
+    "en": "Keeping a dog permanently on a chain should be allowed.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 899,
+    "type": "FIN",
+    "date": "2026-10-21",
+    "agree": "for",
+    "note": "Loomakaitseseaduse muutmine (koerte ketis pidamise keeld, varjupaikade nõuded)"
+   }
+  ]
+ },
+ {
+  "id": "pet_chip",
+  "topic": "values",
+  "axis": null,
+  "pole": 0,
+  "et": "Koerte ja kasside kiibistamine ning registreerimine peaks olema kohustuslik.",
+  "en": "Microchipping and registering dogs and cats should be mandatory.",
+  "info": {
+   "et": "2026. aastal vastu võetud seadus muudab koerte, kasside ja valgetuhkrute kiibistamise ja ühtsesse registrisse kandmise kohustuslikuks. Nii leiab kadunud looma omaniku kiiremini; omanikule lisandub kiibistamise kulu ja 12-eurone riigilõiv.",
+   "en": "A law adopted in 2026 makes it mandatory to microchip dogs, cats and ferrets and enter them in a single register. This helps find a lost animal's owner faster; the owner pays for the chip and a 12-euro state fee."
+  },
+  "means": {
+   "yes": {
+    "et": "Kõik koerad ja kassid peavad olema kiibistatud ja registris.",
+    "en": "All dogs and cats must be chipped and registered."
+   },
+   "no": {
+    "et": "Omanik otsustab ise.",
+    "en": "The owner decides."
+   }
+  },
+  "context": {
+   "et": "Valitsuse eelnõu võeti oktoobris 2026 vastu 60 poolt- ja 10 vastuhäälega. Samas seaduses muudeti ka teisi loomapidamise ja loomatauditõrje nõudeid.",
+   "en": "The government bill was passed in October 2026 by 60 to 10. The same law also changed other rules on keeping animals and controlling animal diseases."
+  },
+  "variants": [
+   {
+    "et": "Koera või kassi kiibistamine ja registreerimine peaks olema omaniku enda otsustada.",
+    "en": "Whether to microchip and register a dog or cat should be up to the owner.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 918,
+    "type": "FIN",
+    "date": "2026-10-28",
+    "agree": "for",
+    "note": "Lemmikloomade kohustuslik kiibistamine ja register"
+   }
+  ]
+ },
+ {
+  "id": "fertility_care",
+  "topic": "health",
+  "axis": null,
+  "pole": 0,
+  "et": "Kui viljatusravi algas enne 40. eluaastat, peaks see olema naisele tasuta ka pärast 40-aastaseks saamist.",
+  "en": "If fertility treatment started before the age of 40, it should stay free for the woman after she turns 40.",
+  "info": {
+   "et": "Praegu tasub Tervisekassa viljatusravi eest kuni 40-aastastele naistele. Küsimus on selles, kas enne 40. eluaastat alustatud ravi eest peaks tasuma ka edasi.",
+   "en": "The Health Insurance Fund now pays for fertility treatment for women up to the age of 40. The question is whether it should keep paying for treatment that started before 40."
+  },
+  "means": {
+   "yes": {
+    "et": "Tervisekassa tasub pooleliolevat ravi ka pärast 40. eluaastat.",
+    "en": "The Health Insurance Fund keeps paying for treatment already under way after 40."
+   },
+   "no": {
+    "et": "Vanusepiir jääb samaks ka pooleliolevale ravile.",
+    "en": "The age limit stays, including for treatment under way."
+   }
+  },
+  "context": {
+   "et": "Riigikogu liikmete Lea Danilson-Järgi, Aivar Koka, Helir-Valdor Seederi ja Priit Sibula eelnõu lükati novembris 2026 tagasi (38 poolt, 31 vastu).",
+   "en": "A bill by MPs Lea Danilson-Järg, Aivar Kokk, Helir-Valdor Seeder and Priit Sibul was rejected in November 2026 (38 for rejecting, 31 against)."
+  },
+  "variants": [
+   {
+    "et": "Tasuta viljatusravi peaks lõppema naise 40-aastaseks saamisel ka siis, kui ravi on pooleli.",
+    "en": "Free fertility treatment should end when the woman turns 40, even if treatment is under way.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 983,
+    "type": "REJ",
+    "date": "2026-11-16",
+    "agree": "against",
+    "note": "Viljatusravi vanusepiiri leevendamise eelnõu tagasilükkamine"
+   }
+  ]
+ },
+ {
+  "id": "bike_helmet",
+  "topic": "justice",
+  "axis": null,
+  "pole": 0,
+  "et": "Jalgratta ja kergliikuriga sõites peaks kiiver olema kõigile kohustuslik.",
+  "en": "Helmets should be mandatory for everyone riding a bicycle or an e-scooter.",
+  "info": {
+   "et": "Küsimus on selles, kas teel jalgratta, kergliikuri (nt elektritõukeratta) või pisimopeediga sõites peaks kinnirihmatud kiivrit kandma iga sõitja, olenemata vanusest.",
+   "en": "The question is whether everyone riding a bicycle, a light personal vehicle (e.g. an e-scooter) or a mini-moped on the road should have to wear a fastened helmet, whatever their age."
+  },
+  "means": {
+   "yes": {
+    "et": "Kiivrit peab kandma iga sõitja.",
+    "en": "Every rider has to wear a helmet."
+   },
+   "no": {
+    "et": "Kiivrikohustust ei laiendata kõigile.",
+    "en": "The helmet requirement is not extended to everyone."
+   }
+  },
+  "context": {
+   "et": "Priit Sibula eelnõu lükati novembris 2026 tagasi (46 poolt, 12 vastu).",
+   "en": "A bill by MP Priit Sibul was rejected in November 2026 (46 for rejecting, 12 against)."
+  },
+  "variants": [
+   {
+    "et": "Jalgratta ja kergliikuriga sõites ei peaks kiiver olema kõigile kohustuslik.",
+    "en": "Helmets should not be mandatory for everyone riding a bicycle or an e-scooter.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 1025,
+    "type": "REJ",
+    "date": "2026-11-25",
+    "agree": "against",
+    "note": "Kiivrikohustuse eelnõu tagasilükkamine"
+   }
+  ]
+ },
+ {
+  "id": "tax_bank_data",
+  "topic": "justice",
+  "axis": null,
+  "pole": 0,
+  "et": "Maksuamet peaks saama maksude kontrollimisel nõuda pankadelt pangasaladusega kaitstud teavet.",
+  "en": "When checking taxes, the tax authority should be able to demand information protected by banking secrecy from banks.",
+  "info": {
+   "et": "2026. aastal vastu võetud seadus sätestab sõnaselgelt, et Maksu- ja Tolliamet võib maksumenetluses nõuda teavet ka pankadelt, sealhulgas pangasaladust. Seadus täpsustab ka, milliseid kontoandmeid amet küsida võib.",
+   "en": "A law adopted in 2026 states explicitly that the Tax and Customs Board may demand information from banks in tax proceedings, including information covered by banking secrecy. It also specifies which account data the authority may ask for."
+  },
+  "means": {
+   "yes": {
+    "et": "Maksuamet saab kontrollimisel pankadelt infot.",
+    "en": "The tax authority gets information from banks when checking taxes."
+   },
+   "no": {
+    "et": "Pangasaladus peaks kehtima ka maksuameti suhtes.",
+    "en": "Banking secrecy should hold against the tax authority too."
+   }
+  },
+  "context": {
+   "et": "Valitsuse eelnõu võeti oktoobris 2026 vastu 55 poolt- ja 20 vastuhäälega. See puudutas ka Rahapesu Andmebüroo õigust saada andmeid.",
+   "en": "The government bill was passed in October 2026 by 55 to 20. It also covered the Financial Intelligence Unit's right to obtain data."
+  },
+  "variants": [
+   {
+    "et": "Maksuamet ei peaks saama maksude kontrollimisel nõuda pankadelt pangasaladusega kaitstud teavet.",
+    "en": "When checking taxes, the tax authority should not be able to demand information protected by banking secrecy from banks.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 924,
+    "type": "FIN",
+    "date": "2026-10-28",
+    "agree": "for",
+    "note": "Maksuameti ja Rahapesu Andmebüroo õigus saada pankadelt andmeid"
+   }
+  ]
+ },
+ {
+  "id": "defence_inquiry",
+  "topic": "security",
+  "axis": null,
+  "pole": 0,
+  "et": "Riigikogu peaks moodustama uurimiskomisjoni, et uurida kaitsevaldkonna raha kasutamist.",
+  "en": "The Riigikogu should set up a committee of inquiry into how defence money is used.",
+  "info": {
+   "et": "Riigikogu uurimiskomisjon uuriks kaitsevaldkonna finantsjuhtimist, lepingulisi kohustusi ja riigivara haldamist. Komisjoni kuuluks igast fraktsioonist üks liige ja üks fraktsioonitute esindaja.",
+   "en": "A Riigikogu committee of inquiry would look into financial management, contracts and the handling of state assets in defence. It would have one member from each parliamentary group and one representing non-affiliated MPs."
+  },
+  "means": {
+   "yes": {
+    "et": "Riigikogu moodustab uurimiskomisjoni.",
+    "en": "The Riigikogu sets up a committee of inquiry."
+   },
+   "no": {
+    "et": "Uurimiskomisjoni ei moodustata.",
+    "en": "No committee of inquiry is set up."
+   }
+  },
+  "context": {
+   "et": "SDE fraktsiooni ja mitme saadiku eelnõu lükati detsembris 2026 tagasi (35 poolt, 14 vastu).",
+   "en": "A draft resolution by the SDE group and several MPs was rejected in December 2026 (35 for rejecting, 14 against)."
+  },
+  "variants": [
+   {
+    "et": "Kaitsevaldkonna raha kasutamise uurimiseks ei ole Riigikogu uurimiskomisjoni vaja.",
+    "en": "No Riigikogu committee of inquiry is needed into how defence money is used.",
+    "flip": true
+   }
+  ],
+  "ballots": [
+   {
+    "mark": 1040,
+    "type": "REJ",
+    "date": "2026-12-09",
+    "agree": "against",
+    "note": "Kaitsevaldkonna uurimiskomisjoni eelnõu tagasilükkamine"
+   }
+  ]
+ }
+]
