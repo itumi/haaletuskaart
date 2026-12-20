@@ -15,7 +15,7 @@ DESC = {"FIN": "Lõpphääletus", "REJ": "Tagasi lükkamine"}
 
 
 def needed_drafts():
-    index = [v for d in RAW.iterdir() if (d / "index.json").exists() for v in json.loads((d / "index.json").read_text(encoding="utf-8"))]
+    index = [v for d in RAW.iterdir() if d.name.isdigit() for v in json.loads((d / "index.json").read_text(encoding="utf-8"))]
     questions = json.loads((ROOT / "data" / "questions.json").read_text(encoding="utf-8"))["questions"]
     wanted = {(b["mark"], DESC[b["type"]], b["date"]) for q in questions for b in q["ballots"]}
     return {v["relatedDraft"]["uuid"] for v in index

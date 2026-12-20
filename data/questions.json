@@ -267,8 +267,8 @@
     }
    ],
    "context": {
-    "et": "Julgeolekumaks (2024) koosnes kolmest osast: 2% käibelt (käibemaksu tõus), 2% inimeste tulult ja 2% ettevõtete kasumilt. 2025. aasta seadusega see kaotati, kuid samal ajal tõsteti alates 2026. aastast tulumaksumäär 24%-le ja käibemaksu 24% määr muudeti tähtajatuks.",
-    "en": "The security tax (2024) had three parts: 2% on turnover (a VAT increase), 2% on personal income and 2% on company profits. A 2025 law abolished it, but at the same time raised income tax to 24% from 2026 and made the 24% VAT rate permanent."
+    "et": "2024. aastal vastu võetud julgeolekumaks koosnes kolmest osast: 2% käibelt (käibemaksu tõus alates juulist 2025), 2% inimeste tulult ja 2% ettevõtete kasumilt. Kaks viimast kaotati 2025. aastal enne, kui need kehtima hakkasid, ja käibemaksu 24% määr muudeti tähtajatuks. Selle asemel kavandatud tulumaksu tõus 24%-le jäeti detsembris 2025 samuti ära.",
+    "en": "The security tax passed in 2024 had three parts: 2% on turnover (a VAT rise from July 2025), 2% on personal income and 2% on company profits. The last two were abolished in 2025 before they took effect, and the 24% VAT rate was made permanent. The income tax rise to 24% planned instead was also cancelled in December 2025."
    },
    "variants": [
     {
@@ -342,11 +342,11 @@
    "topic": "taxes",
    "axis": "econ",
    "pole": 1,
-   "et": "Hiljutised maksutõusud (käibemaks, tulumaks, kasumimaks) tuleks tühistada.",
-   "en": "The recent tax increases (VAT, income tax, profit tax) should be reversed.",
+   "et": "Viimaste aastate käibemaksu ja tulumaksu tõusud tuleks tagasi pöörata.",
+   "en": "The VAT and income tax rises of recent years should be reversed.",
    "info": {
-    "et": "Viimastel aastatel on tõstetud käibemaksu ja tulumaksu 2 protsendipunkti võrra ning ettevõtetele lisandus kasumimaks; muudeti ka maksuvaba tulu süsteemi. Küsimus on selles, kas need tõusud tuleks tagasi pöörata.",
-    "en": "In recent years VAT and income tax were raised by 2 percentage points, a tax on company profits was added and the tax-free allowance system was changed. The question is whether these increases should be reversed."
+    "et": "Käibemaks tõusis 20%-lt 22%-le (2024) ja 24%-le (juuli 2025), tulumaks 20%-lt 22%-le (2025). Kavandatud tulumaksu tõus 24%-le ja ettevõtete kasumimaks jäeti 2025. aastal ära enne, kui need kehtima hakkasid. Küsimus on selles, kas kehtivad tõusud tuleks tagasi pöörata.",
+    "en": "VAT rose from 20% to 22% (2024) and to 24% (July 2025), and income tax from 20% to 22% (2025). A planned income tax rise to 24% and a tax on company profits were cancelled in 2025 before they took effect. The question is whether the rises now in force should be reversed."
    },
    "ballots": [
     {
@@ -377,19 +377,19 @@
    },
    "variants": [
     {
-     "et": "Hiljutised maksutõusud (käibemaks, tulumaks, kasumimaks) tuleks jätta kehtima.",
-     "en": "The recent tax increases (VAT, income tax, profit tax) should stay in place.",
+     "et": "Viimaste aastate käibemaksu ja tulumaksu tõusud peaksid jääma kehtima.",
+     "en": "The VAT and income tax rises of recent years should stay in place.",
      "flip": true
     }
    ],
    "means": {
     "yes": {
-     "et": "Käibemaksu, tulumaksu ja kasumimaksu tõusud tuleks tühistada.",
-     "en": "The VAT, income tax and profit tax rises should be reversed."
+     "et": "Käibemaksu ja tulumaksu langetatakse tagasi.",
+     "en": "VAT and income tax are lowered again."
     },
     "no": {
-     "et": "Need maksutõusud jäävad kehtima.",
-     "en": "These tax rises stay in place."
+     "et": "Praegused maksumäärad jäävad kehtima.",
+     "en": "The current tax rates stay in place."
     }
    }
   },
@@ -1837,8 +1837,8 @@
    "et": "Seksuaalvahekord ilma vastastikuse nõusolekuta peaks olema käsitletud vägistamisena.",
    "en": "Sex without mutual consent should be treated as rape.",
    "info": {
-    "et": "Nõusolekupõhise käsitluse järgi on karistatav seksuaaltegevus, millega teine inimene ei ole nõustunud. Eesti võttis selle käsitluse vastu 2026. aastal.",
-    "en": "Under the consent-based approach, sexual activity the other person has not agreed to is punishable. Estonia adopted this approach in 2026."
+    "et": "Nõusolekupõhise käsitluse järgi on karistatav seksuaaltegevus, millega teine inimene ei ole nõustunud. 2026. aastal vastu võetud seadus loeb vägistamiseks suguühte ilma teise inimese vaba ja väljendatud nõusolekuta; see kehtib alates 1. jaanuarist 2027. Varem eeldas vägistamine vägivalda või inimese abitu seisundi ärakasutamist.",
+    "en": "Under the consent-based approach, sexual activity the other person has not agreed to is punishable. A law adopted in 2026 defines rape as intercourse without the other person's free and expressed consent; it applies from 1 January 2027. Before that, rape required violence or taking advantage of a person's helpless state."
    },
    "ballots": [
     {
@@ -2026,8 +2026,8 @@
    "et": "Venemaa ja teiste kolmandate riikide kodanikel ei tohiks olla õigust kohalikel valimistel hääletada.",
    "en": "Citizens of Russia and other third countries should not be allowed to vote in local elections.",
    "info": {
-    "et": "Kohalikel valimistel said varem hääletada ka Eestis püsivalt elavad teiste riikide (sh Venemaa) kodanikud. 2025. aastast saavad seal hääletada Eesti, ELi ja NATO riikide kodanikud ning kodakondsuseta inimesed.",
-    "en": "Permanent residents who are citizens of other countries (including Russia) used to be able to vote in local elections. Since 2025 only citizens of Estonia, EU and NATO countries and stateless residents can."
+    "et": "Varem said kohalikel valimistel hääletada ka Eestis püsivalt elavad teiste riikide (sh Venemaa) kodanikud ja kodakondsuseta inimesed. 2025. aasta põhiseaduse muudatusega kaotasid hääleõiguse kolmandate riikide kodanikud ja alates 1. märtsist 2026 ka kodakondsuseta inimesed. Nüüd saavad hääletada Eesti ja teiste ELi riikide kodanikud.",
+    "en": "Permanent residents who are citizens of other countries (including Russia) and stateless residents used to be able to vote in local elections. A 2025 constitutional amendment ended this for third-country citizens, and from 1 March 2026 also for stateless people. Now citizens of Estonia and other EU countries can vote."
    },
    "ballots": [
     {
@@ -2074,8 +2074,8 @@
     }
    ],
    "context": {
-    "et": "2025. aasta põhiseaduse muudatusega on kohalikel valimistel hääleõigus Eesti, ELi ja NATO riikide kodanikel ning kodakondsuseta inimestel. Teiste riikide (sh Venemaa) kodanikud hääleõigust ei oma. Varem lükati tagasi Isamaa (2022, 2023) ja EKRE (2023) eelnõud kolmandate riikide kodanike hääleõiguse kaotamiseks. 2024. aastal lükati tagasi ka Isamaa ja EKRE liikmete põhiseaduse muutmise eelnõu sama eesmärgiga.",
-    "en": "Under the 2025 constitutional amendment, citizens of Estonia, EU and NATO countries and stateless residents can vote in local elections. Citizens of other countries, including Russia, cannot. Earlier bills by Isamaa (2022, 2023) and EKRE (2023) to remove third-country citizens' voting rights were rejected. In 2024 a constitutional amendment with the same aim by Isamaa and EKRE MPs was also rejected."
+    "et": "2025. aasta põhiseaduse muudatus (93 poolt, 7 vastu) kaotas kohalikel valimistel kolmandate riikide (sh Venemaa) kodanike hääleõiguse. Kodakondsuseta inimesed said hääletada veel 2025. aasta oktoobris. Varem lükati tagasi Isamaa (2022, 2023) ja EKRE (2023) eelnõud kolmandate riikide kodanike hääleõiguse kaotamiseks. 2024. aastal lükati tagasi ka Isamaa ja EKRE liikmete põhiseaduse muutmise eelnõu sama eesmärgiga.",
+    "en": "The 2025 constitutional amendment (93 to 7) ended voting rights in local elections for citizens of third countries, including Russia. Stateless residents could still vote in October 2025. Earlier bills by Isamaa (2022, 2023) and EKRE (2023) to remove third-country citizens' voting rights were rejected. In 2024 a constitutional amendment with the same aim by Isamaa and EKRE MPs was also rejected."
    },
    "variants": [
     {
@@ -2103,8 +2103,8 @@
    "et": "Riik peaks saama nõuda, et Eesti kirikud katkestaksid sidemed Moskva patriarhaadiga.",
    "en": "The state should be able to require Estonian churches to cut ties with the Moscow Patriarchate.",
    "info": {
-    "et": "Moskva patriarhaat on Vene õigeusu kiriku keskus. 2024. aastal kuulutas Riigikogu selle Venemaa sõjalist agressiooni toetavaks institutsiooniks. 2025. aasta seadusega keelati Eesti usuühendustel juhinduda välisriigis asuvast mõjukast isikust või ühendusest, kui see ohustab Eesti julgeolekut või toetab sõjalist agressiooni. Küsimus on selles, kas riik peaks saama sellise sideme keelata.",
-    "en": "The Moscow Patriarchate is the centre of the Russian Orthodox Church. In 2024 parliament declared it an institution supporting Russia's military aggression. A 2025 law bars Estonian religious organisations from following an influential person or body abroad if that threatens Estonia's security or supports military aggression. The question is whether the state should be able to ban such ties."
+    "et": "Moskva patriarhaat on Vene õigeusu kiriku keskus. 2024. aastal kuulutas Riigikogu selle Venemaa sõjalist agressiooni toetavaks institutsiooniks. Alates juunist 2026 kehtiv seadus keelab Eesti usuühendustel juhinduda välisriigis asuvast mõjukast isikust või ühendusest, kui see ohustab Eesti julgeolekut või toetab sõjalist agressiooni. Küsimus on selles, kas riik peaks saama sellise sideme keelata.",
+    "en": "The Moscow Patriarchate is the centre of the Russian Orthodox Church. In 2024 parliament declared it an institution supporting Russia's military aggression. A law in force since June 2026 bars Estonian religious organisations from following an influential person or body abroad if that threatens Estonia's security or supports military aggression. The question is whether the state should be able to ban such ties."
    },
    "ballots": [
     {
@@ -2124,8 +2124,8 @@
     }
    ],
    "context": {
-    "et": "2024. aastal kuulutas Riigikogu avaldusega Moskva patriarhaadi Venemaa sõjalist agressiooni toetavaks institutsiooniks. 2025. aasta seadusega keelati usuühendustel juhinduda välisriigis asuvast mõjukast isikust või ühendusest, kui see ohustab Eesti julgeolekut või toetab sõjalist agressiooni.",
-    "en": "In 2024 parliament declared the Moscow Patriarchate an institution supporting Russia's military aggression. A 2025 law bars religious organisations from following a foreign person or body with significant influence if it threatens Estonian security or supports military aggression."
+    "et": "2024. aastal kuulutas Riigikogu avaldusega Moskva patriarhaadi Venemaa sõjalist agressiooni toetavaks institutsiooniks. 2025. aastal vastu võetud seadus keelab usuühendustel juhinduda välisriigis asuvast mõjukast isikust või ühendusest, kui see ohustab Eesti julgeolekut või toetab sõjalist agressiooni. President jättis seaduse kahel korral välja kuulutamata; Riigikohus tunnistas selle põhiseadusega kooskõlas olevaks ja see kehtib alates 27. juunist 2026.",
+    "en": "In 2024 parliament declared the Moscow Patriarchate an institution supporting Russia's military aggression. A 2025 law bars religious organisations from following a foreign person or body with significant influence if it threatens Estonian security or supports military aggression. The President twice declined to promulgate the law; the Supreme Court found it constitutional and it has been in force since 27 June 2026."
    },
    "variants": [
     {
@@ -2150,11 +2150,11 @@
    "topic": "security",
    "axis": "security",
    "pole": 1,
-   "et": "Eesti peaks Venemaa piiri ületuspunktid täielikult sulgema.",
-   "en": "Estonia should fully close its border crossings with Russia.",
+   "et": "Venemaa piiri ületuspunktid peaksid jääma suletuks.",
+   "en": "Border crossing points with Russia should stay closed.",
    "info": {
-    "et": "Eesti ja Venemaa vahel on maismaapiir. Riigipiiri seadus lubab valitsusel julgeoleku huvides piiriületuse peatada. 2025. aastal tehti Riigikogus kaks ettepanekut sulgeda kogu Eesti–Vene maismaapiir; põhjusena toodi julgeolekuolukord ja Venemaa vaenulik tegevus. Küsimus on selles, kas Eesti peaks sulgema kõik maismaapiiri ületuspunktid Venemaaga.",
-    "en": "Estonia and Russia share a land border. The State Border Act lets the government suspend border crossings for security reasons. In 2025 two proposals were made in parliament to close the entire Estonian–Russian land border, citing the security situation and Russia's hostile actions. The question is whether Estonia should close all its land border crossings with Russia."
+    "et": "Valitsus sulges alates 1. detsembrist 2026 kõik viis maanteepiiripunkti Venemaaga: Narva-1, Narva-2, Koidula, Luhamaa ja Saatse. Põhjusena toodi julgeolekuolukord. Valitsus vaatab otsuse üle vähemalt iga kuue kuu tagant. Küsimus on selles, kas piiripunktid peaksid jääma suletuks.",
+    "en": "From 1 December 2026 the government closed all five road crossing points with Russia: Narva-1, Narva-2, Koidula, Luhamaa and Saatse. It cited the security situation. The government reviews the decision at least every six months. The question is whether the crossing points should stay closed."
    },
    "ballots": [
     {
@@ -2170,27 +2170,34 @@
      "date": "2025-11-11",
      "agree": "for",
      "note": "Ettepanek sulgeda kontrolljoon Venemaaga"
+    },
+    {
+     "mark": 1012,
+     "type": "FIN",
+     "date": "2026-11-18",
+     "agree": "for",
+     "note": "Ettepanek sulgeda kontrolljoon Venemaaga (vastu võetud)"
     }
    ],
    "context": {
-    "et": "Isamaa tegi 2025. aastal kaks ettepanekut sulgeda Eesti ja Venemaa vaheline ajutine kontrolljoon. Riigipiiri seadus lubab valitsusel julgeoleku huvides piiriületuse peatada.",
-    "en": "In 2025 Isamaa twice proposed closing the Estonia–Russia border crossings. The State Borders Act lets the government suspend crossings for security reasons."
+    "et": "Isamaa tegi 2025. aastal kaks ettepanekut sulgeda Eesti ja Venemaa vaheline kontrolljoon; need ei läinud läbi. 2026. aasta novembris võttis Riigikogu samasuguse Isamaa ettepaneku vastu (37 poolt, 2 vastu); enamik Reformierakonna saadikuid ei hääletanud. Kaks päeva hiljem otsustas valitsus piiripunktid sulgeda.",
+    "en": "In 2025 Isamaa twice proposed closing the control line between Estonia and Russia; both proposals failed. In November 2026 the Riigikogu adopted a similar Isamaa proposal (37 to 2); most Reformierakond MPs did not vote. Two days later the government decided to close the crossing points."
    },
    "variants": [
     {
-     "et": "Eesti peaks hoidma Venemaa piiril osa piiripunkte avatuna.",
-     "en": "Estonia should keep some border crossings with Russia open.",
+     "et": "Venemaa piiril tuleks osa piiripunkte uuesti avada.",
+     "en": "Some border crossing points with Russia should be reopened.",
      "flip": true
     }
    ],
    "means": {
     "yes": {
-     "et": "Kogu Eesti–Vene maismaapiir suletakse.",
-     "en": "The entire Estonian–Russian land border is closed."
+     "et": "Kõik maanteepiiripunktid Venemaaga jäävad suletuks, nagu praegu.",
+     "en": "All road crossing points with Russia stay closed, as now."
     },
     "no": {
-     "et": "Osa piiripunkte jääb avatuks.",
-     "en": "Some crossing points stay open."
+     "et": "Vähemalt osa piiripunkte avatakse uuesti.",
+     "en": "At least some crossing points are reopened."
     }
    }
   },
@@ -2202,8 +2209,8 @@
    "et": "Venemaa agressioonisõja avalikelt toetajatelt peaks saama ära võtta Eesti kodakondsuse ja elamisloa.",
    "en": "Public supporters of Russia's war should be able to lose their Estonian citizenship and residence permit.",
    "info": {
-    "et": "Küsimus on selles, kas inimeselt, kes avalikult toetab Venemaa sõda Ukraina vastu, peaks saama ära võtta Eesti kodakondsuse ja tühistada elamisloa ning keelduda uue elamisloa või viisa andmisest.",
-    "en": "The question is whether people who publicly support Russia's war against Ukraine should be able to lose their Estonian citizenship and residence permit and be refused new permits or visas."
+    "et": "Küsimus on selles, kas inimeselt, kes avalikult toetab Venemaa sõda Ukraina vastu, peaks saama ära võtta Eesti kodakondsuse ja tühistada elamisloa ning keelduda uue elamisloa või viisa andmisest. Praegu võib valitsus kodakondsuse ära võtta näiteks riigireetmise eest süüdi mõistetud inimeselt; sünnijärgselt kodanikult ei saa kodakondsust ära võtta.",
+    "en": "The question is whether people who publicly support Russia's war against Ukraine should be able to lose their Estonian citizenship and residence permit and be refused new permits or visas. At present the government may revoke the citizenship of, for example, a person convicted of treason; citizenship acquired by birth cannot be revoked."
    },
    "ballots": [
     {
@@ -2307,8 +2314,8 @@
    "et": "Nõukogude sõjamonumendid, sh Pronkssõdur, võivad jääda oma praegustesse asukohtadesse.",
    "en": "Soviet war monuments, including the Bronze Soldier, may stay where they are now.",
    "info": {
-    "et": "Pronkssõdur on Nõukogude sõjamonument. Küsimus on selles, kas see ja teised nõukogude okupatsiooni monumendid võivad jääda oma kohale või tuleks need avalikust ruumist eemaldada. 2023. aasta seaduse järgi ei tohi avalikult eksponeeritud monument toetada ega õigustada okupatsioonirežiimi ning riik saab sellised rajatised eemaldada.",
-    "en": "The Bronze Soldier is a Soviet war monument. The question is whether it and other Soviet occupation monuments may stay where they are or should be removed from public space. Under a 2023 law, publicly displayed monuments may not support or justify an occupation regime, and the state can remove such structures."
+    "et": "Pronkssõdur on Nõukogude sõjamonument. Küsimus on selles, kas see ja teised nõukogude okupatsiooni monumendid võivad jääda oma kohale või tuleks need avalikust ruumist eemaldada. 2023. aastal vastu võetud seadus, mis oleks lubanud riigil okupatsioonirežiimi toetavad või õigustavad rajatised eemaldada, ei jõustunud, sest president jättis selle välja kuulutamata.",
+    "en": "The Bronze Soldier is a Soviet war monument. The question is whether it and other Soviet occupation monuments may stay where they are or should be removed from public space. A law passed in 2023 that would have let the state remove structures supporting or justifying an occupation regime never took effect, because the President refused to promulgate it."
    },
    "ballots": [
     {
@@ -2334,8 +2341,8 @@
     }
    ],
    "context": {
-    "et": "EKRE tegi 2024. aastal ettepaneku võtta kogu Eestis maha kõik okupatsioonivõimude punamonumendid, sealhulgas Pronkssõdur. 2023. aastal võttis Riigikogu vastu seaduse, mille järgi avalikult eksponeeritud monument ei tohi toetada ega õigustada okupatsioonirežiimi ning riik saab sellised rajatised eemaldada (48 poolt, 10 vastu).",
-    "en": "In 2024 EKRE proposed removing all Soviet occupation monuments across Estonia, including the Bronze Soldier. In 2023 the Riigikogu passed a law under which publicly displayed monuments may not support or justify an occupation regime and the state can remove such structures (48 to 10)."
+    "et": "EKRE tegi 2024. aastal ettepaneku võtta kogu Eestis maha kõik okupatsioonivõimude punamonumendid, sealhulgas Pronkssõdur; see ei läinud läbi. 2023. aastal võttis Riigikogu vastu valitsuse seaduse, mis oleks keelanud okupatsioonirežiimi toetavad või õigustavad monumendid avalikus ruumis (48 poolt, 10 vastu). President jättis selle ebaselguse tõttu välja kuulutamata ja seadus ei ole jõustunud.",
+    "en": "In 2024 EKRE proposed removing all Soviet occupation monuments across Estonia, including the Bronze Soldier; the proposal failed. In 2023 the Riigikogu passed a government law that would have banned monuments supporting or justifying an occupation regime from public space (48 to 10). The President refused to promulgate it because it was unclear, and it has not taken effect."
    },
    "variants": [
     {
@@ -2541,8 +2548,8 @@
    "et": "Tööjõupuudusega valdkondades tuleks välistööjõu palkamist lihtsustada.",
    "en": "Hiring foreign workers should be made easier in sectors with labour shortages.",
    "info": {
-    "et": "Välistöötajate palkamiseks väljastpoolt ELi on kehtinud aastane piirarv ja töötukassa loa nõue. Küsimus on selles, kas aladel, kus tööjõudu on puudu, tuleks seda lihtsustada.",
-    "en": "Hiring workers from outside the EU has been subject to an annual quota and a jobcentre permit. The question is whether this should be eased in sectors with labour shortages."
+    "et": "Välistöötajate palkamiseks väljastpoolt ELi kehtib aastane piirarv ja töötukassa loa nõue. Alates 1. jaanuarist 2027 ei kehti need valitsuse määratud tööjõupuudusega aladel, kus on eraldi aastane ülempiir. Küsimus on selles, kas aladel, kus tööjõudu on puudu, tuleks seda lihtsustada.",
+    "en": "Hiring workers from outside the EU is subject to an annual quota and a jobcentre permit. From 1 January 2027 these do not apply in shortage sectors named by the government, which have a separate annual cap. The question is whether this should be eased in sectors with labour shortages."
    },
    "ballots": [
     {
@@ -2603,8 +2610,8 @@
     }
    ],
    "context": {
-    "et": "2024. aastal lihtsustati kõrgelt kvalifitseeritud välistöötajate tulekut (ELi sinine kaart). 2026. aastal ei kohaldata tööjõupuudusega aladel enam sisserände piirarvu ega töötukassa loa nõuet; selle asemel kehtib eraldi aastane piirang (u 1300–2600 luba) ja palganõue 80% keskmisest palgast. Samal ajal lubati välistöötajal tööandjat lihtsamalt vahetada ja tõsteti tööandjate trahve.",
-    "en": "In 2024 hiring highly skilled non-EU workers was made easier (EU Blue Card). From 2026 shortage sectors are exempt from the immigration quota and jobcentre permit, with a separate annual cap (about 1,300–2,600 permits) and a wage floor of 80% of the average wage. Foreign workers can also change employer more easily, and employer fines were raised."
+    "et": "2024. aastal lihtsustati kõrgelt kvalifitseeritud välistöötajate tulekut (ELi sinine kaart). 2026. aastal vastu võetud seaduse järgi ei kohaldata tööjõupuudusega aladel alates 1. jaanuarist 2027 sisserände piirarvu ega töötukassa loa nõuet; selle asemel kehtib eraldi aastane piirang (u 1300–2600 luba) ja palganõue 80% keskmisest palgast. Samal ajal lubati välistöötajal tööandjat lihtsamalt vahetada ja tõsteti tööandjate trahve.",
+    "en": "In 2024 hiring highly skilled non-EU workers was made easier (EU Blue Card). Under a law adopted in 2026, from 1 January 2027 shortage sectors are exempt from the immigration quota and jobcentre permit, with a separate annual cap (about 1,300–2,600 permits) and a wage floor of 80% of the average wage. Foreign workers can also change employer more easily, and employer fines were raised."
    },
    "variants": [
     {
@@ -2674,8 +2681,8 @@
    "et": "Eesti kodakondsuse saamiseks peaks nõudma eesti keele oskust vähemalt B2 tasemel.",
    "en": "Getting Estonian citizenship should require Estonian at B2 level or higher.",
    "info": {
-    "et": "Kes soovib saada Eesti kodakondsust naturalisatsiooni teel (st ei ole sünnilt kodanik), peab sooritama eesti keele eksami. B2 on keeleoskuse keskastme kõrgem tase: inimene saab eesti keeles iseseisvalt hakkama ka keerulisemates olukordades. Väide küsib, kas nõue peaks olema vähemalt nii kõrge.",
-    "en": "Anyone seeking Estonian citizenship by naturalisation (i.e. not a citizen by birth) must pass an Estonian language exam. B2 is upper-intermediate: the person manages independently in Estonian even in more complex situations. The statement asks whether the requirement should be at least this high."
+    "et": "Kes soovib saada Eesti kodakondsust naturalisatsiooni teel (st ei ole sünnilt kodanik), peab sooritama eesti keele eksami. B2 on keeleoskuse keskastme kõrgem tase: inimene saab eesti keeles iseseisvalt hakkama ka keerulisemates olukordades. Väide küsib, kas nõue peaks olema vähemalt nii kõrge. Praegu nõutakse B1-taset.",
+    "en": "Anyone seeking Estonian citizenship by naturalisation (i.e. not a citizen by birth) must pass an Estonian language exam. B2 is upper-intermediate: the person manages independently in Estonian even in more complex situations. The statement asks whether the requirement should be at least this high. The current requirement is B1."
    },
    "ballots": [
     {
@@ -2723,8 +2730,8 @@
    "et": "Eestis sündinud lastel peaks olema lihtsam saada Eesti kodakondsust.",
    "en": "It should be easier for children born in Estonia to get Estonian citizenship.",
    "info": {
-    "et": "2020. aastal lihtsustati kodakondsuse saamist Eestis sündinud alaealistele, kelle vanemad või vanavanemad elasid Eestis enne taasiseseisvumist. 2026. aastal vastu võetud seaduse järgi saab Eestis sündinud kodakondsuseta laps Eesti kodakondsuse, kui üks kodakondsuseta vanem on elanud Eestis seaduslikult vähemalt viis aastat ja teine elab siin elamisloa alusel. Küsimus on selles, kas Eestis sündinud ja siin elavatel lastel peaks olema kodakondsust lihtsam saada.",
-    "en": "In 2020 citizenship was made easier to obtain for minors born in Estonia whose parents or grandparents lived here before independence was restored. Under a law adopted in 2026, a stateless child born in Estonia gets Estonian citizenship if one stateless parent has lived here legally for at least five years and the other lives here on a residence permit. The question is whether children born and living in Estonia should be able to get citizenship more easily."
+    "et": "2020. aastal lihtsustati kodakondsuse saamist Eestis sündinud alaealistele, kelle vanemad või vanavanemad elasid Eestis enne taasiseseisvumist. Alates 1. jaanuarist 2027 saab Eestis sündinud kodakondsuseta laps Eesti kodakondsuse, kui üks kodakondsuseta vanem on elanud Eestis seaduslikult vähemalt viis aastat ja teine elab siin elamisloa alusel. Küsimus on selles, kas Eestis sündinud ja siin elavatel lastel peaks olema kodakondsust lihtsam saada.",
+    "en": "In 2020 citizenship was made easier to obtain for minors born in Estonia whose parents or grandparents lived here before independence was restored. From 1 January 2027 a stateless child born in Estonia gets Estonian citizenship if one stateless parent has lived here legally for at least five years and the other lives here on a residence permit. The question is whether children born and living in Estonia should be able to get citizenship more easily."
    },
    "ballots": [
     {
@@ -2778,8 +2785,8 @@
     }
    ],
    "context": {
-    "et": "2019.–2021. aastal arutati mitut eelnõud: valitsuse eelnõu lihtsustatud kodakondsuseks Eestis sündinud alaealistele, kelle vanemad või vanavanemad elasid Eestis enne taasiseseisvumist (võeti vastu 2020), ning SDE eelnõusid alaealiste kodakondsuse takistuste kaotamiseks (lükati tagasi). Valitsuse 2026. aasta eelnõu järgi saaks kodakondsuseta laps kodakondsuse, kui vanem on elanud Eestis seaduslikult vähemalt viis aastat; Isamaa ja EKRE ettepanek see tagasi lükata ei läinud läbi ja seadus võeti vastu novembris 2026 (60 poolt, 15 vastu). Sama seadus täpsustas ka kodakondsuse taotlemise ja äravõtmise tingimusi.",
-    "en": "Several bills were debated in 2019–2021: a government bill giving simplified citizenship to minors born in Estonia whose parents or grandparents lived here before independence was restored (passed 2020), and SDE bills removing obstacles for minors (rejected). Under the government's 2026 bill a stateless child would get citizenship if a parent has lived here legally for at least five years; an Isamaa/EKRE motion to reject it failed. The law was passed in November 2026 (60 for, 15 against). It also clarified the conditions for applying for and losing citizenship."
+    "et": "2019.–2021. aastal arutati mitut eelnõud: valitsuse eelnõu lihtsustatud kodakondsuseks Eestis sündinud alaealistele, kelle vanemad või vanavanemad elasid Eestis enne taasiseseisvumist (võeti vastu 2020), ning SDE eelnõusid alaealiste kodakondsuse takistuste kaotamiseks (lükati tagasi). Valitsuse 2026. aasta eelnõu järgi saab kodakondsuseta laps kodakondsuse, kui vanem on elanud Eestis seaduslikult vähemalt viis aastat; Isamaa ja EKRE ettepanek see tagasi lükata ei läinud läbi ja seadus võeti vastu novembris 2026 (60 poolt, 15 vastu). Sama seadus täpsustas ka kodakondsuse taotlemise ja äravõtmise tingimusi.",
+    "en": "Several bills were debated in 2019–2021: a government bill giving simplified citizenship to minors born in Estonia whose parents or grandparents lived here before independence was restored (passed 2020), and SDE bills removing obstacles for minors (rejected). Under the government's 2026 bill a stateless child gets citizenship if a parent has lived here legally for at least five years; an Isamaa/EKRE motion to reject it failed. The law was passed in November 2026 (60 for, 15 against). It also clarified the conditions for applying for and losing citizenship."
    },
    "variants": [
     {
@@ -2804,11 +2811,11 @@
    "topic": "migration",
    "axis": "migration",
    "pole": 1,
-   "et": "Korduvalt kuritegude eest karistatud inimestele ei tohiks anda Eesti kodakondsust.",
-   "en": "People repeatedly convicted of crimes should not be granted Estonian citizenship.",
+   "et": "Korduvalt tahtlike kuritegude eest karistatud inimesele ei tohiks Eesti kodakondsust anda ka erandina.",
+   "en": "People convicted of intentional crimes more than once should not get Estonian citizenship, even as an exception.",
    "info": {
-    "et": "Küsimus on selles, kas inimestele, keda on korduvalt karistatud tahtlike kuritegude eest, peaks olema keelatud Eesti kodakondsust anda või taastada.",
-    "en": "The question is whether people repeatedly convicted of intentional crimes should be barred from being granted or restoring Estonian citizenship."
+    "et": "Praegu ei anta kodakondsust inimesele, keda on korduvalt karistatud tahtlike kuritegude eest. Kui karistus on kustunud, võib valitsus siiski teha erandi, arvestades kuriteo asjaolusid ja inimest ennast. Küsimus on selles, kas erandi võimalus tuleks kaotada.",
+    "en": "At present citizenship is not given to a person convicted of intentional crimes more than once. Once the conviction has been expunged, the government may still make an exception, considering the circumstances and the person. The question is whether exceptions should be ruled out."
    },
    "ballots": [
     {
@@ -2827,24 +2834,24 @@
     }
    ],
    "context": {
-    "et": "Isamaa eelnõu oleks keelanud kodakondsuse andmise ja taastamise inimestele, keda on korduvalt karistatud tahtlike kuritegude eest. Eelnõu lükati tagasi.",
-    "en": "Isamaa's bill would have barred granting or restoring citizenship to people repeatedly convicted of intentional crimes. It was rejected."
+    "et": "Isamaa eelnõu oleks kaotanud võimaluse anda kodakondsus erandina inimesele, keda on korduvalt karistatud tahtlike kuritegude eest. Eelnõu lükati tagasi.",
+    "en": "Isamaa's bill would have ended the possibility of granting citizenship as an exception to people repeatedly convicted of intentional crimes. It was rejected."
    },
    "variants": [
     {
-     "et": "Ka korduvalt kuritegude eest karistatud inimesele võib anda Eesti kodakondsuse, kui ta täidab muud nõuded.",
-     "en": "Someone repeatedly convicted of crimes may still be granted Estonian citizenship if they meet the other requirements.",
+     "et": "Valitsus peaks saama erandina anda kodakondsuse ka korduvalt kuritegude eest karistatud inimesele, kui karistus on kustunud.",
+     "en": "The government should be able to grant citizenship as an exception to a repeat offender whose conviction has been expunged.",
      "flip": true
     }
    ],
    "means": {
     "yes": {
-     "et": "Korduvalt kuritegude eest karistatud inimene ei saa Eesti kodakondsust.",
-     "en": "People repeatedly convicted of crimes cannot become Estonian citizens."
+     "et": "Korduvalt karistatud inimene ei saa kodakondsust ka siis, kui karistus on kustunud.",
+     "en": "A repeat offender cannot get citizenship even after the conviction is expunged."
     },
     "no": {
-     "et": "Seda ei peaks automaatselt välistama.",
-     "en": "This should not automatically rule them out."
+     "et": "Valitsus võib teha erandi, nagu praegu.",
+     "en": "The government may make an exception, as now."
     }
    }
   },
@@ -2887,11 +2894,18 @@
      "date": "2025-04-15",
      "agree": "against",
      "note": "Taksojuhtide nõuete (sh keeleoskus) eelnõu tagasilükkamine (2025)"
+    },
+    {
+     "mark": 964,
+     "type": "REJ",
+     "date": "2026-11-12",
+     "agree": "against",
+     "note": "Taksojuhtide keelenõude eelnõu tagasilükkamine (2026)"
     }
    ],
    "context": {
-    "et": "Isamaa eelnõud oleksid kehtestanud keelenõuded platvormitöötajatele ja taksojuhtidele ning tugevdanud eesti keele kasutamist avalikus ruumis. Eelnõud lükati tagasi. 2025. aastal lükati tagasi ka Kalle Grünthali eelnõu, mis oleks muu hulgas nõudnud taksojuhtidelt vähemalt B1-tasemel eesti keele oskust.",
-    "en": "Isamaa's bills would have set language requirements for platform workers and taxi drivers and strengthened Estonian in public space. They were rejected. In 2025 a bill by Kalle Grünthal that would among other things have required taxi drivers to speak Estonian at B1 level was also rejected."
+    "et": "Isamaa eelnõud oleksid kehtestanud keelenõuded platvormitöötajatele ja taksojuhtidele ning tugevdanud eesti keele kasutamist avalikus ruumis. Eelnõud lükati tagasi. 2025. aastal lükati tagasi ka Kalle Grünthali eelnõu, mis oleks muu hulgas nõudnud taksojuhtidelt vähemalt B1-tasemel eesti keele oskust. Novembris 2026 lükati tagasi veel üks Isamaa eelnõu (36 poolt, 9 vastu).",
+    "en": "Isamaa's bills would have set language requirements for platform workers and taxi drivers and strengthened Estonian in public space. They were rejected. In 2025 a bill by Kalle Grünthal that would among other things have required taxi drivers to speak Estonian at B1 level was also rejected. Another Isamaa bill was rejected in November 2026 (36 for rejecting, 9 against)."
    },
    "variants": [
     {
@@ -2919,8 +2933,8 @@
    "et": "Keeleseaduse rikkumise eest peaksid trahvid olema suuremad.",
    "en": "Fines for breaking the Language Act should be higher.",
    "info": {
-    "et": "Keeleseadus nõuab eesti keele kasutamist näiteks teeninduses ja avalikus teabes. Küsimus on selles, kas selle rikkumise trahvid peaksid olema suuremad.",
-    "en": "The Language Act requires Estonian to be used e.g. in customer service and public information. The question is whether fines for breaking it should be higher."
+    "et": "Keeleseadus nõuab eesti keele kasutamist näiteks teeninduses ja avalikus teabes. 2026. aasta juulist tõusid ettevõtete suurimad trahvid 1300–3200 eurolt 10 000–15 000 eurole. Inimese suurim trahv on sõltuvalt rikkumisest 1600–2400 eurot. Küsimus on selles, kas rikkumise trahvid peaksid olema suuremad.",
+    "en": "The Language Act requires Estonian to be used e.g. in customer service and public information. In July 2026 the maximum fines for companies rose from €1,300–3,200 to €10,000–15,000. The maximum for a person is €1,600–2,400 depending on the offence. The question is whether fines for breaking it should be higher."
    },
    "ballots": [
     {
@@ -2950,11 +2964,18 @@
      "date": "2018-10-25",
      "agree": "against",
      "note": "Keeletrahvi ülemmäära tõstmise eelnõu tagasilükkamine (2018)"
+    },
+    {
+     "mark": 740,
+     "type": "FIN",
+     "date": "2026-06-17",
+     "agree": "for",
+     "note": "Keeleseaduse muutmine: ettevõtete trahvide tõstmine"
     }
    ],
    "context": {
-    "et": "EKRE liikmete (2023–2024) ja Isamaa liikmete (2018, 2021) eelnõud oleksid tõstnud keeleseaduse rikkumise trahve või sunniraha ülemmäära.",
-    "en": "Bills by EKRE MPs (2023–2024) and Isamaa MPs (2018, 2021) would have raised fines or the penalty payment cap for breaking the Language Act."
+    "et": "EKRE liikmete (2023–2024) ja Isamaa liikmete (2018, 2021) eelnõud oleksid tõstnud keeleseaduse rikkumise trahve või sunniraha ülemmäära. Valitsuse eelnõu, mis tõstis ettevõtete trahve, võeti vastu juunis 2026 (59 poolt, 0 vastu).",
+    "en": "Bills by EKRE MPs (2023–2024) and Isamaa MPs (2018, 2021) would have raised fines or the penalty payment cap for breaking the Language Act. A government bill raising fines for companies was passed in June 2026 (59 to 0)."
    },
    "variants": [
     {
@@ -3025,8 +3046,8 @@
    "et": "Eesti peaks rajama tuumajaama.",
    "en": "Estonia should build a nuclear power plant.",
    "info": {
-    "et": "Eestis pole tuumajaama. 2026. aastal loodi seadus, mis võimaldab tuumajaama rajada ja reguleerib selle ohutust, järelevalvet ja jäätmete käitlemist. Küsimus on selles, kas Eesti peaks tuumajaama ehitama.",
-    "en": "Estonia has no nuclear power plant. A 2026 law makes it possible to build one and regulates safety, oversight and waste. The question is whether Estonia should build one."
+    "et": "Eestis pole tuumajaama. 2026. aastal võeti vastu seadus (kehtib alates 1. jaanuarist 2027), mis võimaldab tuumajaama rajada ja reguleerib selle ohutust, järelevalvet ja jäätmete käitlemist. Küsimus on selles, kas Eesti peaks tuumajaama ehitama.",
+    "en": "Estonia has no nuclear power plant. A law adopted in 2026 (in force from 1 January 2027) makes it possible to build one and regulates safety, oversight and waste. The question is whether Estonia should build one."
    },
    "ballots": [
     {
@@ -3144,8 +3165,8 @@
     }
    ],
    "context": {
-    "et": "Seadustega koondati meretuuleparkide load üheks hoonestusloaks, viidi keskkonnamõju hindamise etapid paralleelseks, täpsustati tuulikute tasu kohalikele elanikele ja võeti üle ELi taastuvenergia direktiiv. EKRE tegi ettepaneku peatada kõik tuuleparkide planeeringud kuni uue infraheli mõõtmise metoodika kehtestamiseni. 2022. aastal seati seadusega eesmärk, et 2030. aastaks moodustab taastuvelekter vähemalt 100% elektri lõpptarbimisest. 2025. aastal lükati tagasi EKRE eelnõu lõpetada tuuleenergia toetused ja Isamaa eelnõu langetada taastuvenergia eesmärke. Detsembris 2026 võeti vastu seadus, mis lihtsustab tuule- ja päikeseparkide rajamist põlevkivi- ja turbakaevandusaladele.",
-    "en": "The laws merged offshore wind permits into one, ran environmental impact steps in parallel, set out wind farm payments to local residents and transposed the EU renewable energy directive. EKRE proposed freezing all wind farm planning until a new infrasound measurement method is set. In 2022 a law set the goal that renewable electricity should equal at least 100% of final electricity consumption by 2030. In 2025 an EKRE bill to end wind power subsidies and an Isamaa bill to lower renewable energy targets were rejected. In December 2026 a law was passed making it easier to build wind and solar parks on oil shale and peat extraction sites."
+    "et": "Seadustega koondati meretuuleparkide load üheks hoonestusloaks, viidi keskkonnamõju hindamise etapid paralleelseks, täpsustati tuulikute tasu kohalikele elanikele ja võeti üle ELi taastuvenergia direktiiv. EKRE tegi ettepaneku peatada kõik tuuleparkide planeeringud kuni uue infraheli mõõtmise metoodika kehtestamiseni. 2022. aastal seati seadusega eesmärk, et 2030. aastaks moodustab taastuvelekter vähemalt 100% elektri lõpptarbimisest. 2025. aastal lükati tagasi EKRE eelnõu lõpetada tuuleenergia toetused ja Isamaa eelnõu langetada taastuvenergia eesmärke. Detsembris 2026 võeti vastu seadus, mis lihtsustab tuule- ja päikeseparkide rajamist põlevkivi- ja turbakaevandusaladele. President ei olnud seda 20. detsembri 2026 seisuga veel välja kuulutanud.",
+    "en": "The laws merged offshore wind permits into one, ran environmental impact steps in parallel, set out wind farm payments to local residents and transposed the EU renewable energy directive. EKRE proposed freezing all wind farm planning until a new infrasound measurement method is set. In 2022 a law set the goal that renewable electricity should equal at least 100% of final electricity consumption by 2030. In 2025 an EKRE bill to end wind power subsidies and an Isamaa bill to lower renewable energy targets were rejected. In December 2026 a law was passed making it easier to build wind and solar parks on oil shale and peat extraction sites. As of 20 December 2026 the President had not yet promulgated it."
    },
    "variants": [
     {
@@ -3173,8 +3194,8 @@
    "et": "Eesti peaks jätkama põlevkivi kaevandamist ja kasutamist energeetikas.",
    "en": "Estonia should keep mining oil shale and using it for energy.",
    "info": {
-    "et": "Põlevkivi on Eestis kaevandatav maavara, mida kasutatakse elektri ja õli tootmiseks. 2024. aastal peatati uute põlevkivi kaevanduslubade menetlemine kuni 2026. aastani.",
-    "en": "Oil shale is a mineral mined in Estonia and used to produce electricity and oil. In 2024 new oil shale mining permits were put on hold until 2026."
+    "et": "Põlevkivi on Eestis kaevandatav maavara, mida kasutatakse elektri ja õli tootmiseks. Küsimus on selles, kas selle kaevandamist ja kasutamist energeetikas tuleks jätkata.",
+    "en": "Oil shale is a mineral mined in Estonia and used to produce electricity and oil. The question is whether mining it and using it for energy should continue."
    },
    "ballots": [
     {
@@ -3201,8 +3222,8 @@
     }
    ],
    "context": {
-    "et": "2024. aasta seadus peatas uute põlevkivi kaevandamislubade menetlused kuni 2026. aastani (erandid olemasolevate kaevanduste laiendamisele). Isamaa tegi 2023. aastal ettepaneku loobuda plaanist mitte avada uusi kaevandusi.",
-    "en": "A 2024 law paused new oil shale mining permits until 2026 (with exceptions for extending existing mines). In 2023 Isamaa proposed dropping the plan not to open new mines."
+    "et": "2024. aasta detsembris võttis Riigikogu vastu seaduse, mis oleks peatanud uute põlevkivi kaevanduslubade menetlemise kuni 2026. aastani (55 poolt, 21 vastu). President jättis selle välja kuulutamata, sest pidas seda ettevõtlusvabaduse ebaproportsionaalseks piiranguks, ja seadus ei jõustunud. Isamaa tegi 2023. aastal ettepaneku loobuda plaanist mitte avada uusi kaevandusi.",
+    "en": "In December 2024 the Riigikogu passed a law that would have paused new oil shale mining permits until 2026 (55 to 21). The President refused to promulgate it as a disproportionate limit on the freedom of enterprise, and it never took effect. In 2023 Isamaa proposed dropping the plan not to open new mines."
    },
    "variants": [
     {
@@ -3671,6 +3692,13 @@
      "date": "2026-03-11",
      "agree": "against",
      "note": "Riigikogu liikme palga eelnõu tagasilükkamine"
+    },
+    {
+     "mark": 943,
+     "type": "REJ",
+     "date": "2026-10-15",
+     "agree": "against",
+     "note": "Riigikogu liikmete palga sidumine osalemisega, eelnõu tagasilükkamine (2026)"
     }
    ],
    "context": {
@@ -3899,8 +3927,8 @@
    "et": "Kiiruskaamerate ees peaks alati olema hoiatusmärk.",
    "en": "There should always be a warning sign before speed cameras.",
    "info": {
-    "et": "Küsimus on selles, kas automaatse kiiruskontrolli (kiiruskaamera) ees peaks alati olema hoiatusmärk, et kiirust ei mõõdetaks varjatult.",
-    "en": "The question is whether there should always be a warning sign before automatic speed enforcement (speed cameras), so speed is never measured covertly."
+    "et": "Alates augustist 2026 peab politsei panema teisaldatava kiiruskaamera ette märgi: asulas 150–300 meetrit ja väljaspool asulat 300–500 meetrit enne kaamerat. Ilma märgita mõõdetud tulemus ei kehti. Küsimus on selles, kas kiiruskaamera ees peaks alati olema hoiatusmärk.",
+    "en": "Since August 2026 police must place a sign before a portable speed camera: 150–300 metres ahead in built-up areas and 300–500 metres elsewhere. A measurement made without the sign is invalid. The question is whether there should always be a warning sign before a speed camera."
    },
    "ballots": [
     {
@@ -3912,8 +3940,8 @@
     }
    ],
    "context": {
-    "et": "2026. aasta seadusega muudeti kohustuslikuks märk automaatse liiklusjärelevalve ala ees, et varjatud kiirusmõõtmist ei tehtaks.",
-    "en": "A 2026 law made a warning sign mandatory before automatic traffic enforcement zones, ending hidden speed checks."
+    "et": "2026. aasta seadusega muudeti kohustuslikuks märk teisaldatava automaatse kiiruskaamera ees, et kiirust ei mõõdetaks varjatult.",
+    "en": "A 2026 law made a sign mandatory before portable automatic speed cameras, so that speed is not measured covertly."
    },
    "variants": [
     {
@@ -3941,8 +3969,8 @@
    "et": "Kui politsei on kedagi salaja jälginud (nt pealt kuulanud), peaks inimesele sellest teatamata jätmise üle otsustama kohtunik, mitte prokurör.",
    "en": "If police have secretly watched someone (e.g. tapped their phone), a judge rather than a prosecutor should decide whether the person may be left uninformed.",
    "info": {
-    "et": "Jälitustoiming on salajane uurimistoiming, näiteks pealtkuulamine või varjatud jälgimine. Hiljem tuleb inimesele sellest teatada, kuid teatud juhtudel võib teatamata jätta. Praegu annab selleks loa prokurör. Küsimus on selles, kas loa peaks andma hoopis kohtunik (eeluurimiskohtunik), et inimese õigused oleksid paremini kaitstud.",
-    "en": "Surveillance is a covert investigative measure, such as wiretapping or secret observation. The person must be told afterwards, but in some cases this can be withheld. At present a prosecutor authorises that. The question is whether a judge (an investigating judge) should authorise it instead, to better protect people's rights."
+    "et": "Jälitustoiming on salajane uurimistoiming, näiteks pealtkuulamine või varjatud jälgimine. Hiljem tuleb inimesele sellest teatada, kuid teatud juhtudel võib teatamata jätta. Praegu annab selleks loa prokurör; kui teatamata jätmine kestab üle aasta, otsustab kohtunik. Küsimus on selles, kas loa peaks algusest peale andma kohtunik (eeluurimiskohtunik), et inimese õigused oleksid paremini kaitstud.",
+    "en": "Surveillance is a covert investigative measure, such as wiretapping or secret observation. The person must be told afterwards, but in some cases this can be withheld. At present a prosecutor authorises that; if it lasts more than a year, a judge decides. The question is whether a judge (an investigating judge) should authorise it from the start, to better protect people's rights."
    },
    "ballots": [
     {
@@ -4034,8 +4062,8 @@
    "et": "Koolis vaktsineerimiseks ei peaks lapsevanem enam kirjalikku nõusolekut andma (keeldumise võimalus jääb).",
    "en": "Parents should no longer need to give written consent for school vaccinations (they can still refuse).",
    "info": {
-    "et": "Koolis vaktsineeritakse lapsi. Varem pidi lapsevanem selleks andma kirjaliku nõusoleku; nüüd ei pea nõustuv vanem midagi esitama, kuid vaktsineerimisest saab endiselt keelduda.",
-    "en": "Children are vaccinated at school. Parents used to have to give written consent; now parents who agree need not submit anything, but can still refuse."
+    "et": "Praegu on lapse vaktsineerimiseks koolis vaja vanema kirjalikku nõusolekut. 2026. aastal vastu võetud seaduse järgi võib lapse alates 1. juulist 2027 vaktsineerida, kui vanemat on teavitatud ja ta ei ole kirjalikult keeldunud. Küsimus on selles, kas nii on õige.",
+    "en": "At present a parent's written consent is needed to vaccinate a child at school. Under a law adopted in 2026, from 1 July 2027 a child may be vaccinated if the parent has been informed and has not refused in writing. The question is whether this is right."
    },
    "ballots": [
     {
@@ -4054,8 +4082,8 @@
     }
    ],
    "context": {
-    "et": "2026. aasta nakkushaiguste seaduse järgi ei pea lapse koolis vaktsineerimisega nõustuv vanem enam kirjalikku nõusolekut andma; keelduda saab endiselt. Sama seadus kaotas toitlustustöötajate tervisetõendi nõude ja sätestas, et rangeid piiranguid võib rakendada üksnes eriti ohtliku nakkushaiguse korral.",
-    "en": "Under the 2026 infectious diseases law, parents who agree to school vaccination no longer need to give written consent; they can still refuse. The same law dropped health certificates for food workers and limited strict restrictions to especially dangerous diseases."
+    "et": "2026. aasta nakkushaiguste seaduse järgi ei pea lapse koolis vaktsineerimisega nõustuv vanem enam kirjalikku nõusolekut andma; keelduda saab endiselt. Muudatus kehtib alates 1. juulist 2027. Sama seadus kaotab 2028. aastast toitlustustöötajate tervisetõendi nõude ja sätestab, et rangeid piiranguid võib rakendada üksnes eriti ohtliku nakkushaiguse korral.",
+    "en": "Under the 2026 infectious diseases law, parents who agree to school vaccination no longer need to give written consent; they can still refuse. The change applies from 1 July 2027. From 2028 the same law drops health certificates for food workers and limits strict restrictions to especially dangerous diseases."
    },
    "variants": [
     {
@@ -4070,8 +4098,8 @@
      "en": "Parents need not give written consent for school vaccination but can refuse."
     },
     "no": {
-     "et": "Vanem peab andma kirjaliku nõusoleku.",
-     "en": "Parents must give written consent."
+     "et": "Vanem peab andma kirjaliku nõusoleku, nagu praegu.",
+     "en": "Parents must give written consent, as now."
     }
    }
   },
@@ -4306,8 +4334,8 @@
     "en": "Excise duty is a tax included in the price of alcohol. High excise makes alcohol more expensive; supporters of a cut say it pushes people to buy alcohol in Latvia (cross-border shopping)."
    },
    "context": {
-    "et": "Reformierakond tegi 2017.–2018. aastal kolm ettepanekut alkoholiaktsiisi alandamiseks; need lükati tagasi. 2019. aastal langetati Keskerakonna, EKRE ja Isamaa eelnõuga õlle, siidri ja kange alkoholi aktsiisi 25%. 2023. aastal tõstis valitsus alkoholi- ja tubakaaktsiisi (57 poolt, 35 vastu). 2024. aastal tõsteti alkoholi-, tubaka- ja bensiiniaktsiisi veelgi (57 poolt, 27 vastu).",
-    "en": "Reformierakond proposed cutting alcohol excise three times in 2017–2018; all were rejected. In 2019 a Keskerakond, EKRE and Isamaa bill cut excise on beer, cider and spirits by 25%. In 2023 the government raised alcohol and tobacco excise (57 to 35). In 2024 alcohol, tobacco and petrol excise were raised further (57 to 27)."
+    "et": "Reformierakond tegi 2017.–2018. aastal kolm ettepanekut alkoholiaktsiisi alandamiseks; need lükati tagasi. 2019. aastal langetati Keskerakonna, EKRE ja Isamaa eelnõuga õlle, siidri ja kange alkoholi aktsiisi 25%. 2023. aastal tõstis valitsus alkoholi- ja tubakaaktsiisi (57 poolt, 35 vastu). 2024. aastal tõsteti alkoholi-, tubaka- ja bensiiniaktsiisi veelgi (57 poolt, 27 vastu). Alates 1. jaanuarist 2027 on alkoholiaktsiis veel 5% kõrgem.",
+    "en": "Reformierakond proposed cutting alcohol excise three times in 2017–2018; all were rejected. In 2019 a Keskerakond, EKRE and Isamaa bill cut excise on beer, cider and spirits by 25%. In 2023 the government raised alcohol and tobacco excise (57 to 35). In 2024 alcohol, tobacco and petrol excise were raised further (57 to 27). From 1 January 2027 alcohol excise is a further 5% higher."
    },
    "ballots": [
     {
@@ -4442,8 +4470,8 @@
    "et": "Sünnijärgsetel Eesti kodanikel peaks olema lubatud omada ka teise riigi kodakondsust.",
    "en": "People who are Estonian citizens by birth should be allowed to hold another citizenship too.",
    "info": {
-    "et": "Praeguse seaduse järgi peab inimene, kes on alaealisena saanud nii Eesti kui ka mõne muu riigi kodakondsuse, täisealiseks saades ühest neist loobuma.",
-    "en": "Under current law, someone who got both Estonian and another citizenship as a minor must give one of them up after coming of age."
+    "et": "Praeguse seaduse järgi peab inimene, kes on alaealisena saanud nii Eesti kui ka mõne muu riigi kodakondsuse, kolme aasta jooksul pärast 18-aastaseks saamist ühest neist loobuma.",
+    "en": "Under current law, someone who got both Estonian and another citizenship as a minor must give one of them up within three years of turning 18."
    },
    "context": {
     "et": "Reformierakond esitas 2018. ja 2019. aastal eelnõud mitmikkodakondsuse lubamiseks sünnijärgsetele Eesti kodanikele; need lükati tagasi.",
@@ -5003,20 +5031,20 @@
    "topic": "migration",
    "axis": "migration",
    "pole": 1,
-   "et": "Eesti peaks kiirkorras ehitama Kagu-Eesti piirile füüsilise tõkke, et takistada ebaseaduslikku rännet.",
-   "en": "Estonia should urgently build a physical barrier on its south-eastern border to stop illegal migration.",
+   "et": "Kagu-Eesti piiril Venemaaga peaks olema füüsiline tõke (nt tara), et takistada ebaseaduslikku rännet.",
+   "en": "There should be a physical barrier (e.g. a fence) on the south-eastern border with Russia to stop illegal migration.",
    "info": {
-    "et": "Eesti piir Venemaaga (ajutine kontrolljoon) on ühtlasi ELi välispiir. 2021. aastal hakkas Valgevene piiri kaudu saabuma palju ebaseaduslikke sisserändajaid Leetu, Lätti ja Poolasse. Riigikogus tehti ettepanek ehitada kiirkorras füüsiline tõke Kagu-Eestis ajutisele kontrolljoonele ja näha selleks raha ette riigieelarves.",
-    "en": "Estonia's border with Russia (the temporary control line) is also the EU's external border. In 2021 many illegal migrants began arriving in Lithuania, Latvia and Poland via the Belarusian border. A proposal was made in the Riigikogu to urgently build a physical barrier on the temporary control line in south-eastern Estonia and fund it in the state budget."
+    "et": "Eesti piir Venemaaga (ajutine kontrolljoon) on ühtlasi ELi välispiir. 2021. aastal, kui Valgevene kaudu saabus Leetu, Lätti ja Poolasse palju ebaseaduslikke sisserändajaid, tehti Riigikogus ettepanek ehitada Kagu-Eestisse kiirkorras füüsiline tõke. Piiri väljaehitamine lõpetati 2026. aasta detsembris: osas lõikudes on tara, osas seiremastid. Küsimus on selles, kas tõke on vajalik.",
+    "en": "Estonia's border with Russia (the temporary control line) is also the EU's external border. In 2021, when many illegal migrants reached Lithuania, Latvia and Poland through Belarus, a proposal was made in the Riigikogu to build a physical barrier in south-eastern Estonia quickly. Building up the border was completed in December 2026: some sections have a fence, others surveillance masts. The question is whether a barrier is needed."
    },
    "means": {
     "yes": {
-     "et": "Kagu-Eesti piirile ehitatakse kiiresti füüsiline tõke.",
-     "en": "A physical barrier is built quickly on the south-eastern border."
+     "et": "Kagu-Eesti piiril on füüsiline tõke, näiteks tara.",
+     "en": "There is a physical barrier, such as a fence, on the south-eastern border."
     },
     "no": {
-     "et": "Sellist kiirkorras tõket ei ole vaja.",
-     "en": "No such urgent barrier is needed."
+     "et": "Füüsilist tõket ei ole vaja.",
+     "en": "No physical barrier is needed."
     }
    },
    "context": {
@@ -5025,9 +5053,9 @@
    },
    "variants": [
     {
-     "et": "Kagu-Eesti piirile tuleks kiiresti rajada füüsiline tõke ebaseadusliku rände vastu.",
-     "en": "A physical barrier against illegal migration should be built quickly on the south-eastern border.",
-     "flip": false
+     "et": "Kagu-Eesti piiril Venemaaga ei ole füüsilist tõket vaja, piisab seirest.",
+     "en": "No physical barrier is needed on the south-eastern border with Russia; surveillance is enough.",
+     "flip": true
     }
    ],
    "ballots": [
@@ -5062,8 +5090,8 @@
     }
    },
    "context": {
-    "et": "SDE fraktsioon tegi 2021. ja 2022. aastal ettepanekud vabastada tarbijad ajutiselt taastuvenergiatasust ning kaitsta inimesi kõrgete arvete eest; Riigikogu andmetel jäid need vastu võtmata. Isamaa fraktsiooni 2022. aasta eelnõu langetada energia käibemaksu lükati tagasi (42 poolt, 27 vastu). SDE fraktsiooni 2026. aasta eelnõu langetada soojusenergia käibemaksu 9%-le lükati tagasi.",
-    "en": "In 2021 and 2022 the SDE faction proposed temporarily freeing consumers from the renewable energy fee and protecting people from high bills; according to the Riigikogu they were not adopted. Isamaa's 2022 bill to cut VAT on energy was rejected (42 for, 27 against). A 2026 SDE faction bill to cut VAT on heat to 9% was rejected."
+    "et": "SDE fraktsioon tegi 2021. ja 2022. aastal ettepanekud vabastada tarbijad ajutiselt taastuvenergiatasust ning kaitsta inimesi kõrgete arvete eest; Riigikogu andmetel jäid need vastu võtmata. Isamaa fraktsiooni 2022. aasta eelnõu langetada energia käibemaksu lükati tagasi (42 poolt, 27 vastu). SDE fraktsiooni 2026. aasta eelnõu langetada soojusenergia käibemaksu 9%-le lükati tagasi. Novembris 2026 lükati tagasi Isamaa eelnõu langetada maagaasi käibemaks ajutiselt 13%-le (37 poolt, 6 vastu).",
+    "en": "In 2021 and 2022 the SDE faction proposed temporarily freeing consumers from the renewable energy fee and protecting people from high bills; according to the Riigikogu they were not adopted. Isamaa's 2022 bill to cut VAT on energy was rejected (42 for, 27 against). A 2026 SDE faction bill to cut VAT on heat to 9% was rejected. In November 2026 an Isamaa bill to cut VAT on natural gas temporarily to 13% was rejected (37 for rejecting, 6 against)."
    },
    "variants": [
     {
@@ -5100,6 +5128,13 @@
      "date": "2026-04-15",
      "agree": "against",
      "note": "Soojusenergia käibemaksu langetamise eelnõu tagasilükkamine"
+    },
+    {
+     "mark": 1021,
+     "type": "REJ",
+     "date": "2026-11-19",
+     "agree": "against",
+     "note": "Maagaasi käibemaksu ajutise langetamise eelnõu tagasilükkamine (2026)"
     }
    ]
   },
@@ -5601,13 +5636,13 @@
    "et": "Kõigile peaks kehtima ühesugune maksuvaba tulu, sõltumata sissetuleku suurusest.",
    "en": "Everyone should have the same tax-free allowance, regardless of income.",
    "info": {
-    "et": "Maksuvaba tulu on sissetuleku osa, millelt tulumaksu ei maksta. 2020. aastal sõltus maksuvaba tulu suurus inimese aastatulust. 2020. aasta eelnõu oleks taastanud lihtsa süsteemi, kus kõigile kehtib ühesugune maksuvaba tulu (500 eurot kuus) ja üks tulumaksumäär.",
-    "en": "The tax-free allowance is the part of income on which no income tax is paid. In 2020 its size depended on a person's annual income. A 2020 bill would have restored a simple system with the same tax-free allowance for everyone (€500 a month) and a single income tax rate."
+    "et": "Maksuvaba tulu on sissetuleku osa, millelt tulumaksu ei maksta. Varem kahanes see sissetuleku kasvades. Alates 2026. aastast on see kõigile ühesugune: 700 eurot kuus (vanaduspensioniealistel 776 eurot). Küsimus on selles, kas nii peaks jääma.",
+    "en": "The tax-free allowance is the part of income on which no income tax is paid. It used to shrink as income rose. Since 2026 it has been the same for everyone: €700 a month (€776 for people of old-age pension age). The question is whether it should stay that way."
    },
    "means": {
     "yes": {
-     "et": "Maksuvaba tulu on kõigile ühesugune.",
-     "en": "The tax-free allowance is the same for everyone."
+     "et": "Maksuvaba tulu on kõigile ühesugune, nagu praegu.",
+     "en": "The tax-free allowance is the same for everyone, as now."
     },
     "no": {
      "et": "Väiksema sissetulekuga inimestel on suurem maksuvaba tulu.",
@@ -5615,8 +5650,8 @@
     }
    },
    "context": {
-    "et": "Reformierakonna fraktsiooni 2020. aasta eelnõu; ettepanek see tagasi lükata võeti vastu 53 poolt- ja 31 vastuhäälega.",
-    "en": "A 2020 bill by the Reform faction; a motion to reject it passed 53 to 31."
+    "et": "Reformierakonna fraktsiooni 2020. aasta eelnõu oleks kehtestanud kõigile ühesuguse maksuvaba tulu (500 eurot kuus); ettepanek see tagasi lükata võeti vastu 53 poolt- ja 31 vastuhäälega.",
+    "en": "A 2020 bill by the Reform faction would have set the same tax-free allowance for everyone (€500 a month); a motion to reject it passed 53 to 31."
    },
    "variants": [
     {
@@ -5643,8 +5678,8 @@
    "et": "Maksuvaba tulu tuleks tõsta alampalga suuruseks.",
    "en": "The tax-free allowance should be raised to the level of the minimum wage.",
    "info": {
-    "et": "Maksuvaba tulu on sissetuleku osa, millelt tulumaksu ei maksta. 2021. ja 2022. aastal tehti ettepanek tõsta see alampalga tasemele (654 eurot kuus), et parandada madalapalgaliste toimetulekut ja suurendada motivatsiooni töötada.",
-    "en": "The tax-free allowance is the part of income on which no income tax is paid. In 2021 and 2022 it was proposed to raise it to the minimum wage (€654 a month) to help low earners and make work more worthwhile."
+    "et": "Maksuvaba tulu on sissetuleku osa, millelt tulumaksu ei maksta. 2021. ja 2022. aastal tehti ettepanek tõsta see alampalga tasemele (654 eurot kuus), et parandada madalapalgaliste toimetulekut ja suurendada motivatsiooni töötada. Alates 2026. aastast on maksuvaba tulu 700 eurot kuus.",
+    "en": "The tax-free allowance is the part of income on which no income tax is paid. In 2021 and 2022 it was proposed to raise it to the minimum wage (€654 a month) to help low earners and make work more worthwhile. Since 2026 the tax-free allowance has been €700 a month."
    },
    "means": {
     "yes": {
@@ -5699,8 +5734,8 @@
    "et": "Haige töötaja peaks saama hüvitist juba esimestest haiguspäevadest.",
    "en": "Sick workers should receive sick pay from the first days of illness.",
    "info": {
-    "et": "Haigushüvitis on raha, mida haige töötaja saab palga asemel. Kord on aastate jooksul muutunud: 2020. aastal maksis Haigekassa hüvitist alates üheksandast haiguspäevast; hilisema ajutise korra järgi kandis töötaja ise ainult esimese päeva, tööandja maksis 2.–5. päeva ja Haigekassa alates kuuendast päevast. Ettepanekutega sooviti hüvitada ka esimesi päevi, näiteks jätta ajutine kord alaliseks või maksta COVID-19 korral 100% alates esimesest päevast. Pooldajate sõnul aitaks see, et haigena tööle ei mindaks.",
-    "en": "Sick pay is money a sick worker receives instead of wages. The rules have changed over the years: in 2020 the Health Insurance Fund paid from the ninth day of illness; under later temporary rules the worker bore only the first day, the employer paid days 2–5 and the Fund paid from day 6. Proposals sought to cover the first days too, e.g. by making the temporary rules permanent or paying 100% from day one for COVID-19. Supporters said this would stop people going to work sick."
+    "et": "Haigushüvitis on raha, mida haige töötaja saab palga asemel. Praegu ei saa esimese kolme haiguspäeva eest midagi, 4.–8. päeva eest maksab tööandja ja alates 9. päevast Tervisekassa 70% palgast. Vahepeal kehtinud ajutise korra järgi jäi hüvitiseta ainult esimene päev. Pooldajate sõnul aitaks varasem hüvitamine, et haigena tööle ei mindaks.",
+    "en": "Sick pay is money a sick worker receives instead of wages. At present nothing is paid for the first three days of illness, the employer pays for days 4–8 and the Health Insurance Fund pays 70% of wages from day 9. Under earlier temporary rules only the first day went unpaid. Supporters say paying sooner would stop people going to work sick."
    },
    "means": {
     "yes": {
@@ -5769,8 +5804,8 @@
    "et": "Kodulaenu intresse peaks saama maksustatavast tulust maha arvata.",
    "en": "Mortgage interest should be deductible from taxable income.",
    "info": {
-    "et": "Eluasemelaenu intresse sai maksustatavast tulust maha arvata, mis vähendas kodulaenu võtnud inimeste tulumaksu. Valitsuse 2021. aasta eelnõu oleks selle maksusoodustuse kaotanud alates 2022. aasta tulust. Eelnõu läbis esimese lugemise, kuid seadusena seda vastu ei võetud.",
-    "en": "Mortgage interest could be deducted from taxable income, lowering income tax for people with a home loan. A 2021 government bill would have abolished this tax break from 2022 income. It passed first reading but was never adopted."
+    "et": "Varem sai eluasemelaenu intresse maksustatavast tulust maha arvata, mis vähendas kodulaenu võtnud inimeste tulumaksu. Alates 2024. aastast seda soodustust enam ei ole. Küsimus on selles, kas intresse peaks saama maha arvata.",
+    "en": "Mortgage interest used to be deductible from taxable income, which lowered income tax for people with a home loan. Since 2024 this tax break no longer exists. The question is whether interest should be deductible."
    },
    "means": {
     "yes": {
@@ -5778,18 +5813,18 @@
      "en": "Mortgage interest reduces income tax."
     },
     "no": {
-     "et": "See maksusoodustus kaotatakse.",
-     "en": "This tax break is abolished."
+     "et": "Intressid tulumaksu ei vähenda, nagu praegu.",
+     "en": "Interest does not reduce income tax, as now."
     }
    },
    "context": {
-    "et": "Vabariigi Valitsuse 2021. aasta eelnõu; ettepanek see tagasi lükata (20 poolt, 42 vastu) ei läinud läbi, kuid seadusena eelnõu vastu ei võetud.",
-    "en": "A 2021 government bill; a motion to reject it (20 for, 42 against) failed, but the bill was never adopted."
+    "et": "Vabariigi Valitsuse 2021. aasta eelnõu oleks soodustuse kaotanud; ettepanek see tagasi lükata (20 poolt, 42 vastu) ei läinud läbi, kuid seadusena eelnõu vastu ei võetud. Soodustus kaotati hiljem, alates 2024. aastast.",
+    "en": "A 2021 government bill would have abolished the tax break; a motion to reject it (20 for, 42 against) failed, but the bill was never adopted. The tax break was abolished later, from 2024."
    },
    "variants": [
     {
-     "et": "Kodulaenu intresside maksusoodustus tuleks kaotada.",
-     "en": "The tax break on mortgage interest should be abolished.",
+     "et": "Kodulaenu intressid ei peaks vähendama inimese tulumaksu.",
+     "en": "Mortgage interest should not reduce a person's income tax.",
      "flip": true
     }
    ],
@@ -5853,8 +5888,8 @@
    "et": "Erakondade rahastamise järelevalvet tuleks tugevdada ja rikkumiste eest selgemalt karistada.",
    "en": "Oversight of party financing should be strengthened, with clearer penalties for violations.",
    "info": {
-    "et": "Erakondade rahastamist kontrollib erakondade rahastamise järelevalve komisjon (ERJK). 2021. aasta eelnõu oleks täpsustanud ERJK õigusi, muutnud rikkumiste eest rakendatavad sanktsioonid selgemaks ja suurendanud ERJK eelarvet. Eelnõu läbis esimese lugemise, kuid seadusena seda vastu ei võetud.",
-    "en": "Party financing is supervised by the Political Party Funding Supervision Committee (ERJK). A 2021 bill would have clarified its powers, made penalties for violations clearer and increased its budget. It passed first reading but was never adopted."
+    "et": "Erakondade rahastamist kontrollib erakondade rahastamise järelevalve komisjon (ERJK). 2021. aasta eelnõu oleks täpsustanud ERJK õigusi, muutnud rikkumiste eest rakendatavad sanktsioonid selgemaks ja suurendanud ERJK eelarvet. Eelnõu läbis esimese lugemise, kuid seadusena seda vastu ei võetud. 2026. aastal võeti vastu teine seadus, mis laiendas ERJK uurimisõigusi.",
+    "en": "Party financing is supervised by the Political Party Funding Supervision Committee (ERJK). A 2021 bill would have clarified its powers, made penalties for violations clearer and increased its budget. It passed first reading but was never adopted. In 2026 a different law was adopted that extended the committee's investigative powers."
    },
    "means": {
     "yes": {
@@ -6637,8 +6672,8 @@
    "et": "Koerte püsiv ketis pidamine peaks olema keelatud.",
    "en": "Keeping dogs permanently on a chain should be banned.",
    "info": {
-    "et": "2026. aastal vastu võetud seadus keelab koerte püsiva ketis pidamise alates 1. jaanuarist 2027. Kes on seni oma koera ketis pidanud ega saa teda turvaliselt vabaks lasta, võib nii jätkata kuni 2032. aastani.",
-    "en": "A law adopted in 2026 bans keeping dogs permanently on a chain from 1 January 2027. Owners who have kept their dog on a chain and cannot safely let it loose may continue until 2032."
+    "et": "2026. aastal vastu võetud seadus keelab alates 1. jaanuarist 2027 koera ketis pidada. Ajutiselt võib koera ketti panna näiteks turvalisuse tõttu või üritusel. Varem ketis peetud koera, kes võib lahti lastuna olla ohtlik, võib ketis pidada kuni 2032. aasta alguseni.",
+    "en": "A law adopted in 2026 bans keeping dogs on a chain from 1 January 2027. A dog may be chained temporarily, e.g. for safety or at an event. Dogs that have lived on a chain and could be dangerous if let loose may be kept on one until the start of 2032."
    },
    "means": {
     "yes": {
@@ -6679,8 +6714,8 @@
    "et": "Koerte ja kasside kiibistamine ning registreerimine peaks olema kohustuslik.",
    "en": "Microchipping and registering dogs and cats should be mandatory.",
    "info": {
-    "et": "2026. aastal vastu võetud seadus muudab koerte, kasside ja valgetuhkrute kiibistamise ja ühtsesse registrisse kandmise kohustuslikuks. Nii leiab kadunud looma omaniku kiiremini; omanikule lisandub kiibistamise kulu ja 12-eurone riigilõiv.",
-    "en": "A law adopted in 2026 makes it mandatory to microchip dogs, cats and ferrets and enter them in a single register. This helps find a lost animal's owner faster; the owner pays for the chip and a 12-euro state fee."
+    "et": "2026. aastal vastu võetud seadus muudab alates 1. juunist 2027 koerte, kasside ja valgetuhkrute kiibistamise ja ühtsesse registrisse kandmise kohustuslikuks. Nii leiab kadunud looma omaniku kiiremini; omanikule lisandub kiibistamise kulu ja 12-eurone riigilõiv.",
+    "en": "A law adopted in 2026 makes it mandatory from 1 June 2027 to microchip dogs, cats and ferrets and enter them in a single register. This helps find a lost animal's owner faster; the owner pays for the chip and a 12-euro state fee."
    },
    "means": {
     "yes": {
@@ -6763,8 +6798,8 @@
    "et": "Jalgratta ja kergliikuriga sõites peaks kiiver olema kõigile kohustuslik.",
    "en": "Helmets should be mandatory for everyone riding a bicycle or an e-scooter.",
    "info": {
-    "et": "Küsimus on selles, kas teel jalgratta, kergliikuri (nt elektritõukeratta) või pisimopeediga sõites peaks kinnirihmatud kiivrit kandma iga sõitja, olenemata vanusest.",
-    "en": "The question is whether everyone riding a bicycle, a light personal vehicle (e.g. an e-scooter) or a mini-moped on the road should have to wear a fastened helmet, whatever their age."
+    "et": "Küsimus on selles, kas teel jalgratta, kergliikuri (nt elektritõukeratta) või pisimopeediga sõites peaks kinnirihmatud kiivrit kandma iga sõitja, olenemata vanusest. Praegu on kiiver kohustuslik alla 16-aastastele.",
+    "en": "The question is whether everyone riding a bicycle, a light personal vehicle (e.g. an e-scooter) or a mini-moped on the road should have to wear a fastened helmet, whatever their age. At present helmets are mandatory for under-16s."
    },
    "means": {
     "yes": {
@@ -6805,8 +6840,8 @@
    "et": "Maksuamet peaks saama maksude kontrollimisel nõuda pankadelt pangasaladusega kaitstud teavet.",
    "en": "When checking taxes, the tax authority should be able to demand information protected by banking secrecy from banks.",
    "info": {
-    "et": "2026. aastal vastu võetud seadus sätestab sõnaselgelt, et Maksu- ja Tolliamet võib maksumenetluses nõuda teavet ka pankadelt, sealhulgas pangasaladust. Seadus täpsustab ka, milliseid kontoandmeid amet küsida võib.",
-    "en": "A law adopted in 2026 states explicitly that the Tax and Customs Board may demand information from banks in tax proceedings, including information covered by banking secrecy. It also specifies which account data the authority may ask for."
+    "et": "2026. aastal vastu võetud seadus sätestab sõnaselgelt, et Maksu- ja Tolliamet võib maksumenetluses nõuda teavet ka pankadelt, sealhulgas pangasaladust. Seadus täpsustab ka, milliseid kontoandmeid amet küsida võib. Üldjuhul peab amet enne pöörduma maksumaksja enda poole. Seadus kehtib alates 1. detsembrist 2026.",
+    "en": "A law adopted in 2026 states explicitly that the Tax and Customs Board may demand information from banks in tax proceedings, including information covered by banking secrecy. It also specifies which account data the authority may ask for. As a rule, the authority must ask the taxpayer first. The law has been in force since 1 December 2026."
    },
    "means": {
     "yes": {
@@ -6861,8 +6896,8 @@
     }
    },
    "context": {
-    "et": "SDE fraktsiooni ja mitme saadiku eelnõu lükati detsembris 2026 tagasi (35 poolt, 14 vastu).",
-    "en": "A draft resolution by the SDE group and several MPs was rejected in December 2026 (35 for rejecting, 14 against)."
+    "et": "SDE fraktsiooni ja mitme saadiku eelnõu lükati detsembris 2026 tagasi (35 poolt, 14 vastu). Esimene samasugune SDE eelnõu lükati tagasi septembris 2026 (48 poolt, 41 vastu).",
+    "en": "A draft resolution by the SDE group and several MPs was rejected in December 2026 (35 for rejecting, 14 against). A first similar SDE draft was rejected in September 2026 (48 for rejecting, 41 against)."
    },
    "variants": [
     {
@@ -6878,6 +6913,13 @@
      "date": "2026-12-09",
      "agree": "against",
      "note": "Kaitsevaldkonna uurimiskomisjoni eelnõu tagasilükkamine"
+    },
+    {
+     "mark": 985,
+     "type": "REJ",
+     "date": "2026-09-23",
+     "agree": "against",
+     "note": "Uurimiskomisjoni moodustamise eelnõu tagasilükkamine (september 2026)"
     }
    ]
   }
