@@ -1225,7 +1225,9 @@ function renderMethod() {
 // ---------- wiring ----------
 
 async function init() {
-  D = await (await fetch("data.json?v=11")).json();
+  const response = await fetch("data.json?v=11");
+  if (!response.ok) throw new Error(`data.json: ${response.status}`);
+  D = await response.json();
   computePositions();
   const saved = store.get("hk-state");
   // older saved tests had no wording variants (= main wording) and starred topics instead of priorities
@@ -1297,4 +1299,9 @@ async function init() {
 
   applyLang();
 }
-init();
+init().catch(err => {
+  console.error(err);
+  if (D) return; // the data is here, so the page is usable: do not replace it
+  $("#introPill").textContent = "Andmeid ei õnnestunud laadida / Could not load the data";
+  $("#modes").innerHTML = `<button class="primary" onclick="location.reload()">Proovi uuesti / Try again</button>`;
+});
