@@ -121,7 +121,7 @@ const T = {
     totals: t => `poolt ${t.for}, vastu ${t.against}${t.neutral ? `, erapooletu ${t.neutral}` : ""}`,
     status: "Menetluse seis",
     billLink: "Eelnõu Riigikogu lehel",
-    agree: "poolt", disagree: "vastu", mixed: "lõhenenud", satOut: "enamik ei hääletanud", noData: "andmed puuduvad",
+    agree: "poolt", disagree: "vastu", mixed: "lõhenenud", noSide: "ei poolt ega vastu", satOut: "enamik ei hääletanud", noData: "andmed puuduvad",
     ind: "fraktsioonitu", noParty: "erakonnatu",
     dec: { POOLT: "poolt", VASTU: "vastu", ERAPOOLETU: "erapooletu", EI_HAALETANUD: "ei hääletanud", PUUDUB: "puudus" },
     yourAnswer: "Sina", theirPos: "Hääletas",
@@ -255,7 +255,7 @@ const T = {
     totals: t => `for ${t.for}, against ${t.against}${t.neutral ? `, abstain ${t.neutral}` : ""}`,
     status: "Status",
     billLink: "Bill on riigikogu.ee",
-    agree: "for", disagree: "against", mixed: "split", satOut: "mostly did not vote", noData: "no data",
+    agree: "for", disagree: "against", mixed: "split", noSide: "neither for nor against", satOut: "mostly did not vote", noData: "no data",
     ind: "non-affiliated", noParty: "no party",
     dec: { POOLT: "for", VASTU: "against", ERAPOOLETU: "abstain", EI_HAALETANUD: "did not vote", PUUDUB: "absent" },
     yourAnswer: "You", theirPos: "Voted",
@@ -1080,11 +1080,12 @@ function answerLabel(a) { return a == null ? t("skipped") : t("answers")[ANSWER_
 // Rows compare in the direction of the wording the person saw.
 // own(id) is false where a person has no vote and their party's position stands in: those rows come last
 // and are labelled as the party's
-function comparisonRows(posOf, detailOf, own = () => true) {
+function comparisonRows(posOf, detailOf, own = () => true, person = false) {
   const ids = S.qset.filter(id => S.answers[id] != null);
   return [...ids.filter(own), ...ids.filter(id => !own(id))].map(id => {
     const q = Qby(id), a = S.answers[id], p = shown(id, posOf(id));
-    const [lbl, cls] = posLabel(p, null);
+    let [lbl, cls] = posLabel(p, null);
+    if (person && own(id) && cls === "pos-mixed") lbl = t("noSide"); // one person cannot be "split"
     const diff = p == null ? null : Math.abs(a - p);
     const rowCls = diff == null ? "" : diff <= 0.5 ? "match" : diff >= 1.25 ? "clash" : "";
     return `<div class="cmp ${rowCls}">
@@ -1113,7 +1114,7 @@ function openMP(uuid) {
     comparisonRows(personPos(uuid, code), q => D.mpPos[q.id][uuid] == null ? t("filled") : q.ballots.map(b => {
       const x = D.ballots[b.uuid], v = x.votes[uuid];
       return `${x.date} ${esc(x.note || x.title)}: <b>${v ? t("dec")[v[0]] || v[0] : t("dec").PUUDUB}</b>`;
-    }).join(" · "), id => D.mpPos[id][uuid] != null), code && D.parties[code] ? D.parties[code].color : "");
+    }).join(" · "), id => D.mpPos[id][uuid] != null, true), code && D.parties[code] ? D.parties[code].color : "");
 }
 
 function openParty(code) {

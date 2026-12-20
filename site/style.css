@@ -151,7 +151,7 @@ h2 { font: 600 22px/1.25 var(--serif); margin: 32px 0 12px; }
 /* ---------- results ---------- */
 .result-hero .kicker { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
 .hero-top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 2px 0 8px; }
-.hero-top h1 { margin: 0; font-size: clamp(26px, 5.5vw, 38px); }
+.hero-top h1 { margin: 0; font-size: clamp(26px, 5vw, 34px); }
 .hero-top .pdot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; margin-right: 10px; vertical-align: 0.15em; }
 .hero-top .big { margin-left: auto; font: 700 clamp(28px, 6vw, 40px)/1 var(--serif); font-variant-numeric: tabular-nums; }
 .callout { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--surface-2); border-radius: var(--radius); padding: 12px 14px; margin-top: 12px; }
