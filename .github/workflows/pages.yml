@@ -30,8 +30,8 @@ jobs:
       - name: Stamp file versions
         run: |
           v="${GITHUB_SHA::8}"
-          sed -i -E "s/\?v=[0-9a-z]+/?v=$v/g" site/index.html site/app.js
-          grep -c "?v=$v" site/index.html site/app.js
+          sed -i -E "s/\?v=[0-9a-z]+/?v=$v/g" site/index.html site/app.js site/ulevaade.html
+          grep -c "?v=$v" site/index.html site/app.js site/ulevaade.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site

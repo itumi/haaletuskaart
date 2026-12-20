@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hääletuskaart – väidete ülevaatus</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=11">
+<style>
+  main { padding-bottom: 110px; }
+  .rv { margin: 14px 0; padding: 18px 20px; }
+  .rv .w { font: 600 18px/1.35 var(--serif); margin: 10px 0 0; }
+  .rv .or { font-size: 13px; color: var(--muted); margin: 8px 0 -4px; }
+  .rv details { margin-top: 12px; font-size: 14px; color: var(--muted); }
+  .rv summary { cursor: pointer; color: var(--accent); }
+  .marks { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .marks button { background: none; border: 1px solid var(--line); border-radius: 99px; padding: 8px 14px; font-size: 14px; }
+  .marks button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  textarea { width: 100%; margin-top: 10px; padding: 10px 12px; font: inherit; font-size: 16px; color: inherit; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; resize: vertical; }
+  .bar { position: fixed; inset: auto 0 0 0; background: var(--surface); border-top: 1px solid var(--line); }
+  .bar div { max-width: 760px; margin: 0 auto; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .bar .primary:disabled { opacity: .45; cursor: default; }
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="./"><span class="logo" aria-hidden="true"></span>Hääletuskaart</a></header>
+<main>
+  <h1>Kas väited on erapooletud?</h1>
+  <p class="lede">Loe väiteid ja märgi need, mis kallutavad ühele poole, on raskesti mõistetavad või sisaldavad viga. Kui väide on korras, ära tee midagi.</p>
+  <p class="fine">Väidete järjekord on igaühel erinev, nii et loe nii palju, kui jõuad. Igal väitel on kaks sõnastust, millest test näitab juhuslikult ühte. Märkused jäävad ainult sinu brauserisse. Kui oled valmis, kopeeri need ja saada inimesele, kellelt lingi said.</p>
+  <div id="list"><p class="fine">Laen väiteid …</p></div>
+</main>
+<div class="bar"><div><span id="count" aria-live="polite"></span><button class="primary" id="copy" disabled>Kopeeri märkused</button></div></div>
+<dialog id="out" class="card" style="width:min(560px,92vw)"><p>Kopeerimine ei õnnestunud. Vali tekst ja kopeeri see ise.</p><textarea id="outText" rows="12" readonly></textarea><p><button class="ghost" onclick="this.closest('dialog').close()">Sulge</button></p></dialog>
+<script>
+const MARKS = { slant: "Kallutatud", unclear: "Raske mõista", wrong: "Faktiviga" };
+const KEY = "hk-review";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let R = { order: null, notes: {} }, Q = [];
+try { R = { ...R, ...JSON.parse(localStorage.getItem(KEY)) }; } catch { }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(R)); } catch { } count(); };
+const noted = () => Q.filter(q => R.notes[q.id]?.marks.length);
+function count() {
+  const n = noted().length;
+  $("#count").textContent = n ? `Märgitud väiteid: ${n}` : "Midagi pole veel märgitud";
+  $("#copy").disabled = !n;
+}
+function report() {
+  return "Hääletuskaardi väidete ülevaatus\n\n" + noted().map(q => {
+    const n = R.notes[q.id];
+    return `[${q.id}] ${q.et}\n→ ${n.marks.map(m => MARKS[m]).join(", ")}${n.text.trim() ? `: ${n.text.trim()}` : ""}`;
+  }).join("\n\n");
+}
+function card(q) {
+  const n = R.notes[q.id] || { marks: [], text: "" };
+  return `<article class="card rv" data-id="${q.id}">
+    <span class="pill">${esc(q.topicName)}</span>
+    <p class="w">${esc(q.et)}</p>
+    ${q.variants.map(v => `<p class="or">${v.flip ? "või vastupidi" : "või"}</p><p class="w">${esc(v.et)}</p>`).join("")}
+    <details><summary>Taust, mida vastaja näeb</summary><p>${esc(q.info.et)}</p><p><b>Kui oled nõus:</b> ${esc(q.means.yes.et)}<br><b>Kui ei ole nõus:</b> ${esc(q.means.no.et)}</p></details>
+    <div class="marks">${Object.entries(MARKS).map(([k, l]) => `<button data-mark="${k}" aria-pressed="${n.marks.includes(k)}">${l}</button>`).join("")}</div>
+    <textarea rows="2" maxlength="1000" aria-label="Selgitus" placeholder="Mis on valesti? Kuidas võiks olla?"${n.marks.length ? "" : " hidden"}>${esc(n.text)}</textarea>
+  </article>`;
+}
+$("#list").addEventListener("click", e => {
+  const b = e.target.closest("[data-mark]"); if (!b) return;
+  const el = b.closest(".rv"), n = R.notes[el.dataset.id] ||= { marks: [], text: "" }, k = b.dataset.mark;
+  n.marks = n.marks.includes(k) ? n.marks.filter(x => x !== k) : [...n.marks, k];
+  b.setAttribute("aria-pressed", n.marks.includes(k));
+  el.querySelector("textarea").hidden = !n.marks.length;
+  save();
+});
+$("#list").addEventListener("input", e => { const el = e.target.closest(".rv"); R.notes[el.dataset.id].text = e.target.value; save(); });
+$("#copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(report()); $("#copy").textContent = "Kopeeritud"; setTimeout(() => $("#copy").textContent = "Kopeeri märkused", 2000); }
+  catch { $("#outText").value = report(); $("#out").showModal(); $("#outText").select(); }
+});
+(async () => {
+  const res = await fetch("data.json?v=11"); if (!res.ok) throw new Error(res.status);
+  const D = await res.json();
+  const ids = D.questions.map(q => q.id);
+  if (R.order?.length !== ids.length || !ids.every(id => R.order.includes(id))) {
+    R.order = ids;
+    for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
+  }
+  Q = R.order.map(id => D.questions.find(q => q.id === id)).map(q => ({ ...q, topicName: D.topics[q.topic].et }));
+  $("#list").innerHTML = Q.map(card).join("");
+  save();
+})().catch(err => { console.error(err); $("#list").innerHTML = `<p>Väiteid ei õnnestunud laadida.</p><button class="primary" onclick="location.reload()">Proovi uuesti</button>`; });
+</script>
+</body>
+</html>

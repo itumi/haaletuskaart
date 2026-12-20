@@ -518,8 +518,8 @@
    "topic": "taxes",
    "axis": "econ",
    "pole": -1,
-   "et": "Pankadele tuleks kehtestada ajutine solidaarsusmaks.",
-   "en": "Banks should pay a temporary solidarity tax.",
+   "et": "Pankadele tuleks kehtestada ajutine lisamaks.",
+   "en": "Banks should face a temporary extra tax.",
    "info": {
     "et": "Solidaarsusmaks oleks ajutine lisamaks pankade kasumile (ühes ettepanekus 30% aastasest kasumist aastateks 2026–2028).",
     "en": "A solidarity tax would be a temporary extra tax on bank profits (one proposal: 30% of annual profit for 2026–2028)."
@@ -2410,8 +2410,8 @@
    "topic": "foreign",
    "axis": "security",
    "pole": 1,
-   "et": "Eesti peaks avalikult hukka mõistma Gruusia valitsuse demokraatiavastased sammud.",
-   "en": "Estonia should publicly condemn the Georgian government's anti-democratic steps.",
+   "et": "Eesti peaks Gruusia valitsuse samme avalikult hukka mõistma.",
+   "en": "Estonia should publicly condemn the Georgian government's steps.",
    "info": {
     "et": "Gruusia parlament võttis 2024. aastal vastu „välismõju läbipaistvuse seaduse“, mida kritiseeriti Venemaa välisagentide seadusega sarnasuse pärast. Küsimus on selles, kas Eesti peaks Gruusia valitsuse samme avalikult hukka mõistma.",
     "en": "In 2024 Georgia's parliament passed a 'foreign influence transparency law', criticised as similar to Russia's foreign agents law. The question is whether Estonia should publicly condemn the Georgian government's steps."

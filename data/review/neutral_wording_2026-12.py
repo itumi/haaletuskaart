@@ -123,4 +123,8 @@ for i, et, en in [
 ]:
     flip(i, et, en)
 
+# loaded names
+main("georgia", "Eesti peaks Gruusia valitsuse samme avalikult hukka mõistma.", "Estonia should publicly condemn the Georgian government's steps.")
+main("bank_tax", "Pankadele tuleks kehtestada ajutine lisamaks.", "Banks should face a temporary extra tax.")
+
 p.write_text(json.dumps(R, ensure_ascii=False, indent=1) + ("\n" if p.read_bytes().endswith(b"\n") else ""), encoding="utf-8", newline="\n")
