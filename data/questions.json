@@ -293,8 +293,8 @@
    "topic": "taxes",
    "axis": "econ",
    "pole": -1,
-   "et": "Käibemaksu tõstmine 20%-lt 22%-le oli riigieelarve tasakaalustamiseks õigustatud.",
-   "en": "Raising VAT from 20% to 22% was justified to balance the state budget.",
+   "et": "Käibemaksu tõstmine 20%-lt 22%-le oli õige samm.",
+   "en": "Raising VAT from 20% to 22% was the right move.",
    "info": {
     "et": "Käibemaks on maks, mis sisaldub enamiku kaupade ja teenuste hinnas. 2023. aasta seadusega tõsteti selle tavamäär 2024. aastast 20%-lt 22%-le ja majutuse soodusmäär (9%) kaotati 2025. aastast. (Hiljem, 1. juulist 2025, tõusis tavamäär julgeolekumaksu osana 24%-le – see väide puudutab ainult esimest tõusu.)",
     "en": "VAT is the tax included in the price of most goods and services. A 2023 law raised the standard rate from 20% to 22% from 2024 and removed the reduced 9% rate for accommodation from 2025. (Later, from 1 July 2025, the standard rate rose to 24% as part of the security tax – this statement is only about the first rise.)"
@@ -571,9 +571,9 @@
    },
    "variants": [
     {
-     "et": "Pankade kasumile tuleks mõneks aastaks kehtestada lisamaks.",
-     "en": "Bank profits should face an extra tax for a few years.",
-     "flip": false
+     "et": "Pankadele ei peaks kehtestama ajutist lisamaksu.",
+     "en": "Banks should not face a temporary extra tax.",
+     "flip": true
     }
    ],
    "means": {
@@ -705,8 +705,8 @@
    "topic": "taxes",
    "axis": "econ",
    "pole": 1,
-   "et": "Kütuse hinnatõusu leevendamiseks tuleks kütuseaktsiisi langetada.",
-   "en": "Fuel excise duties should be cut to ease rising fuel prices.",
+   "et": "Kütuseaktsiisi tuleks langetada.",
+   "en": "Fuel excise duty should be cut.",
    "info": {
     "et": "Aktsiis on maks, mis sisaldub kütuse hinnas. Selle langetamine teeks kütuse odavamaks, kuid vähendaks riigi maksutulu.",
     "en": "Excise duty is a tax included in the price of fuel. Cutting it would make fuel cheaper but reduce state tax revenue."
@@ -790,15 +790,15 @@
    },
    "variants": [
     {
-     "et": "Riik peaks kütuseaktsiisi vähendama, et kütus oleks odavam.",
-     "en": "The state should lower fuel excise duty to make fuel cheaper.",
-     "flip": false
+     "et": "Kütuseaktsiisi ei peaks langetama.",
+     "en": "Fuel excise duty should not be cut.",
+     "flip": true
     }
    ],
    "means": {
     "yes": {
-     "et": "Kütuseaktsiisi tuleks langetada, et kütus oleks odavam.",
-     "en": "Fuel excise should be cut to make fuel cheaper."
+     "et": "Kütuseaktsiis on madalam.",
+     "en": "Fuel excise is lower."
     },
     "no": {
      "et": "Kütuseaktsiisi ei langetata.",
@@ -897,9 +897,9 @@
    },
    "variants": [
     {
-     "et": "Riigiasutuste kulusid tuleks vähendada vähemalt 300 miljoni euro võrra juba sel aastal, mitte oodata järgmise eelarveni.",
-     "en": "State agencies' costs should be cut by at least €300 million this year, without waiting for the next budget.",
-     "flip": false
+     "et": "Riik ei peaks juba jooksva aasta eelarves riigiasutuste kulusid 300 miljoni euro võrra kärpima.",
+     "en": "The state should not cut state agencies' running costs by €300 million already in the current year's budget.",
+     "flip": true
     }
    ],
    "means": {
@@ -1002,8 +1002,8 @@
    "topic": "work",
    "axis": "climate",
    "pole": 1,
-   "et": "Suurtele energiamahukatele ettevõtetele tuleks taastuvenergia tasu vähendada, et hoida nende konkurentsivõimet.",
-   "en": "Large energy-intensive companies should pay a reduced renewable energy fee to stay competitive.",
+   "et": "Suurtele energiamahukatele ettevõtetele tuleks taastuvenergia tasu vähendada.",
+   "en": "Large energy-intensive companies should pay a reduced renewable energy fee.",
    "info": {
     "et": "Taastuvenergia tasu maksavad kõik elektritarbijad oma elektriarvel. Küsimus on selles, kas suurtele energiamahukatele ettevõtetele (alates 1 GWh aastas) tuleks teha soodustust, et nende tooted jääksid konkurentsivõimeliseks.",
     "en": "All electricity consumers pay the renewable energy fee on their bill. The question is whether large energy-intensive companies (over 1 GWh a year) should get a discount to keep their products competitive."
@@ -1813,9 +1813,9 @@
    },
    "variants": [
     {
-     "et": "Vaenu õhutamist tuleks karistada karmimalt kui praegu.",
-     "en": "Incitement to hatred should be punished more harshly than now.",
-     "flip": false
+     "et": "Vaenu õhutamise eest ei peaks karistama senisest rangemalt.",
+     "en": "Incitement to hatred should not be punished more strictly than now.",
+     "flip": true
     }
    ],
    "means": {
@@ -1911,9 +1911,9 @@
    },
    "variants": [
     {
-     "et": "Asendusemaduse kasutamine peaks olema keelatud nii Eestis kui ka välismaal.",
-     "en": "Using surrogacy should be banned both in Estonia and abroad.",
-     "flip": false
+     "et": "Asendusemaduse kasutamist välismaal ei peaks Eesti seadus keelama.",
+     "en": "Estonian law should not ban the use of surrogacy abroad.",
+     "flip": true
     }
    ],
    "means": {
@@ -2129,9 +2129,9 @@
    },
    "variants": [
     {
-     "et": "Riik peaks saama keelata Eesti kirikutel olla seotud Moskva patriarhaadiga.",
-     "en": "The state should be able to bar Estonian churches from being tied to the Moscow Patriarchate.",
-     "flip": false
+     "et": "Riik ei peaks saama nõuda, et Eesti kirikud katkestaksid sidemed Moskva patriarhaadiga.",
+     "en": "The state should not be able to require Estonian churches to cut ties with the Moscow Patriarchate.",
+     "flip": true
     }
    ],
    "means": {
@@ -2234,9 +2234,9 @@
    },
    "variants": [
     {
-     "et": "Kes avalikult toetab Venemaa agressioonisõda, sellelt peaks saama ära võtta Eesti kodakondsuse ja elamisloa.",
-     "en": "Anyone who publicly supports Russia's war of aggression should be liable to lose Estonian citizenship and residence permits.",
-     "flip": false
+     "et": "Venemaa agressioonisõja avaliku toetamise eest ei tohiks saada ära võtta Eesti kodakondsust ja elamisluba.",
+     "en": "It should not be possible to take away Estonian citizenship and residence permits for publicly supporting Russia's war of aggression.",
+     "flip": true
     }
    ],
    "means": {
@@ -2290,9 +2290,9 @@
    },
    "variants": [
     {
-     "et": "Eesti peaks jätkama Ukraina rahalist toetamist, isegi kui see tähendab Eesti eelarvele lisakulu.",
-     "en": "Estonia should keep supporting Ukraine financially, even if it means extra cost for the Estonian budget.",
-     "flip": false
+     "et": "Eesti ei peaks Ukrainat rahaliselt toetama, kui see koormab Eesti eelarvet.",
+     "en": "Estonia should not support Ukraine financially when it costs the Estonian budget.",
+     "flip": true
     }
    ],
    "means": {
@@ -2301,8 +2301,8 @@
      "en": "Estonia supports Ukraine financially even when it costs Estonia."
     },
     "no": {
-     "et": "Eesti eelarve peaks olema esikohal.",
-     "en": "Estonia's budget should come first."
+     "et": "Eesti ei peaks Ukrainat rahaliselt toetama, kui see koormab Eesti eelarvet.",
+     "en": "Estonia should not support Ukraine financially when it costs the Estonian budget."
     }
    }
   },
@@ -2389,9 +2389,9 @@
    },
    "variants": [
     {
-     "et": "Reservväelastel peaks olema relv ja laskemoon alaliselt kodus hoiul.",
-     "en": "Reservists should have their weapon and ammunition kept permanently at home.",
-     "flip": false
+     "et": "Reservväelased ei peaks hoidma relva ja laskemoona kodus.",
+     "en": "Reservists should not keep their weapon and ammunition at home.",
+     "flip": true
     }
    ],
    "means": {
@@ -2706,9 +2706,9 @@
    },
    "variants": [
     {
-     "et": "Kodakondsuse taotlejalt peaks nõudma senisest paremat eesti keele oskust (B2-tase).",
-     "en": "Citizenship applicants should be required to know Estonian better than now (B2 level).",
-     "flip": false
+     "et": "Eesti kodakondsuse saamiseks peaks piisama eesti keele oskusest B1-tasemel, nagu praegu.",
+     "en": "Estonian at B1 level should be enough to get Estonian citizenship, as now.",
+     "flip": true
     }
    ],
    "means": {
@@ -2717,8 +2717,8 @@
      "en": "Citizenship requires Estonian at B2 level or higher."
     },
     "no": {
-     "et": "Piisab praegusest madalamast tasemest.",
-     "en": "The current lower level is enough."
+     "et": "Piisab B1-tasemest, nagu praegu.",
+     "en": "B1 level is enough, as now."
     }
    }
   },
@@ -2790,9 +2790,9 @@
    },
    "variants": [
     {
-     "et": "Eestis sündinud ja siin elavate laste kodakondsuse saamist tuleks lihtsustada.",
-     "en": "Getting citizenship should be made easier for children born and living in Estonia.",
-     "flip": false
+     "et": "Eestis sündinud lastele ei peaks Eesti kodakondsuse saamist lihtsamaks tegema.",
+     "en": "Getting Estonian citizenship should not be made easier for children born in Estonia.",
+     "flip": true
     }
    ],
    "means": {
@@ -2909,9 +2909,9 @@
    },
    "variants": [
     {
-     "et": "Taksojuhid ja kullerid peaksid olema kohustatud oskama eesti keelt.",
-     "en": "Taxi drivers and couriers should be obliged to know Estonian.",
-     "flip": false
+     "et": "Takso- ja kullerijuhtidelt ei peaks nõudma eesti keele oskust.",
+     "en": "Taxi and delivery drivers should not be required to speak Estonian.",
+     "flip": true
     }
    ],
    "means": {
@@ -2979,9 +2979,9 @@
    },
    "variants": [
     {
-     "et": "Keeleseaduse rikkujaid tuleks trahvida senisest rangemalt.",
-     "en": "People breaking the Language Act should be fined more heavily than now.",
-     "flip": false
+     "et": "Keeleseaduse rikkumise trahvid võivad jääda samaks.",
+     "en": "Fines for breaking the Language Act may stay as they are.",
+     "flip": true
     }
    ],
    "means": {
@@ -3071,9 +3071,9 @@
    },
    "variants": [
     {
-     "et": "Eestisse tuleks ehitada tuumaelektrijaam.",
-     "en": "A nuclear power plant should be built in Estonia.",
-     "flip": false
+     "et": "Eesti ei peaks tuumajaama rajama.",
+     "en": "Estonia should not build a nuclear power plant.",
+     "flip": true
     }
    ],
    "means": {
@@ -3248,8 +3248,8 @@
    "topic": "energy",
    "axis": "climate",
    "pole": -1,
-   "et": "Saastetasud ja veoautode teekasutustasu peaksid tõusma, et suunata puhtama tehnoloogia poole.",
-   "en": "Pollution charges and truck road tolls should rise to push towards cleaner technology.",
+   "et": "Saastetasud ja veoautode teekasutustasu peaksid tõusma.",
+   "en": "Pollution charges and truck road tolls should rise.",
    "info": {
     "et": "Saastetasu maksavad ettevõtted saasteainete keskkonda laskmise eest; teekasutustasu maksavad veoautod teede kasutamise eest. Põhimõte „saastaja maksab“ tähendab, et rohkem saastav maksab rohkem.",
     "en": "Companies pay pollution charges for releasing pollutants; trucks pay road tolls for using roads. 'Polluter pays' means those who pollute more pay more."
@@ -3297,8 +3297,8 @@
    ],
    "means": {
     "yes": {
-     "et": "Saastetasud ja veokite teekasutustasu tõusevad, et suunata puhtama tehnoloogia poole.",
-     "en": "Pollution charges and truck tolls rise to push towards cleaner technology."
+     "et": "Saastetasud ja veokite teekasutustasu tõusevad.",
+     "en": "Pollution charges and truck tolls rise."
     },
     "no": {
      "et": "Neid ei peaks tõstma.",
@@ -3360,9 +3360,9 @@
    },
    "variants": [
     {
-     "et": "Eestis peaks kehtima seadus, mis kohustab kasvuhoonegaaside heidet kindla ajaga vähendama.",
-     "en": "Estonia should have a law requiring greenhouse gas emissions to be cut by set dates.",
-     "flip": false
+     "et": "Eesti ei peaks seadma siduvaid eesmärke kasvuhoonegaaside heite vähendamiseks.",
+     "en": "Estonia should not set binding targets for cutting greenhouse gas emissions.",
+     "flip": true
     }
    ],
    "means": {
@@ -3381,8 +3381,8 @@
    "topic": "energy",
    "axis": "climate",
    "pole": 1,
-   "et": "ELi süsteemi, kus ettevõtted maksavad oma CO2 heite eest (heitkogustega kauplemine ehk ETS), tuleks leevendada, et energia oleks odavam.",
-   "en": "The EU system where companies pay for their CO2 emissions (emissions trading, ETS) should be loosened to make energy cheaper.",
+   "et": "ELi süsteemi, kus ettevõtted maksavad oma CO2 heite eest (heitkogustega kauplemine ehk ETS), tuleks leevendada.",
+   "en": "The EU system where companies pay for their CO2 emissions (emissions trading, ETS) should be loosened.",
    "info": {
     "et": "ETS (heitkogustega kauplemise süsteem) on ELi süsteem, kus tööstus- ja energiaettevõtted, lennundus ja nüüd ka laevandus peavad iga paisatud tonni CO2 eest ostma heitkoguse ühiku. Mida rohkem heidet, seda rohkem tuleb maksta; see peaks suunama puhtama tehnoloogia poole. Kriitikute sõnul tõstab see energiahindu ja kahjustab tööstust. Leevendamine tähendaks madalamat või prognoositavamat CO2 hinda.",
     "en": "The ETS (emissions trading system) is the EU system in which industry and energy companies, aviation and now shipping must buy an allowance for every tonne of CO2 they emit. The more they emit, the more they pay, which is meant to push towards cleaner technology. Critics say it raises energy prices and harms industry. Loosening it would mean a lower or more predictable CO2 price."
@@ -3423,8 +3423,8 @@
    ],
    "means": {
     "yes": {
-     "et": "ELi CO2 hinnastamist tuleks leevendada, et energia oleks odavam.",
-     "en": "EU CO2 pricing should be loosened to make energy cheaper."
+     "et": "ELi CO2 hinnastamist leevendatakse.",
+     "en": "EU CO2 pricing is loosened."
     },
     "no": {
      "et": "ETS peaks jääma vähemalt sama rangeks.",
@@ -3651,9 +3651,9 @@
    },
    "variants": [
     {
-     "et": "Valimisiga peaks kõigil valimistel olema 16 aastat.",
-     "en": "The voting age should be 16 in all elections.",
-     "flip": false
+     "et": "Valimisiga 16 peaks kehtima ainult kohalikel valimistel.",
+     "en": "A voting age of 16 should apply only in local elections.",
+     "flip": true
     }
    ],
    "means": {
@@ -4201,9 +4201,9 @@
    ],
    "variants": [
     {
-     "et": "Kõigis lasteaedades ja koolides peaks õppekeel olema eesti keel.",
-     "en": "Estonian should be the language of instruction in all kindergartens and schools.",
-     "flip": false
+     "et": "Osa koole ja lasteaedu võiks õpetada ka muus keeles kui eesti keeles.",
+     "en": "Some schools and kindergartens could also teach in a language other than Estonian.",
+     "flip": true
     }
    ],
    "means": {
@@ -4327,8 +4327,8 @@
    "topic": "taxes",
    "axis": "econ",
    "pole": 1,
-   "et": "Alkoholiaktsiisi tuleks piirikaubanduse vähendamiseks langetada.",
-   "en": "Alcohol excise duty should be cut to reduce cross-border shopping.",
+   "et": "Alkoholiaktsiisi tuleks langetada.",
+   "en": "Alcohol excise duty should be cut.",
    "info": {
     "et": "Aktsiis on alkoholi hinnas sisalduv maks. Kõrge aktsiis teeb alkoholi kallimaks; langetamise pooldajate sõnul suurendab see alkoholi ostmist Lätist (piirikaubandus).",
     "en": "Excise duty is a tax included in the price of alcohol. High excise makes alcohol more expensive; supporters of a cut say it pushes people to buy alcohol in Latvia (cross-border shopping)."
@@ -4390,15 +4390,15 @@
    ],
    "variants": [
     {
-     "et": "Alkoholiaktsiisi tuleks langetada, et inimesed ostaksid vähem alkoholi Lätist.",
-     "en": "Alcohol excise should be cut so that people buy less alcohol in Latvia.",
-     "flip": false
+     "et": "Alkoholiaktsiisi ei peaks langetama.",
+     "en": "Alcohol excise duty should not be cut.",
+     "flip": true
     }
    ],
    "means": {
     "yes": {
-     "et": "Alkoholiaktsiisi langetatakse, et inimesed ostaksid vähem Lätist.",
-     "en": "Alcohol excise is cut so people buy less in Latvia."
+     "et": "Alkoholiaktsiis on madalam.",
+     "en": "Alcohol excise is lower."
     },
     "no": {
      "et": "Aktsiisi ei langetata.",
@@ -4495,9 +4495,9 @@
    ],
    "variants": [
     {
-     "et": "Sünnijärgne Eesti kodanik ei peaks täisealiseks saades oma teisest kodakondsusest loobuma.",
-     "en": "Estonian citizens by birth should not have to give up a second citizenship when they come of age.",
-     "flip": false
+     "et": "Ka sünnijärgne Eesti kodanik peaks täisealiseks saades valima ühe kodakondsuse.",
+     "en": "Estonian citizens by birth should also have to choose one citizenship when they come of age.",
+     "flip": true
     }
    ],
    "means": {
@@ -4568,9 +4568,9 @@
    ],
    "variants": [
     {
-     "et": "Samast soost paarid peaksid saama oma kooselu riiklikult registreerida.",
-     "en": "Same-sex couples should be able to register their partnership with the state.",
-     "flip": false
+     "et": "Samasoolistel paaridel ei peaks olema võimalik oma kooselu seaduslikult registreerida.",
+     "en": "Same-sex couples should not be able to register their partnership legally.",
+     "flip": true
     }
    ],
    "means": {
@@ -4695,8 +4695,8 @@
    "topic": "justice",
    "axis": null,
    "pole": 0,
-   "et": "Joobes juhtimist peaks karistama karmilt, sh korduvrikkujaid kohustusliku vangistusega.",
-   "en": "Drunk driving should be punished harshly, including mandatory jail for repeat offenders.",
+   "et": "Korduvalt joobes juhtimise eest peaks olema kohustuslik vangistus.",
+   "en": "Repeat drunk driving should carry mandatory imprisonment.",
    "info": {
     "et": "Joobes juhtimine tähendab sõiduki juhtimist joobeseisundis, näiteks alkoholi mõjul. 2017. aasta seadusega nähti korduva joobes juhtimise eest ette kohustuslik lühiajaline vangistus (šokivangistus) ja karmistati karistust raskete tagajärgedega õnnetuse põhjustamise eest. Samas said esmakordsed rikkujad teatud tingimustel võimaluse karistusest tingimisi vabaneda.",
     "en": "Drunk driving means driving while intoxicated, e.g. under the influence of alcohol. A 2017 law introduced mandatory short-term imprisonment ('shock imprisonment') for repeat drunk driving and tougher penalties for causing a serious accident. At the same time first-time offenders could, under certain conditions, be released from punishment on probation."
@@ -4716,9 +4716,9 @@
    ],
    "variants": [
     {
-     "et": "Korduvalt joobes juhtimise eest tabatud juht peaks saama kohustusliku lühiajalise vangistuse.",
-     "en": "Drivers caught driving drunk repeatedly should get a mandatory short prison sentence.",
-     "flip": false
+     "et": "Korduvalt joobes juhtimise eest ei peaks vangistus olema kohustuslik.",
+     "en": "Imprisonment should not be mandatory for repeat drunk driving.",
+     "flip": true
     }
    ],
    "means": {
@@ -4856,9 +4856,9 @@
    ],
    "variants": [
     {
-     "et": "Kui piisavalt palju inimesi (nt 25 000) allkirjastab, peaksid nad saama ise seaduseelnõu algatada.",
-     "en": "If enough people (e.g. 25,000) sign, they should be able to initiate a bill themselves.",
-     "flip": false
+     "et": "Rahval ei peaks olema õigust allkirjade kogumisega ise seaduseelnõu algatada.",
+     "en": "The public should not have the right to initiate a bill themselves by collecting signatures.",
+     "flip": true
     }
    ],
    "means": {
@@ -4947,9 +4947,9 @@
    ],
    "variants": [
     {
-     "et": "Eesti kaitsevägi peaks saama vajadusel kasutada jalaväemiine.",
-     "en": "Estonia's armed forces should be able to use anti-personnel mines if needed.",
-     "flip": false
+     "et": "Eesti peaks järgima rahvusvahelist jalaväemiinide keeldu (Ottawa konventsiooni).",
+     "en": "Estonia should follow the international ban on anti-personnel mines (the Ottawa Convention).",
+     "flip": true
     }
    ],
    "means": {
@@ -4976,8 +4976,8 @@
    },
    "means": {
     "yes": {
-     "et": "Eesti osaleb ELi ühistes päästeprogrammides ja ühislaenudes.",
-     "en": "Estonia takes part in joint EU rescue programmes and joint borrowing."
+     "et": "Eesti osaleb ELi ühistes abiprogrammides ja ühislaenudes.",
+     "en": "Estonia takes part in joint EU aid programmes and joint borrowing."
     },
     "no": {
      "et": "Eesti ei peaks selliseid kohustusi võtma.",
@@ -4990,8 +4990,8 @@
    },
    "variants": [
     {
-     "et": "Eesti ei peaks võtma enda kanda kohustusi teiste ELi riikide päästmiseks ega ELi ühislaenu tagasimaksmiseks.",
-     "en": "Estonia should not take on obligations to rescue other EU countries or to repay joint EU borrowing.",
+     "et": "Eesti ei peaks osalema ELi ühistes rahalistes kriisimeetmetes, mis toovad Eestile rahalisi kohustusi (nt teise euroala riigi abiprogramm või ELi ühislaen).",
+     "en": "Estonia should not take part in joint EU financial crisis measures that create financial obligations for Estonia (e.g. a rescue programme for another euro-area country or joint EU borrowing).",
      "flip": true
     }
    ],
@@ -5031,8 +5031,8 @@
    "topic": "migration",
    "axis": "migration",
    "pole": 1,
-   "et": "Kagu-Eesti piiril Venemaaga peaks olema füüsiline tõke (nt tara), et takistada ebaseaduslikku rännet.",
-   "en": "There should be a physical barrier (e.g. a fence) on the south-eastern border with Russia to stop illegal migration.",
+   "et": "Kagu-Eesti piiril Venemaaga peaks olema füüsiline tõke (nt tara).",
+   "en": "There should be a physical barrier (e.g. a fence) on the south-eastern border with Russia.",
    "info": {
     "et": "Eesti piir Venemaaga (ajutine kontrolljoon) on ühtlasi ELi välispiir. 2021. aastal, kui Valgevene kaudu saabus Leetu, Lätti ja Poolasse palju ebaseaduslikke sisserändajaid, tehti Riigikogus ettepanek ehitada Kagu-Eestisse kiirkorras füüsiline tõke. Piiri väljaehitamine lõpetati 2026. aasta detsembris: osas lõikudes on tara, osas seiremastid. Küsimus on selles, kas tõke on vajalik.",
     "en": "Estonia's border with Russia (the temporary control line) is also the EU's external border. In 2021, when many illegal migrants reached Lithuania, Latvia and Poland through Belarus, a proposal was made in the Riigikogu to build a physical barrier in south-eastern Estonia quickly. Building up the border was completed in December 2026: some sections have a fence, others surveillance masts. The question is whether a barrier is needed."
@@ -5249,9 +5249,9 @@
    },
    "variants": [
     {
-     "et": "Kaitsekulude kiire kasv on nii oluline, et selleks võiks teha erandeid eelarve tasakaalu reeglitest.",
-     "en": "Rapidly increasing defence spending is important enough to justify exceptions to the budget balance rules.",
-     "flip": false
+     "et": "Kaitsekulud peaksid kasvama tavapäraste eelarve tasakaalu reeglite piires, ilma eranditeta.",
+     "en": "Defence spending should grow within the normal budget balance rules, without exceptions.",
+     "flip": true
     }
    ],
    "ballots": [
@@ -5354,9 +5354,9 @@
    },
    "variants": [
     {
-     "et": "Taksoturg peaks olema avatud ka äpipõhistele sõidujagamisteenustele, mille nõuded on lihtsamad.",
-     "en": "The taxi market should be open to app-based ride-sharing services with simpler requirements.",
-     "flip": false
+     "et": "Taksoturgu ei peaks avama lihtsamate nõuetega äpipõhisele sõidujagamisele.",
+     "en": "The taxi market should not be opened to app-based ride-sharing with simpler requirements.",
+     "flip": true
     }
    ],
    "ballots": [
@@ -5396,9 +5396,9 @@
    },
    "variants": [
     {
-     "et": "Kaitse diskrimineerimise eest peaks olema kõigile inimrühmadele ühesugune.",
-     "en": "Protection from discrimination should be the same for every group of people.",
-     "flip": false
+     "et": "Seadus ei pea kaitsma kõiki inimrühmi diskrimineerimise eest ühtmoodi.",
+     "en": "The law does not have to protect all groups of people from discrimination in the same way.",
+     "flip": true
     }
    ],
    "ballots": [
@@ -5423,8 +5423,8 @@
    "topic": "democracy",
    "axis": "values",
    "pole": -1,
-   "et": "Erakondade valimisnimekirjades peaksid naised ja mehed olema vaheldumisi, et mõlemad sood oleksid võrdselt esindatud.",
-   "en": "On party election lists, women and men should alternate so that both genders are equally represented.",
+   "et": "Erakondade valimisnimekirjades peaksid naised ja mehed olema kohustuslikult vaheldumisi.",
+   "en": "Women and men should be required to alternate on party election lists.",
    "info": {
     "et": "Erakonnad otsustavad ise, kes ja mis järjekorras nende valimisnimekirjas on. 2017. aasta eelnõu oleks nõudnud, et Riigikogu, kohalike ja Euroopa Parlamendi valimiste nimekirjad oleksid sooliselt tasakaalus: kummastki soost kandidaatide arv tohiks erineda ülimalt ühe võrra ning eri soost kandidaadid peaksid nimekirjas paiknema vaheldumisi.",
     "en": "Parties decide themselves who is on their election list and in what order. A 2017 bill would have required gender-balanced lists in parliamentary, local and European elections: the numbers of candidates of each gender could differ by at most one, and men and women would have to alternate on the list."
@@ -5697,9 +5697,9 @@
    },
    "variants": [
     {
-     "et": "Alampalka teeniv inimene ei peaks tulumaksu maksma.",
-     "en": "Someone earning the minimum wage should not pay income tax.",
-     "flip": false
+     "et": "Maksuvaba tulu ei peaks tõstma alampalga suuruseks.",
+     "en": "The tax-free allowance should not be raised to the level of the minimum wage.",
+     "flip": true
     }
    ],
    "ballots": [
@@ -5753,9 +5753,9 @@
    },
    "variants": [
     {
-     "et": "Haigushüvitist peaks makstama alates esimesest haiguspäevast.",
-     "en": "Sick pay should be paid from the first day of illness.",
-     "flip": false
+     "et": "Haiguse esimeste päevade eest ei peaks hüvitist maksma.",
+     "en": "The first days of illness should not be covered by sick pay.",
+     "flip": true
     }
    ],
    "ballots": [
@@ -5907,9 +5907,9 @@
    },
    "variants": [
     {
-     "et": "Erakondade rahastamise järelevalve komisjonil (ERJK) peaks olema rohkem õigusi ja raha.",
-     "en": "The party funding supervision committee (ERJK) should have more powers and funding.",
-     "flip": false
+     "et": "Erakondade rahastamise järelevalvet ei ole vaja tugevdada.",
+     "en": "Oversight of party financing does not need to be strengthened.",
+     "flip": true
     }
    ],
    "ballots": [
@@ -5941,8 +5941,8 @@
    "topic": "justice",
    "axis": null,
    "pole": 0,
-   "et": "Riik peaks koondama inimeste biomeetrilised andmed ühte keskandmebaasi, et isikuid kindlamalt tuvastada ja kuritegusid lahendada.",
-   "en": "The state should gather people's biometric data into one central database to identify people more reliably and solve crimes.",
+   "et": "Riik peaks koondama inimeste biomeetrilised andmed ühte keskandmebaasi.",
+   "en": "The state should gather people's biometric data into one central database.",
    "info": {
     "et": "Biomeetrilised andmed on inimese keha tunnustel põhinevad andmed, mida kasutatakse isiku tuvastamiseks. Varem olid need mitmes eri ministeeriumi andmebaasis. 2021. aasta seadusega loodi keskne andmekogu ABIS. Seaduse järgi pääsevad andmetele ligi ainult volitatud ametnikud oma tööülesannete täitmiseks ja inimesel on õigus teada, kes tema andmeid on vaadanud.",
     "en": "Biometric data is data based on a person's physical features, used to identify them. It used to be held in several databases of different ministries. A 2021 law created a central database, ABIS. Under the law only authorised officials can access it for their duties, and people have the right to know who has viewed their data."
@@ -6172,16 +6172,16 @@
    "topic": "security",
    "axis": "security",
    "pole": 1,
-   "et": "Riigikaitse huvides peaks valitsus saama Kaitseväe harjutusvälju kiirkorras laiendada ka ilma tavapärase planeerimismenetluseta.",
-   "en": "For national defence, the government should be able to expand military training grounds quickly, even without the usual planning procedure.",
+   "et": "Valitsus peaks saama Kaitseväe harjutusvälju kiirkorras laiendada ka ilma tavapärase planeerimismenetluseta.",
+   "en": "The government should be able to expand military training grounds quickly, even without the usual planning procedure.",
    "info": {
     "et": "Harjutusväljade rajamiseks ja laiendamiseks tuleb tavaliselt läbida planeerimismenetlus. 2023. aasta seadusega lubati valitsusel kaitseministri ettepanekul ja ohuhinnangu alusel harjutusvälja rajada või laiendada planeerimismenetlust läbi viimata, kui ainus eesmärk on riigikaitse ja viivitus suurendaks ohtu. Endiselt peab toimuma avatud menetlus, kus saab esitada ettepanekuid ja vastuväiteid. Seadus võimaldas laiendada ka Nursipalu harjutusvälja.",
     "en": "Building or expanding a training ground normally requires a planning procedure. A 2023 law allowed the government, on the defence minister's proposal and based on a threat assessment, to establish or expand a training ground without that procedure if its only purpose is national defence and delay would increase the threat. An open procedure, where proposals and objections can be made, is still required. The law also allowed the Nursipalu training ground to be expanded."
    },
    "means": {
     "yes": {
-     "et": "Harjutusvälju saab riigikaitse huvides laiendada kiirkorras.",
-     "en": "Training grounds can be expanded quickly for national defence."
+     "et": "Harjutusvälju saab laiendada kiirkorras, ilma tavapärase planeerimiseta.",
+     "en": "Training grounds can be expanded quickly, without the usual planning."
     },
     "no": {
      "et": "Ka harjutusväljade puhul peab läbima tavapärase planeerimise.",
@@ -6292,9 +6292,9 @@
    },
    "variants": [
     {
-     "et": "Pensionid peaksid kasvama kiiremini, kui tavapärane indekseerimine ette näeb.",
-     "en": "Pensions should grow faster than regular indexation provides.",
-     "flip": false
+     "et": "Pensionid peaksid tõusma ainult tavapärase indekseerimise järgi.",
+     "en": "Pensions should rise only by regular indexation.",
+     "flip": true
     }
    ],
    "ballots": [
@@ -6331,8 +6331,8 @@
      "en": "Candidates must speak Estonian at C1 level."
     },
     "no": {
-     "et": "Sellist keelenõuet kandideerijatele ei kehtestata.",
-     "en": "No such language requirement is set for candidates."
+     "et": "C1-taseme nõuet kandideerijatele ei kehtestata.",
+     "en": "No C1 requirement is set for candidates."
     }
    },
    "context": {
@@ -6341,8 +6341,8 @@
    },
    "variants": [
     {
-     "et": "Kohalikel valimistel kandideerijatele ei peaks kehtestama eesti keele oskuse nõuet.",
-     "en": "There should be no Estonian language requirement for local election candidates.",
+     "et": "Kohalikel valimistel kandideerijatelt ei peaks nõudma eesti keele oskust kõrgel (C1) tasemel.",
+     "en": "Candidates in local elections should not be required to speak Estonian at an advanced (C1) level.",
      "flip": true
     }
    ],

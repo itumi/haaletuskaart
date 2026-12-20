@@ -355,7 +355,9 @@ const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 let D, lang = "et", busy = false;
 // answers: what the person answered to the wording they saw; variant: which wording (0 = main) they saw.
-const freshState = () => ({ mode: null, qset: [], idx: 0, answers: {}, variant: {}, prio: [], prioStep: 0, tb: [] });
+const freshState = () => ({ v: STATE_VERSION, mode: null, qset: [], idx: 0, answers: {}, variant: {}, prio: [], prioStep: 0, tb: [] });
+const STATE_VERSION = 2;
+const REWORDED = ("bank_tax fuel_excise cut_spending hate_speech surrogacy_ban church_law revoke_citizenship ukraine_support reservist_guns citizenship_language citizenship_birth taxi_language language_fines nuclear climate_law voting_age_16 estonian_schools alcohol_excise dual_citizenship cohabitation drunk_driving citizens_initiative landmines defence_spending rideshare equal_treatment taxfree_minwage sick_pay party_finance pension_increase").split(" ");
 let S = freshState();
 
 const $ = s => document.querySelector(s);
@@ -1138,7 +1140,7 @@ function renderMethod() {
     <p>Hääletuskaart võrdleb sinu vastuseid Riigikogu XIII, XIV ja XV koosseisu (2015–2026) tegelike hääletustega. Iga väide on seotud ühe või mitme hääletusega ning iga hääletuse juures on kirjas, kas väitega nõustuja oleks hääletanud poolt või vastu. Iga hääletuse juures näed ka Riigikogu ametlikku eelnõu kokkuvõtet, algatajat ja menetluse seisu.</p>
     <h2>Testi pikkus ja sõnastus</h2>
     <p>Kiire test (15 väidet) ja tavaline test (30 väidet) valivad väited kõigist ${D.questions.length}-st nii, et kaetud oleks võimalikult palju teemasid. Eelistatakse väiteid, mille puhul erakonnad on erinevalt hääletanud. Valik on juhuslik, seega järgmisel korral on väited osaliselt teised. Põhjalik test sisaldab kõiki väiteid.</p>
-    <p>Igal väitel on kaks sama sisuga sõnastust, millest test valib juhuslikult ühe. Umbes pooled teistest sõnastustest on vastupidises suunas (nt „Automaks peaks jääma kehtima“ / „Automaks tuleks kaotada“); sellisel juhul pööratakse vastus arvutamisel ümber. Nii ei mõjuta tulemust see, kas inimene kipub väidetega pigem nõustuma. Vastupidiseks sõnastuseks on kasutatud ainult täpset vastandit, millel pole kolmandat võimalust.</p>
+    <p>Igal väitel on kaks sõnastust, millest test valib juhuslikult ühe. Ühe erandiga (nõusolekuseadus) on teine sõnastus esimese vastand (nt „Automaks peaks jääma kehtima“ / „Automaks tuleks kaotada“); sellisel juhul pööratakse vastus arvutamisel ümber. Nii ei mõjuta tulemust see, kas inimene kipub väidetega pigem nõustuma. Vastupidiseks sõnastuseks on kasutatud ainult täpset vastandit, millel pole kolmandat võimalust.</p>
     <h2>Kuidas hääli loetakse</h2>
     <ul>
       <li>Poolt = +1, vastu = −1, erapooletu = 0 (väite suunas pööratult).</li>
@@ -1181,7 +1183,7 @@ function renderMethod() {
     <p>Hääletuskaart compares your answers with actual votes of the XIII, XIV and XV Riigikogu (2015–2026). Each statement is tied to one or more votes, and for each vote we record whether someone who agrees would have voted for or against. Each vote also shows the official bill summary, initiator and status.</p>
     <h2>Test length and wording</h2>
     <p>The quick (15) and standard (30) tests pick statements from all ${D.questions.length} so that as many topics as possible are covered, preferring statements where parties voted differently. The pick is random, so a retake gives a partly different set. The thorough test includes every statement.</p>
-    <p>Every statement has two wordings with the same meaning, and the test picks one at random. About half of the second wordings point the other way (e.g. "The car tax should stay in place" / "The car tax should be abolished"); the answer is then reversed in the calculation. This way a tendency to agree with statements does not affect the result. Opposite wordings are used only where they are the exact opposite with no third option.</p>
+    <p>Every statement has two wordings, and the test picks one at random. With one exception (the consent law), the second wording is the opposite of the first (e.g. "The car tax should stay in place" / "The car tax should be abolished"); the answer is then reversed in the calculation. This way a tendency to agree with statements does not affect the result. Opposite wordings are used only where they are the exact opposite with no third option.</p>
     <h2>How votes are counted</h2>
     <ul>
       <li>For = +1, against = −1, abstain = 0 (flipped to the statement's direction).</li>
@@ -1231,6 +1233,12 @@ async function init() {
   computePositions();
   const saved = store.get("hk-state");
   // older saved tests had no wording variants (= main wording) and starred topics instead of priorities
+  // until 20 December 2026 the second wording of these meant the same as the first; it is now the opposite,
+  // so answers to it are kept under the first wording
+  if (saved?.variant && saved.v !== STATE_VERSION) {
+    for (const id of REWORDED) if (saved.variant[id]) saved.variant[id] = 0;
+    saved.v = STATE_VERSION;
+  }
   if (saved?.qset?.every(id => Qby(id))) S = { ...freshState(), ...saved, variant: saved.variant || {}, prio: saved.prio || [], tb: saved.tb || [] };
   lang = store.get("hk-lang") || "et";
 
